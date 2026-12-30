@@ -1,0 +1,10 @@
+<map id="cfg_NoctuaMaturationDelay" name="cfg_NoctuaMaturationDelay">
+<area shape="rect" id="Node000001" title=" " alt="" coords="790,29,994,57"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="935,14,921,10,892,8,865,10,850,15,846,20,853,30,848,28,841,20,847,11,864,5,892,3,922,5,940,14"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Female.html#ad6dde208e45b6654a11899eae0fdd424" title="Copy the female&#39;s Cfg parameters into her static members (called by the manager)." alt="" coords="524,21,742,66"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="772,43,743,46,743,41,777,43"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#ad6ab34b3faa6766340adf6ae578b77be" title="Set the static parameters of every animal class from Cfg; throws if a required value has not been sup..." alt="" coords="269,21,476,66"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="506,43,476,46,476,41,511,43"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Population__Manager.html#a4b5f58a204016ce8f70925681cf714dd" title=" " alt="" coords="5,21,221,66"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="250,43,221,46,221,41,256,43"/>
+</map>

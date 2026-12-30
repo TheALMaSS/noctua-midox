@@ -1,0 +1,9 @@
+<map id="Noctua_Population_Manager::RequestCohortSplit" name="Noctua_Population_Manager::RequestCohortSplit">
+<area shape="rect" id="Node000001" title="A cohort reached its split instar today: split it in tomorrow&#39;s DoFirst() (N&#45;18)." alt="" coords="697,5,905,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Larva.html#a07000b8152fe3a4c2b5548e64f76202e" title="A cohort that has reached m_CohortSplitInstar asks the manager to split it into individual larvae at ..." alt="" coords="440,14,649,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="679,28,650,30,650,25,684,28"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Larva.html#a36efa819067aa4551c00d43f309a77e4" title=" " alt="" coords="201,14,392,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="422,28,393,30,392,25,427,28"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Larva.html#a58919ba9d70230f35aa7af1074447269" title=" " alt="" coords="5,14,153,42"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="182,28,153,30,153,25,188,27"/>
+</map>

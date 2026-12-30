@@ -1,0 +1,10 @@
+<map id="cfg_NoctuaWaterCellSearchRadius" name="cfg_NoctuaWaterCellSearchRadius">
+<area shape="rect" id="Node000001" title=" " alt="" coords="774,29,976,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="914,14,901,10,875,8,852,10,837,15,831,21,832,30,828,27,826,19,834,10,851,5,875,3,902,5,920,15"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Base.html#a6921f884096030b2a284988295c703fd" title="Copy the parameters shared by the immature stages from Cfg (called by the manager)." alt="" coords="524,29,726,74"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="756,52,727,54,727,49,761,52"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#ad6ab34b3faa6766340adf6ae578b77be" title="Set the static parameters of every animal class from Cfg; throws if a required value has not been sup..." alt="" coords="269,29,476,74"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="506,52,477,54,476,49,511,52"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Population__Manager.html#a4b5f58a204016ce8f70925681cf714dd" title=" " alt="" coords="5,29,221,74"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="250,52,221,54,221,49,256,52"/>
+</map>

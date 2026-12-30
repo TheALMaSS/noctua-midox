@@ -1,0 +1,11 @@
+# Build environment for ALMaSS on GenomeDK (hpc_genomedk.md, first task 1).
+channels:
+  - conda-forge
+dependencies:
+  - cmake
+  - ninja
+  - cxx-compiler
+  - zlib
+  - python
+  - powershell
+  - valgrind

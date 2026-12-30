@@ -1,0 +1,19 @@
+<map id="Noctua::ValidateFemaleProbability" name="Noctua::ValidateFemaleProbability">
+<area shape="rect" id="Node000001" title="Throws unless the female probability is finite in [0,1]." alt="" coords="966,60,1212,88"/>
+<area shape="poly" id="edge9_Node000001_Node000001" title=" " alt="" coords="1134,44,1119,41,1089,39,1060,41,1044,46,1040,51,1047,61,1042,58,1035,51,1041,41,1059,35,1089,33,1121,36,1139,45"/>
+<area shape="rect" id="Node000002" href="$namespaceNoctua.html#a990dcb6cc79f2076ac2f31fbc2af07ec" title=" " alt="" coords="728,29,905,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="948,58,905,56,905,50,953,58"/>
+<area shape="rect" id="Node000006" href="$classNoctua__Pupa.html#a5b21cca82a6eea5cbaa3c8c5fa83afb6" title="Copy the pupa&#39;s Cfg parameters into its static members (called by the manager)." alt="" coords="715,81,918,126"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="953,89,918,95,918,90,947,89"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="858,14,845,10,816,8,790,10,775,15,772,20,778,30,773,28,766,20,772,11,789,5,817,3,846,5,864,14"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Pupa.html#a4f5f998204d73e43e374b72a9c36edb0" title="The adult emerges: one sex draw (m_FemaleFraction); a female becomes an adult, a male leaves the mode..." alt="" coords="472,29,655,57"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="710,43,656,46,656,41,715,43"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Pupa.html#af76d3667368af66330984b40a42592b1" title=" " alt="" coords="211,29,398,57"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="454,43,399,46,398,41,459,43"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Pupa.html#a12ef52ff3935e3cc4169a1e748a43618" title="The pupa&#39;s day: a switch over NoctuaState (Initial, then Develop)." alt="" coords="5,29,149,57"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="193,44,150,46,149,41,198,42"/>
+<area shape="rect" id="Node000007" href="$classNoctua__Population__Manager.html#ad6ab34b3faa6766340adf6ae578b77be" title="Set the static parameters of every animal class from Cfg; throws if a required value has not been sup..." alt="" coords="460,81,667,126"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="697,103,668,106,668,101,703,103"/>
+<area shape="rect" id="Node000008" href="$classNoctua__Population__Manager.html#a4b5f58a204016ce8f70925681cf714dd" title=" " alt="" coords="197,81,412,126"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="442,103,412,106,412,101,447,103"/>
+</map>

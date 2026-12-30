@@ -1,0 +1,17 @@
+{
+  "schema": 5,
+  "purpose": "NO-12 mortality decomposition: ordinary founders and the ordinary immature values (polygon Eq. 3, alpha 0.001, beta 1.5; moisture on), no parasitoid; expected deaths by cause, stage and month (docs/species/noctua_log.md). Needs SOIL_WATER_POTENTIAL_ON in the run config.",
+  "days": 2190,
+  "seed": 42,
+  "population_cap": 40000000,
+  "adult_female_cap": null,
+  "require_host_habitat": true,
+  "founders": {"run_day": 0, "count": 100, "x": 0, "y": 0, "stage": "random_host_prepupae"},
+  "pupal_mortality": [0.005, 0.01, 0.02, 0.05],
+  "larval_mortality": [0.005, 0.001, 1.5],
+  "egg_background_mortality": 0.005,
+  "moisture": {"developing_larvae": [0.001, 0.3, 0.01, 0.01], "prepupae": [0.01, 0.01], "pupae": [0.001, 0.3, 0.01, 0.01]},
+  "larval_cold_mortality": {"upper_temperature": 10, "daily_probability": 0.005},
+  "larval_vegetation_removal_mortality": 0.5,
+  "mortality_decomposition": true
+}

@@ -1,0 +1,7 @@
+<map id="Noctua_Pupa::DiesOfPesticide" name="Noctua_Pupa::DiesOfPesticide">
+<area shape="rect" id="Node000001" title="Pesticide, the first cause of the pupa&#39;s day (packages X3b, X3c). The burden carried from the larva b..." alt="" coords="432,5,649,33"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Pupa.html#af76d3667368af66330984b40a42592b1" title=" " alt="" coords="197,5,384,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="414,19,385,22,384,17,419,19"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Pupa.html#a12ef52ff3935e3cc4169a1e748a43618" title="The pupa&#39;s day: a switch over NoctuaState (Initial, then Develop)." alt="" coords="5,5,149,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="179,19,149,22,149,17,184,19"/>
+</map>

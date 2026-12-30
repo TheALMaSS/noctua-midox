@@ -1,0 +1,16 @@
+<map id="Noctua::PupalDailyMortalityProbability" name="Noctua::PupalDailyMortalityProbability">
+<area shape="rect" id="Node000001" title=" " alt="" coords="774,29,979,74"/>
+<area shape="poly" id="edge4_Node000001_Node000001" title=" " alt="" coords="916,14,902,10,876,8,853,10,838,15,832,21,833,30,829,27,827,19,835,10,852,5,877,3,904,5,921,15"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Pupa.html#a744e8a11a35a5eb007413ddb564c51f4" title="Pupal daily mortality by daily mean temperature band (X19), combined with soil&#45;moisture survival when..." alt="" coords="534,7,716,35"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="756,37,716,35,716,29,762,37"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Pupa.html#a5b21cca82a6eea5cbaa3c8c5fa83afb6" title="Copy the pupa&#39;s Cfg parameters into its static members (called by the manager)." alt="" coords="524,59,726,103"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="762,65,727,72,727,67,756,66"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Pupa.html#af76d3667368af66330984b40a42592b1" title=" " alt="" coords="279,7,466,35"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="516,21,467,24,466,18,521,21"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Pupa.html#a12ef52ff3935e3cc4169a1e748a43618" title="The pupa&#39;s day: a switch over NoctuaState (Initial, then Develop)." alt="" coords="41,7,185,35"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="260,22,185,24,185,18,266,20"/>
+<area shape="rect" id="Node000006" href="$classNoctua__Population__Manager.html#ad6ab34b3faa6766340adf6ae578b77be" title="Set the static parameters of every animal class from Cfg; throws if a required value has not been sup..." alt="" coords="269,59,476,103"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="506,81,477,84,476,78,511,81"/>
+<area shape="rect" id="Node000007" href="$classNoctua__Population__Manager.html#a4b5f58a204016ce8f70925681cf714dd" title=" " alt="" coords="5,59,221,103"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="250,81,221,84,221,78,256,81"/>
+</map>

@@ -1,0 +1,15 @@
+<map id="Noctua_Larva::CopyStateTo" name="Noctua_Larva::CopyStateTo">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,81,205,109"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Larva.html#a5c9fca95ccdcb0bf9f830b42a3b1ba10" title=" " alt="" coords="278,38,442,83"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="205,79,265,73,260,74,206,84"/>
+<area shape="rect" id="Node000006" href="$classPollinator_1_1ImmaturePesticideResponse.html#a796395366c5f8e99e4aff4aa62a58319" title=" " alt="" coords="253,108,467,152"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="205,106,240,113,235,113,205,111"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Base.html#a897c3feb3f727a1abf7219b61849675c" title="Create an immature at (x, y) (m); throws without a manager." alt="" coords="544,5,743,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="442,46,531,35,526,36,443,51"/>
+<area shape="rect" id="Node000004" href="$namespaceNoctua.html#ab3010a57d76320570a8c99e2afd77a6d" title=" " alt="" coords="515,81,771,126"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="442,70,502,81,497,82,442,76"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="590,79,588,71,597,62,616,56,643,54,673,57,693,66,688,65,672,62,643,59,616,61,600,66,593,72,594,82"/>
+<area shape="rect" id="Node000005" href="$namespaceNoctua.html#ad6ccb90f6b219828fab49aeff489c5dc" title="Reject non&#45;finite/negative state and rates rather than silently repair them." alt="" coords="819,81,1036,126"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="772,101,806,103,801,103,772,106"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="874,79,872,71,881,62,900,56,928,54,958,57,978,66,972,65,957,62,927,59,901,61,884,66,877,72,879,82"/>
+</map>

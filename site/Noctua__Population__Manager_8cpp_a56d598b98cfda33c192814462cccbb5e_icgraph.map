@@ -1,0 +1,8 @@
+<map id="cfg_NoctuaStartNumber" name="cfg_NoctuaStartNumber">
+<area shape="rect" id="Node000001" title=" " alt="" coords="524,29,701,57"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="652,14,640,10,613,8,588,10,574,15,570,20,576,30,572,28,565,20,570,11,586,5,613,3,641,5,658,14"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a70c99e40d2fc453fd5c3503be746ebc6" title="Place the founders: NOCTUA_START_NUMBER arrested prepupae at random host&#45;habitat cells over the whole..." alt="" coords="269,21,476,66"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="506,43,476,46,476,41,511,43"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#a4b5f58a204016ce8f70925681cf714dd" title=" " alt="" coords="5,21,221,66"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="250,43,221,46,221,41,256,43"/>
+</map>

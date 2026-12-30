@@ -1,0 +1,7 @@
+<map id="Noctua_Population_Manager::NectarPatchesInRange" name="Noctua_Population_Manager::NectarPatchesInRange">
+<area shape="rect" id="Node000001" title="Flower patches with nectar within maximumDistance (m) of (x, y), from today&#39;s catalogue,..." alt="" coords="500,5,707,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Female.html#ad199eaf305aa5e01e6e838c623144a1f" title="Choose the next flower patch within her perception radius: weight = the patch&#39;s nectar sugar / (dista..." alt="" coords="247,5,452,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="482,28,453,30,453,25,487,28"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Female.html#ae96e770202fec42c8710f74599ded55a" title="Nectar feeding on a flying night (formal model p. 11; M5, X253: the shared pattern of all four specie..." alt="" coords="5,14,199,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="228,28,199,30,199,25,233,27"/>
+</map>

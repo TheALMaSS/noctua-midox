@@ -1,0 +1,7 @@
+<map id="ThermalPerformance" name="ThermalPerformance">
+<area shape="rect" id="Node000001" title="The response at this temperature." alt="" coords="287,38,445,66"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="406,22,393,19,366,16,340,18,326,23,323,29,329,38,324,36,317,29,323,19,339,13,366,11,394,14,411,23"/>
+<area shape="rect" id="Node000002" href="$namespaceNoctua_1_1anonymous__namespace_02Noctua_8cpp_03.html#af8ee73eeb45eb304a492546576c3175a" title=" " alt="" coords="5,29,239,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="268,52,239,54,239,49,274,52"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="160,14,147,10,122,8,99,10,85,15,79,21,81,30,76,28,74,19,82,10,98,5,122,3,148,5,166,14"/>
+</map>

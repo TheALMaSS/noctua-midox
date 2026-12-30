@@ -1,0 +1,23 @@
+<map id="Noctua_Larva::VegetationRemovalDeaths" name="Noctua_Larva::VegetationRemovalDeaths">
+<area shape="rect" id="Node000001" title="Instars 1&#45;6 feed at the soil surface at night; when the vegetation of their cell is harvested,..." alt="" coords="5,142,194,187"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Larva.html#a6afff512f4cd88ec84ae39d13c888cba" title=" " alt="" coords="263,120,428,148"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,150,251,145,246,147,195,155"/>
+<area shape="rect" id="Node000008" href="$classNoctua__Population__Manager.html#aa828a1b7d45ecb3a5fbfb435143eacb8" title="Today&#39;s farm records at (x, y) include a harvest, mowing or cutting that removes the above&#45;ground veg..." alt="" coords="242,172,449,216"/>
+<area shape="poly" id="edge11_Node000001_Node000008" title=" " alt="" coords="194,173,229,179,223,180,194,178"/>
+<area shape="rect" id="Node000003" href="$namespaceNoctua.html#affc433b24a90eedcd4d422ab213c7eae" title="How many of trials independent animals die today, each with probability probability: one binomial dra..." alt="" coords="517,29,684,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="376,117,431,92,496,67,526,61,520,63,498,72,433,97,378,122"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Larva.html#a9210a9323b39469f011d37301a99927e" title="True for a cohort (an object holding a block of member identities)." alt="" coords="514,81,687,109"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="427,119,502,110,497,111,429,124"/>
+<area shape="rect" id="Node000005" href="$namespaceNoctua.html#a605a5c593c00a58760419b2458a1dd2a" title=" " alt="" coords="512,157,690,185"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="428,143,499,156,494,156,428,149"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="561,28,555,20,560,11,575,5,601,3,628,5,644,14,639,14,626,10,601,8,577,10,563,15,560,20,566,30"/>
+<area shape="poly" id="edge10_Node000005_Node000005" title=" " alt="" coords="561,156,555,148,560,139,575,133,601,131,628,133,644,142,639,142,626,138,601,136,577,138,563,143,560,148,566,158"/>
+<area shape="rect" id="Node000006" href="$DailyMortality_8cpp.html#a51a13bc7e60642fca0f78b562498e539" title="True if the animal dies today." alt="" coords="752,157,911,185"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="690,169,739,171,734,171,690,174"/>
+<area shape="poly" id="edge9_Node000006_Node000006" title=" " alt="" coords="792,156,786,148,791,139,806,133,832,131,859,133,875,142,869,142,857,138,831,136,807,138,794,143,791,148,797,158"/>
+<area shape="rect" id="Node000007" href="$DailyMortality_8cpp.html#a2c60bbb28c0feaed8607b3ee3eaa7d63" title="The configured probability held within 0&#45;1." alt="" coords="959,157,1200,185"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="911,169,945,171,940,171,911,174"/>
+<area shape="poly" id="edge8_Node000007_Node000007" title=" " alt="" coords="1037,156,1030,148,1036,139,1052,133,1079,131,1108,133,1126,142,1120,142,1107,138,1079,136,1053,138,1039,143,1036,148,1042,158"/>
+<area shape="rect" id="Node000009" href="$classNoctua__Population__Manager.html#a3e4af1d2eff461f21ce1f8790f6abb77" title="Today&#39;s farm operations at (x, y), as recorded by the landscape; read by the immatures for the cultiv..." alt="" coords="497,209,704,254"/>
+<area shape="poly" id="edge12_Node000008_Node000009" title=" " alt="" coords="450,206,484,214,479,214,449,212"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="Noctua_Larva::DevelopmentRateMultiplier" name="Noctua_Larva::DevelopmentRateMultiplier">
+<area shape="rect" id="Node000001" title="Today&#39;s development&#45;rate multiplier of this larva (NOC&#45;36): 1 for a feeding larva before instar 7 and..." alt="" coords="5,65,212,110"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Base.html#a3d5fe89f0fbe138b7f553197ad0ddc9e" title="Draw this animal&#39;s development&#45;rate multiplier from the ALMaSS random stream (NO&#45;45,..." alt="" coords="260,5,496,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,62,262,53,257,55,213,67"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Larva.html#a9210a9323b39469f011d37301a99927e" title="True for a cohort (an object holding a block of member identities)." alt="" coords="292,74,464,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="212,85,279,87,274,88,212,90"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Larva.html#a45abd43ee483d45925f452ba4bd81b20" title=" " alt="" coords="300,126,456,154"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="212,105,290,122,284,123,212,110"/>
+</map>

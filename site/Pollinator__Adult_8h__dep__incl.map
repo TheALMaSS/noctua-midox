@@ -1,0 +1,9 @@
+<map id="Pollinator/Pollinator_Adult.h" name="Pollinator/Pollinator_Adult.h">
+<area shape="rect" id="Node000001" title="The shared adult base class of the ALMaSS pollinator adults (Eristalis tenax, Sphaerophoria scripta,..." alt="" coords="104,5,253,50"/>
+<area shape="rect" id="Node000002" href="$Lepidoptera__Adult_8h.html" title="Lepidoptera_Adult, the shared base of the Pieris napi and Noctua pronuba adults (between Pollinator_A..." alt="" coords="5,98,170,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="144,63,111,100,107,96,148,59"/>
+<area shape="rect" id="Node000004" href="$Pollinator__Adult_8cpp.html" title="The shared pollinator adult: daily state machine (Step()), pesticide exposure and response (Osmia for..." alt="" coords="194,98,344,143"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="211,58,250,98,245,98,210,64"/>
+<area shape="rect" id="Node000003" href="$Lepidoptera__Adult_8cpp.html" title="The nightly nectar sugar cap of the lepidoptera adults (see Lepidoptera_Adult.h). Deterministic: no r..." alt="" coords="5,191,170,235"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="89,156,90,191,85,190,86,160"/>
+</map>

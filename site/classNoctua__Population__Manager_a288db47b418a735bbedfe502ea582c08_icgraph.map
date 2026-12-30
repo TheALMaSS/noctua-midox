@@ -1,0 +1,5 @@
+<map id="Noctua_Population_Manager::ArrestHostPupation" name="Noctua_Population_Manager::ArrestHostPupation">
+<area shape="rect" id="Node000001" title="Arrest a larva&#39;s pupation from outside (it will not pupate)." alt="" coords="230,14,437,58"/>
+<area shape="rect" id="Node000002" href="$classPopulationCouplings_1_1NoctuaHostAdapter.html#a0d63b3eeccf6aea856dc61cb56102c75" title=" " alt="" coords="5,5,182,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,36,182,39,182,34,217,36"/>
+</map>

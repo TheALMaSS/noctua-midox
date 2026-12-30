@@ -1,0 +1,10 @@
+<map id="Noctua_Population_Manager::CurrentPatchNectar" name="Noctua_Population_Manager::CurrentPatchNectar">
+<area shape="rect" id="Node000001" title="Nectar sugar standing in the flower patch (landscape element) at (x, y) that the live cell map reache..." alt="" coords="5,52,213,96"/>
+<area shape="rect" id="Node000002" href="$classPollinator_1_1FlowerPatchSupply.html#a78824609435122a49ce53e40ac542eb7" title="Food standing in the element at (x, y) that this supply&#39;s species can reach: (1 &#45; s_sp) of the elemen..." alt="" coords="261,52,475,96"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,71,248,73,243,74,213,76"/>
+<area shape="rect" id="Node000003" href="$namespacePollinator.html#aba3aefc01372da2b19ddb3684aa3bc91" title="Nutrient mass (mg) still standing in a flower resource: local quantity x curve quality / curve quanti..." alt="" coords="523,29,761,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="475,59,510,58,505,59,476,64"/>
+<area shape="rect" id="Node000004" href="$classPollinator_1_1FlowerPatchSupply.html#a1f761219b49c6d6237e976ac8d17eaff" title="Whether the element still has a cell with pollen (or nectar) that the live cell map can reach,..." alt="" coords="535,81,749,126"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="475,83,522,90,517,90,475,88"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="595,28,588,20,594,11,612,5,642,3,674,5,693,14,688,14,673,10,642,8,613,10,597,15,593,20,600,30"/>
+</map>

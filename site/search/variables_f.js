@@ -1,0 +1,20 @@
+var searchData=
+[
+  ['seconds_5fused_0',['seconds_used',['../structPollinator_1_1EnergyDaySnapshot.html#ad1e9c46f7ddecbc8a2dee9793736b401',1,'Pollinator::EnergyDaySnapshot']]],
+  ['short_5fterm_5fadded_5fj_1',['short_term_added_j',['../structPollinator_1_1SugarReceipt.html#a2b0c2e8b5c6a7821d580ddbd08e0b1e1',1,'Pollinator::SugarReceipt']]],
+  ['short_5fterm_5fj_2',['short_term_j',['../structPollinator_1_1EnergyPools.html#a160e375685d5fc1718b2498e0abea761',1,'Pollinator::EnergyPools']]],
+  ['shorttermpoolj_3',['shortTermPoolJ',['../structNoctua_1_1AdultEnergy.html#af5392cc81634b82ebc7bb57b9c801cb2',1,'Noctua::AdultEnergy']]],
+  ['stage_4',['stage',['../structNoctua_1_1LarvalDevelopmentState.html#a3caf16e57f5bfd133d60717dbe7b2940',1,'Noctua::LarvalDevelopmentState::stage'],['../structNoctua__Population__Manager_1_1HostView.html#a3c4c87398a1252597ee0b25696eef8ef',1,'Noctua_Population_Manager::HostView::stage']]],
+  ['status_5',['status',['../structNoctua_1_1MoistureExposure.html#a88282ad3f36bc74ecd29275ab17b69cc',1,'Noctua::MoistureExposure']]],
+  ['step_5fdone_6',['step_done',['../structstruct__Noctua.html#ab3dbafc7626ed0996145b8c7f573404f',1,'struct_Noctua']]],
+  ['stockno_7',['StockNo',['../classPollinator_1_1FlowerPatchSupply.html#a0b5285f0e8a4a2503fd52481a0cfb92b',1,'Pollinator::FlowerPatchSupply']]],
+  ['stockunknown_8',['StockUnknown',['../classPollinator_1_1FlowerPatchSupply.html#a6aac662450e72503b5bdb5c117284a12',1,'Pollinator::FlowerPatchSupply']]],
+  ['stockyes_9',['StockYes',['../classPollinator_1_1FlowerPatchSupply.html#a49245a909161410cfed3e3066fbd78c3',1,'Pollinator::FlowerPatchSupply']]],
+  ['storage_5floss_5fj_10',['storage_loss_j',['../structPollinator_1_1SugarReceipt.html#a453ed289d14f7fa719f47f47a7bb5859',1,'Pollinator::SugarReceipt::storage_loss_j'],['../structPollinator_1_1EnergyDayRecord.html#a23e91fe6d23e9da234c331a52332f0b7',1,'Pollinator::EnergyDayRecord::storage_loss_j']]],
+  ['strict_5ftemperature_11',['strict_temperature',['../structActivityEligibility_1_1Thresholds.html#a222a0f5e4416b4bc081096e175b30a4a',1,'ActivityEligibility::Thresholds']]],
+  ['suction_5fmpa_12',['suction_mpa',['../structNoctua_1_1MoistureObservation.html#af9baf7903a321881e65280f2ccd6caf5',1,'Noctua::MoistureObservation']]],
+  ['sugar_5fenergy_5fj_5fper_5fmg_13',['sugar_energy_j_per_mg',['../structPollinator_1_1EnergyParameters.html#ad61fa4ba9da922b83f167bbdb4cf626a',1,'Pollinator::EnergyParameters']]],
+  ['sugardensitymgperm2_14',['sugarDensityMgPerM2',['../structNoctua_1_1PatchNectar.html#aeb9316de374441a7a1024132cafd79a5',1,'Noctua::PatchNectar']]],
+  ['sugarmg_15',['sugarMg',['../structNoctua_1_1PatchNectar.html#a768d490dcefb7b3ccd60241d6a53e6e2',1,'Noctua::PatchNectar']]],
+  ['surface_5fcontact_5fexposure_5fon_16',['surface_contact_exposure_on',['../structPollinator_1_1PesticideParameters.html#afe4af554088fd36ba7b1da688f176748',1,'Pollinator::PesticideParameters']]]
+];

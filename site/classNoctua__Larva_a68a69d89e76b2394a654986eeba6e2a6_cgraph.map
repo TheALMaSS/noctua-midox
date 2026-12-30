@@ -1,0 +1,72 @@
+<map id="Noctua_Larva::st_Pupate" name="Noctua_Larva::st_Pupate">
+<area shape="rect" id="Node000001" title="Pupation: the prepupa dies of parasitism with the year&#39;s parasitism probability (stand&#45;in for the unm..." alt="" coords="5,321,188,349"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Base.html#a3d28dac89633566af78ca1015500685e" title="Pass the body burden to the next stage of the same individual (user decisions X240,..." alt="" coords="238,79,454,106"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,320,155,247,192,202,234,160,268,134,305,112,302,117,271,138,237,164,196,206,160,250,109,322"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Population__Manager.html#a16f855f3925552526d577bef85994464" title="A prepupa completed development: create a pupa at its place, already stepped (stage&#45;day rule,..." alt="" coords="243,174,450,219"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="111,319,164,275,198,251,234,229,250,223,247,227,237,234,201,255,167,279,115,322"/>
+<area shape="rect" id="Node000025" href="$classNoctua__Population__Manager.html#a5e93c32ea3af41e8c30d281d5a2073cf" title="This year&#39;s probability that a pupating prepupa dies of parasitism (fraction), drawn on the year&#39;s fi..." alt="" coords="243,244,450,288"/>
+<area shape="poly" id="edge37_Node000001_Node000025" title=" " alt="" coords="147,319,251,291,247,295,151,323"/>
+<area shape="rect" id="Node000026" href="$classNoctua__Population__Manager.html#a5f43f43392535deb17e9a307f452e78d" title="Count a prepupa killed by the parasitism stand&#45;in at pupation (phenology column)." alt="" coords="243,313,450,358"/>
+<area shape="poly" id="edge38_Node000001_Node000026" title=" " alt="" coords="187,333,229,334,225,337,190,338"/>
+<area shape="rect" id="Node000027" href="$classNoctua__Pupa.html#a9bef96bbc2bba1f16103d46250a8eff2" title="Output only (pattern N8, NO&#45;42): mark that this pupa comes from a larva that entered the 7th instar i..." alt="" coords="236,382,457,427"/>
+<area shape="poly" id="edge39_Node000001_Node000027" title=" " alt="" coords="148,347,251,376,247,379,150,352"/>
+<area shape="rect" id="Node000028" href="$classNoctua__Base.html#abf065278e27af77b86c2ee2e610250b4" title="The animal dies today." alt="" coords="261,451,432,478"/>
+<area shape="poly" id="edge40_Node000001_Node000028" title=" " alt="" coords="112,347,166,392,200,416,237,437,253,444,248,446,235,442,197,421,162,396,113,352"/>
+<area shape="rect" id="Node000029" href="$classNoctua__Base.html#a1d3c6cb7ee0832d3285d734b5cde7bb8" title="The animal became the next stage today and leaves its list." alt="" coords="247,503,446,530"/>
+<area shape="poly" id="edge41_Node000001_Node000029" title=" " alt="" coords="106,347,157,416,194,455,237,488,251,496,246,497,234,492,190,459,153,419,106,352"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Base.html#a897c3feb3f727a1abf7219b61849675c" title="Create an immature at (x, y) (m); throws without a manager." alt="" coords="1073,95,1272,122"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="390,76,498,46,569,30,649,16,734,7,822,3,911,7,997,21,1037,33,1075,49,1140,86,1135,86,1073,54,1035,38,996,26,910,12,822,8,735,12,650,22,571,35,499,51,393,80"/>
+<area shape="rect" id="Node000004" href="$classPollinator_1_1ImmaturePesticideResponse.html#ad4bbf1de5452ad11e21323769a7acb5d" title="The animal becomes its next stage (user decision X240, f): its body burden passes to the successor (T..." alt="" coords="505,70,719,115"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="454,90,492,91,487,94,456,95"/>
+<area shape="rect" id="Node000006" href="$classNoctua__Population__Manager.html#aa653bb656985854b2c47144bda086b00" title="Create number animals of one stage from data, in order; larvae enter the host register and females dr..." alt="" coords="508,174,716,219"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="449,194,495,195,491,198,452,199"/>
+<area shape="rect" id="Node000024" href="$classNoctua__Base.html#a25167cbae517849a2600ca5bd8a18a6a" title="Hand this successor the share of its day of creation that it spent in its new stage (stage&#45;day rule,..." alt="" coords="508,244,716,288"/>
+<area shape="poly" id="edge36_Node000005_Node000024" title=" " alt="" coords="434,217,512,238,507,240,436,222"/>
+<area shape="rect" id="Node000007" href="$classNoctua__EggBatch.html#afeebefccdfb040ab0d6897143ff26af6" title=" " alt="" coords="787,36,977,80"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="647,172,718,125,741,107,766,90,783,85,779,88,769,95,744,111,721,129,651,176"/>
+<area shape="rect" id="Node000009" href="$classNoctua__Female.html#abc8e24a2f39721078e1b007e4c4364ac" title=" " alt="" coords="794,328,970,372"/>
+<area shape="poly" id="edge10_Node000006_Node000009" title=" " alt="" coords="697,217,721,229,736,242,746,254,769,280,826,319,821,320,766,284,742,257,733,245,718,234,697,222"/>
+<area shape="rect" id="Node000014" href="$classNoctua__Larva.html#a5c9fca95ccdcb0bf9f830b42a3b1ba10" title=" " alt="" coords="800,174,964,219"/>
+<area shape="poly" id="edge15_Node000006_Node000014" title=" " alt="" coords="716,194,787,196,782,198,717,199"/>
+<area shape="rect" id="Node000016" href="$classNoctua__Pupa.html#a585896dc18f2b94e75d608af85e93c53" title="Create a pupa at (x, y) with development progress 0&#45;1." alt="" coords="782,243,982,270"/>
+<area shape="poly" id="edge20_Node000006_Node000016" title=" " alt="" coords="715,217,768,229,804,238,799,240,767,234,716,222"/>
+<area shape="rect" id="Node000017" href="$classNoctua__Female.html#aad0f2833e2ade62b50415322881c357f" title="Draw an individual allocation from the ALMaSS random stream, in this order: lifetime eggs (beta scale..." alt="" coords="767,635,997,662"/>
+<area shape="poly" id="edge23_Node000006_Node000017" title=" " alt="" coords="704,217,721,229,737,248,747,266,755,301,759,339,770,384,824,517,870,622,865,620,819,519,765,385,754,340,750,302,742,268,733,251,717,233,704,222"/>
+<area shape="rect" id="Node000023" href="$classNoctua__Population__Manager.html#aea39b497d5e80baa2bb182b81151879f" title="Throws if (x, y) lies outside the landscape." alt="" coords="778,105,986,150"/>
+<area shape="poly" id="edge35_Node000006_Node000023" title=" " alt="" coords="701,171,780,153,775,155,703,176"/>
+<area shape="poly" id="edge7_Node000007_Node000003" title=" " alt="" coords="977,72,1077,91,1072,92,978,77"/>
+<area shape="rect" id="Node000008" href="$namespaceNoctua.html#ad6ccb90f6b219828fab49aeff489c5dc" title="Reject non&#45;finite/negative state and rates rather than silently repair them." alt="" coords="1349,170,1565,215"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="976,47,1049,45,1132,48,1218,59,1302,81,1336,96,1369,116,1424,160,1419,159,1366,120,1334,101,1300,86,1217,64,1131,53,1049,50,978,52"/>
+<area shape="poly" id="edge9_Node000008_Node000008" title=" " alt="" coords="1404,169,1402,160,1411,151,1429,146,1457,144,1487,146,1507,155,1502,155,1486,151,1457,149,1430,151,1414,156,1407,162,1408,171"/>
+<area shape="rect" id="Node000010" href="$classLepidoptera__Adult.html#ae0d774f27e2509118696b25cc6890018" title=" " alt="" coords="1099,290,1246,335"/>
+<area shape="poly" id="edge11_Node000009_Node000010" title=" " alt="" coords="970,336,1086,323,1081,325,971,341"/>
+<area shape="rect" id="Node000012" href="$classPollinator__Adult.html#a59e5d7758a97afc8927b669d3dbb45f4" title="Set the pool capacities and opening energy (J). Called once, at creation, by the species (capacities ..." alt="" coords="1067,360,1278,404"/>
+<area shape="poly" id="edge13_Node000009_Node000012" title=" " alt="" coords="970,357,1054,368,1049,369,971,362"/>
+<area shape="rect" id="Node000013" href="$classPollinator__Adult.html#acb26b261890f2e6c9885b8ab8ca3fcc7" title="Give the adult an empty gut of the given volume and the species&#39; energy values. Called once,..." alt="" coords="1078,428,1268,456"/>
+<area shape="poly" id="edge14_Node000009_Node000013" title=" " alt="" coords="932,370,986,393,1045,414,1075,424,1070,424,1044,419,985,398,932,376"/>
+<area shape="rect" id="Node000011" href="$classPollinator__Adult.html#a703c2b841d81aed7d3675d7922bd2bda" title="Create an adult at (x, y)." alt="" coords="1360,290,1554,335"/>
+<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="1247,310,1347,312,1341,313,1248,315"/>
+<area shape="poly" id="edge16_Node000014_Node000003" title=" " alt="" coords="963,172,995,160,1019,145,1044,132,1068,126,1063,128,1046,136,1022,150,998,164,966,177"/>
+<area shape="rect" id="Node000015" href="$namespaceNoctua.html#ab3010a57d76320570a8c99e2afd77a6d" title=" " alt="" coords="1045,170,1301,215"/>
+<area shape="poly" id="edge17_Node000014_Node000015" title=" " alt="" coords="964,193,1032,194,1027,195,965,198"/>
+<area shape="poly" id="edge18_Node000015_Node000008" title=" " alt="" coords="1301,190,1336,192,1331,193,1302,195"/>
+<area shape="poly" id="edge19_Node000015_Node000015" title=" " alt="" coords="1119,169,1117,160,1127,151,1145,146,1173,144,1203,146,1223,155,1218,155,1202,151,1173,149,1146,151,1129,156,1123,162,1124,171"/>
+<area shape="poly" id="edge21_Node000016_Node000003" title=" " alt="" coords="977,240,995,229,1006,218,1012,207,1018,182,1024,156,1031,144,1043,132,1061,123,1057,126,1046,136,1035,147,1029,158,1023,183,1017,209,1010,221,998,233,980,245"/>
+<area shape="poly" id="edge22_Node000016_Node000008" title=" " alt="" coords="981,251,1133,243,1301,225,1352,218,1347,219,1301,230,1133,248,983,256"/>
+<area shape="rect" id="Node000018" href="$namespaceNoctua.html#a9250acdf1d60f662946c91850d42cfbd" title=" " alt="" coords="1356,703,1558,730"/>
+<area shape="poly" id="edge24_Node000017_Node000018" title=" " alt="" coords="997,659,1343,703,1338,703,997,665"/>
+<area shape="rect" id="Node000019" href="$namespaceNoctua.html#a90f2f35a166f3d19544f3ef2c85b469c" title="Lexicographic rank in [0, EggBatchPlanCount). Exact conservation and bounds." alt="" coords="1058,740,1288,768"/>
+<area shape="poly" id="edge26_Node000017_Node000019" title=" " alt="" coords="923,660,1120,734,1115,734,922,666"/>
+<area shape="rect" id="Node000020" href="$namespaceNoctua.html#a36c92f28368554c8322d41c6df5102f0" title=" " alt="" coords="1078,816,1268,860"/>
+<area shape="poly" id="edge29_Node000017_Node000020" title=" " alt="" coords="899,660,962,715,1046,777,1103,809,1098,808,1043,782,958,719,898,666"/>
+<area shape="rect" id="Node000021" href="$namespaceNoctua.html#a11b1d9c0802fe2a4f40d2cc7a68cc449" title=" " alt="" coords="1074,504,1272,548"/>
+<area shape="poly" id="edge31_Node000017_Node000021" title=" " alt="" coords="904,632,966,596,1044,558,1061,554,1066,553,1046,563,968,601,907,637"/>
+<area shape="rect" id="Node000022" href="$namespaceNoctua.html#a209c82e84b0964607f0ca8d5edfc7c31" title=" " alt="" coords="1076,597,1270,642"/>
+<area shape="poly" id="edge33_Node000017_Node000022" title=" " alt="" coords="997,634,1063,630,1058,631,998,640"/>
+<area shape="poly" id="edge25_Node000018_Node000018" title=" " alt="" coords="1409,701,1401,694,1407,684,1426,678,1457,676,1491,679,1510,688,1505,688,1490,684,1457,681,1427,683,1411,688,1407,694,1414,703"/>
+<area shape="poly" id="edge27_Node000019_Node000018" title=" " alt="" coords="1283,737,1338,732,1343,732,1284,742"/>
+<area shape="poly" id="edge28_Node000019_Node000019" title=" " alt="" coords="1125,739,1117,731,1123,721,1142,716,1173,713,1207,716,1226,726,1221,725,1206,721,1173,719,1143,721,1126,726,1122,731,1130,741"/>
+<area shape="poly" id="edge30_Node000020_Node000020" title=" " alt="" coords="1120,813,1117,805,1127,796,1145,791,1173,789,1203,791,1223,801,1218,800,1202,797,1173,794,1146,796,1129,801,1123,807,1124,817"/>
+<area shape="poly" id="edge32_Node000021_Node000021" title=" " alt="" coords="1119,502,1117,493,1127,484,1145,479,1173,477,1203,479,1223,488,1218,488,1202,485,1173,482,1146,484,1129,489,1123,495,1124,504"/>
+<area shape="poly" id="edge34_Node000022_Node000022" title=" " alt="" coords="1119,595,1117,587,1127,578,1145,572,1173,570,1203,573,1223,582,1218,581,1202,578,1173,576,1146,578,1129,582,1123,588,1124,598"/>
+</map>

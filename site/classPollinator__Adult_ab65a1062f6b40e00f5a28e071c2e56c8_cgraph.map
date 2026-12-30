@@ -1,0 +1,20 @@
+<map id="Pollinator_Adult::PesticideExposureAtFeedingSite" name="Pollinator_Adult::PesticideExposureAtFeedingSite">
+<area shape="rect" id="Node000001" title="Pesticide exposure at a place where she feeds: contact with the plant surfaces, (TKTD) topical oversp..." alt="" coords="5,144,197,189"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html#a6cbe726755e3bcf8b1792b215b2fbfde" title="TKTD only: the hours (0&#45;23) of today in which she can be exposed, written to a_hours (24 flags)." alt="" coords="259,5,450,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="126,142,178,101,243,60,260,55,255,58,246,65,181,105,130,146"/>
+<area shape="rect" id="Node000003" href="$classPollinator__Adult.html#a7027818d012b7ff940a7877b793981f4" title="Pesticide from contact with the plant surfaces at (x, y) (engine on)." alt="" coords="245,75,465,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="185,141,258,122,254,125,187,146"/>
+<area shape="rect" id="Node000007" href="$classPollinator__Adult.html#a45489a1a0b098a4a29a28c79d3ecb08f" title=" " alt="" coords="245,144,465,189"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="197,164,232,165,227,167,198,169"/>
+<area shape="rect" id="Node000008" href="$classPollinator__Adult.html#aed9a194620669326f6c8888e0449bf3d" title="TKTD topical overspray in an element sprayed today (Osmia DoTopicalOverspray())." alt="" coords="252,213,458,258"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="186,187,259,208,254,210,186,192"/>
+<area shape="rect" id="Node000004" href="$classPollinator__Adult.html#a2ee96a51a829508af6e746f05c11e273" title="The species&#39; pesticide values (a static of the species adult, set by its SetParameterValues() from it..." alt="" coords="513,179,695,223"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="433,117,466,129,551,171,545,171,464,134,433,123"/>
+<area shape="poly" id="edge4_Node000004_Node000001" title=" " alt="" coords="571,223,522,252,466,273,404,287,354,293,305,289,244,273,212,259,182,241,134,202,136,197,185,237,215,255,246,268,305,284,354,288,403,282,464,268,520,247,566,224"/>
+<area shape="rect" id="Node000005" href="$classPollinator__Adult.html#a3243931c363a5c02a9d57a7eda9f7b20" title="The day&#39;s second pesticide death draw, after the species&#39; background mortality (Osmia_Female::st_Deve..." alt="" coords="743,179,935,223"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="696,198,731,201,725,201,696,204"/>
+<area shape="rect" id="Node000006" href="$classPollinator__Adult.html#a8fe36164696271b5acd3e46519ea0e18" title="Count a pesticide death in the species&#39; own output (default: the species counts no adult causes of de..." alt="" coords="983,179,1160,223"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="935,198,969,201,964,201,935,204"/>
+<area shape="poly" id="edge8_Node000007_Node000004" title=" " alt="" coords="465,179,500,186,495,186,466,184"/>
+<area shape="poly" id="edge10_Node000008_Node000004" title=" " alt="" coords="458,219,500,215,495,216,459,224"/>
+</map>

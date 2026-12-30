@@ -1,0 +1,13 @@
+<map id="Noctua_Base::CanProcessDay" name="Noctua_Base::CanProcessDay">
+<area shape="rect" id="Node000001" title="True if the animal is alive and has not yet completed today&#39;s step." alt="" coords="476,84,691,112"/>
+<area shape="rect" id="Node000002" href="$classNoctua__EggBatch.html#aa6ecd53d6dd5e25fa500a9857be5b301" title="The batch&#39;s day: a switch over NoctuaState (Initial, then Develop)." alt="" coords="245,5,417,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="525,79,427,48,386,36,386,31,429,43,530,78"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Larva.html#a58919ba9d70230f35aa7af1074447269" title=" " alt="" coords="257,57,404,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="458,85,405,82,405,76,463,85"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Pupa.html#a12ef52ff3935e3cc4169a1e748a43618" title="The pupa&#39;s day: a switch over NoctuaState (Initial, then Develop)." alt="" coords="259,109,402,137"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="458,111,403,119,402,113,463,110"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Base.html#afc87a54d680d171adba822f08aea1a35" title="This animal&#39;s stage for the winter&#45;onset rule (WinterOnsetMortalityOccurs)." alt="" coords="234,161,428,189"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="529,117,429,151,386,163,385,158,427,146,523,117"/>
+<area shape="rect" id="Node000006" href="$classNoctua__Base.html#ae122d967ba27be697095589ddc402c0c" title="Start of the day, before any animal steps (scheduler BeginStep pass: eggs, then larvae,..." alt="" coords="5,161,186,189"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="215,175,186,178,186,173,221,175"/>
+</map>

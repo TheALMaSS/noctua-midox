@@ -1,0 +1,7 @@
+<map id="Noctua::AdultTiming" name="Noctua::AdultTiming">
+<area shape="rect" id="Node000001" title=" " alt="" coords="158,106,313,134"/>
+<area shape="rect" id="Node000002" href="$structNoctua_1_1AdultTimingParameters.html" title=" " alt="" coords="5,5,234,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,41,223,105,217,106,145,46"/>
+<area shape="rect" id="Node000003" href="$structNoctua_1_1AdultTimingState.html" title="The adult clock&#39;s state, changed only by AdultTiming::AdvanceDay()." alt="" coords="257,5,446,33"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="336,44,300,84,263,108,261,103,296,80,331,46"/>
+</map>

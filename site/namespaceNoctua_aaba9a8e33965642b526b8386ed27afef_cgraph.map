@@ -1,0 +1,7 @@
+<map id="Noctua::NearestBlockWithValue" name="Noctua::NearestBlockWithValue">
+<area shape="rect" id="Node000001" title="The first block, in WaterCellSearchOffsets() order, that has a value." alt="" coords="5,29,198,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="52,28,51,19,59,10,76,5,102,3,129,5,148,14,142,14,128,10,101,8,77,10,62,15,56,21,58,29"/>
+<area shape="rect" id="Node000002" href="$namespaceNoctua.html#a39948b97978955bf0e097ab3933bfebf" title="The 10 m blocks a water cell searches for a land soil&#45;moisture value, nearest first (user decisions X..." alt="" coords="246,38,474,66"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="198,49,233,51,227,52,198,54"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="316,36,309,29,314,19,332,13,360,11,390,14,408,23,403,22,389,19,360,16,333,18,318,23,314,29,321,38"/>
+</map>

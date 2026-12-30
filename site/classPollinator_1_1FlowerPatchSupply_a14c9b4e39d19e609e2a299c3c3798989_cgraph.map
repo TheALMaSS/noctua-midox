@@ -1,0 +1,10 @@
+<map id="Pollinator::FlowerPatchSupply::RebuildCatalogues" name="Pollinator::FlowerPatchSupply::RebuildCatalogues">
+<area shape="rect" id="Node000001" title="Rebuild today&#39;s pollen and nectar patch catalogues from the elements&#39; standing food (attractiveness =..." alt="" coords="5,64,220,109"/>
+<area shape="rect" id="Node000002" href="$namespacePollinator.html#a2c567ba4cf2cdb91868332fe4e084be0" title="A cell inside a landscape element where a female can reach it: its centroid if that lies inside,..." alt="" coords="271,29,488,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="220,70,258,67,252,68,221,75"/>
+<area shape="rect" id="Node000003" href="$classPollinator_1_1FoodPatchCatalogue.html#a89c15ce568a18517d3a99009d65c2fc6" title="Replace the patches with today&#39;s, on a landscape of this size (m)." alt="" coords="268,99,491,143"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="220,98,255,104,249,105,220,103"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="329,27,327,19,336,10,353,5,379,3,408,5,427,14,421,14,407,10,379,8,354,10,339,15,332,21,334,30"/>
+<area shape="rect" id="Node000004" href="$classPollinator_1_1FoodPatchCatalogue.html#a6e8a11c77df834ea7f25f180ebe60003" title="Grid cell (along one axis) of a position." alt="" coords="539,99,762,143"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="491,118,526,121,521,121,492,124"/>
+</map>

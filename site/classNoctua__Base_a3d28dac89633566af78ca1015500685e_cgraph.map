@@ -1,0 +1,7 @@
+<map id="Noctua_Base::PassPesticideTo" name="Noctua_Base::PassPesticideTo">
+<area shape="rect" id="Node000001" title="Pass the body burden to the next stage of the same individual (user decisions X240,..." alt="" coords="5,36,222,64"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Base.html#a897c3feb3f727a1abf7219b61849675c" title="Create an immature at (x, y) (m); throws without a manager." alt="" coords="277,5,476,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="222,35,264,32,259,33,222,40"/>
+<area shape="rect" id="Node000003" href="$classPollinator_1_1ImmaturePesticideResponse.html#ad4bbf1de5452ad11e21323769a7acb5d" title="The animal becomes its next stage (user decision X240, f): its body burden passes to the successor (T..." alt="" coords="270,57,484,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="222,59,257,65,251,66,222,65"/>
+</map>

@@ -1,0 +1,49 @@
+<map id="Noctua_Female::FlyToLayingSite" name="Noctua_Female::FlyToLayingSite">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,414,238,442"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html#a06922a8ee0a02c9f2e3bbe9131305937" title="Try a flight of seconds at today&#39;s flight power, keeping the survival reserve." alt="" coords="289,354,490,382"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="186,411,312,384,307,387,187,416"/>
+<area shape="rect" id="Node000019" href="$classNoctua__Population__Manager.html#a19a5b8f967865ae1bad46a0fe30d769f" title="Host&#45;habitat polygons with a cell within range_m of (x, y) (toroidal distance), from the catalogue bu..." alt="" coords="286,405,493,450"/>
+<area shape="poly" id="edge26_Node000001_Node000019" title=" " alt="" coords="238,425,272,427,267,428,238,430"/>
+<area shape="rect" id="Node000020" href="$classNoctua__Female.html#aaf5083b3247dffa1753c1e25e4dcc9ed" title="Move to (x, y), spending distance_m of tonight&#39;s allowance." alt="" coords="299,474,480,502"/>
+<area shape="poly" id="edge27_Node000001_Node000020" title=" " alt="" coords="187,439,312,469,307,471,186,445"/>
+<area shape="rect" id="Node000003" href="$classPollinator__Adult.html#a0628de6124f9ca198cbfa963ee3428e8" title="Energy she still has to call on today (J): both pools plus the energy of the nectar in her gut (Polli..." alt="" coords="832,5,1009,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="399,352,454,281,494,238,539,199,612,151,689,111,764,78,834,54,829,57,766,83,691,116,614,156,543,203,498,242,458,285,402,355"/>
+<area shape="rect" id="Node000006" href="$classPollinator__Adult.html#a1666dd7e91b803c09ea4f41511e9fc01" title="Seconds of today not yet paid for (86,400 &#45; used)." alt="" coords="1080,355,1258,399"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="490,368,541,369,1067,375,1063,379,541,374,490,373"/>
+<area shape="rect" id="Node000007" href="$classPollinator__Adult.html#a3a4740814e65520f1d8471d3f3a5ad95" title=" " alt="" coords="558,213,759,258"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="419,351,595,266,600,264,421,356"/>
+<area shape="rect" id="Node000016" href="$classPollinator__Adult.html#a3aa00e20669b87b6787a335f9e7bdace" title="Return the gut, pools, clock and day record to a saved state." alt="" coords="568,435,750,479"/>
+<area shape="poly" id="edge22_Node000002_Node000016" title=" " alt="" coords="457,379,494,391,542,413,578,429,572,429,540,418,492,395,457,385"/>
+<area shape="rect" id="Node000017" href="$classPollinator__Adult.html#aa029c1ba76e6fb34c6073a594de01cd6" title="The gut, pools, clock and day record now (for a flight trial)." alt="" coords="541,503,776,531"/>
+<area shape="poly" id="edge23_Node000002_Node000017" title=" " alt="" coords="476,379,495,391,507,403,514,416,519,442,525,467,532,478,543,490,548,496,543,494,539,494,527,482,520,469,514,443,509,418,502,406,491,395,475,385"/>
+<area shape="rect" id="Node000018" href="$classPollinator__Adult.html#a6c1c8c826e95d9537ec62462a0f1a94c" title="Energy the rest of her 24 h day costs at resting power (J): the survival reserve a flight must leave ..." alt="" coords="566,315,751,359"/>
+<area shape="poly" id="edge24_Node000002_Node000018" title=" " alt="" coords="489,354,553,349,548,350,491,359"/>
+<area shape="rect" id="Node000004" href="$classPollinator__Adult.html#a3b03f3ef553745450c68b395c4145e68" title="Energy assimilated from nectar_ul of nectar at the species values (J)." alt="" coords="1081,63,1256,107"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1010,46,1068,61,1063,62,1010,51"/>
+<area shape="rect" id="Node000005" href="$namespacePollinator.html#a5da23ad33eae907910501f5cbd852e3c" title="Energy assimilated from a volume of nectar (J): volume x solution density x sugar fraction x sugar en..." alt="" coords="1321,71,1504,99"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1256,82,1308,85,1303,85,1257,88"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="1371,70,1364,62,1370,53,1386,47,1413,45,1441,47,1458,56,1453,56,1440,52,1413,50,1387,52,1373,57,1370,62,1376,71"/>
+<area shape="poly" id="edge17_Node000007_Node000006" title=" " alt="" coords="742,256,1073,349,1068,351,742,261"/>
+<area shape="rect" id="Node000008" href="$classPollinator__Adult.html#a489c1fc75e396a3f56c47aae9845f31e" title=" " alt="" coords="826,213,1015,258"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="759,233,814,235,808,236,760,238"/>
+<area shape="rect" id="Node000014" href="$classPollinator__Adult.html#a5f999677629a1eb873061ad7bf6ddec7" title=" " alt="" coords="824,144,1017,189"/>
+<area shape="poly" id="edge18_Node000007_Node000014" title=" " alt="" coords="745,210,821,192,816,194,747,215"/>
+<area shape="rect" id="Node000015" href="$classPollinator__Adult.html#ab56a71d9d5b604f13e5002ea95d9d04f" title=" " alt="" coords="827,75,1014,119"/>
+<area shape="poly" id="edge21_Node000007_Node000015" title=" " alt="" coords="690,211,750,170,823,129,839,125,835,127,826,134,753,175,693,215"/>
+<area shape="poly" id="edge15_Node000008_Node000004" title=" " alt="" coords="998,210,1015,199,1031,179,1038,159,1046,138,1063,118,1068,117,1072,114,1067,122,1050,141,1043,161,1036,182,1018,203,1000,215"/>
+<area shape="poly" id="edge11_Node000008_Node000006" title=" " alt="" coords="986,256,1018,275,1034,290,1043,305,1052,319,1066,334,1086,348,1081,347,1063,338,1047,323,1038,308,1030,294,1015,279,985,261"/>
+<area shape="rect" id="Node000009" href="$classPollinator__Adult.html#ac3f2489aa2be084b75c5c8a3164ae369" title=" " alt="" coords="1078,183,1260,211"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="1014,218,1065,213,1060,214,1016,224"/>
+<area shape="rect" id="Node000010" href="$classPollinator__Adult.html#af2f2b8203cb1923c0a050aa1c5425efa" title=" " alt="" coords="1083,235,1254,279"/>
+<area shape="poly" id="edge10_Node000008_Node000010" title=" " alt="" coords="1015,241,1070,248,1065,249,1015,246"/>
+<area shape="rect" id="Node000011" href="$classPollinator__Adult.html#a045a5e678f24053da25713af3bd97bc5" title="Volumes that would pass on from the gut in seconds at the turnover rates, never more than it holds (µ..." alt="" coords="1065,131,1273,159"/>
+<area shape="poly" id="edge12_Node000008_Node000011" title=" " alt="" coords="988,210,1015,199,1039,184,1064,169,1084,165,1089,163,1066,174,1042,188,1018,203,990,215"/>
+<area shape="rect" id="Node000012" href="$classPollinator__Adult.html#a3e7913bb72352c549794a03023b0ca04" title=" " alt="" coords="1325,243,1500,287"/>
+<area shape="poly" id="edge16_Node000008_Node000012" title=" " alt="" coords="974,256,1026,277,1065,289,1128,296,1192,297,1253,292,1312,286,1307,287,1254,297,1192,302,1127,302,1064,294,1024,282,974,261"/>
+<area shape="poly" id="edge13_Node000011_Node000012" title=" " alt="" coords="1239,157,1274,169,1327,199,1375,234,1369,233,1325,203,1272,174,1239,162"/>
+<area shape="rect" id="Node000013" href="$classPollinator__Adult.html#a7e16e85baa1864099eb5dd7b7090b6f1" title=" " alt="" coords="1326,123,1499,167"/>
+<area shape="poly" id="edge14_Node000011_Node000013" title=" " alt="" coords="1273,142,1314,145,1308,145,1274,148"/>
+<area shape="poly" id="edge20_Node000014_Node000004" title=" " alt="" coords="990,141,1086,112,1081,114,992,146"/>
+<area shape="poly" id="edge19_Node000014_Node000011" title=" " alt="" coords="1017,155,1052,155,1046,156,1018,161"/>
+<area shape="poly" id="edge25_Node000018_Node000006" title=" " alt="" coords="752,342,1067,368,1062,369,752,347"/>
+</map>

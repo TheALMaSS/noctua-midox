@@ -1,0 +1,8 @@
+<map id="Pollinator_Adult::EnergyAvailableJ" name="Pollinator_Adult::EnergyAvailableJ">
+<area shape="rect" id="Node000001" title="Energy she still has to call on today (J): both pools plus the energy of the nectar in her gut (Polli..." alt="" coords="5,21,183,66"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html#a3b03f3ef553745450c68b395c4145e68" title="Energy assimilated from nectar_ul of nectar at the species values (J)." alt="" coords="231,21,406,66"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="183,41,218,43,212,43,183,46"/>
+<area shape="rect" id="Node000003" href="$namespacePollinator.html#a5da23ad33eae907910501f5cbd852e3c" title="Energy assimilated from a volume of nectar (J): volume x solution density x sugar fraction x sugar en..." alt="" coords="454,29,637,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="406,41,441,43,436,43,407,46"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="507,28,500,20,505,11,521,5,546,3,572,5,588,14,583,14,571,10,546,8,522,10,509,15,506,20,511,30"/>
+</map>

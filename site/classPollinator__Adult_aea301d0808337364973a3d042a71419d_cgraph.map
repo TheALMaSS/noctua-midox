@@ -1,0 +1,33 @@
+<map id="Pollinator_Adult::CloseEnergyDay" name="Pollinator_Adult::CloseEnergyDay">
+<area shape="rect" id="Node000001" title="Close today&#39;s account: pay the rest of the day at resting power (in steps, fat mobilised before each)..." alt="" coords="5,96,245,124"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html#a1666dd7e91b803c09ea4f41511e9fc01" title="Seconds of today not yet paid for (86,400 &#45; used)." alt="" coords="797,5,974,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="245,95,782,36,780,42,246,100"/>
+<area shape="rect" id="Node000003" href="$classPollinator__Adult.html#a3a4740814e65520f1d8471d3f3a5ad95" title=" " alt="" coords="293,143,493,187"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="196,122,280,140,275,143,197,127"/>
+<area shape="poly" id="edge14_Node000003_Node000002" title=" " alt="" coords="475,139,790,53,785,56,477,145"/>
+<area shape="rect" id="Node000004" href="$classPollinator__Adult.html#a489c1fc75e396a3f56c47aae9845f31e" title=" " alt="" coords="543,143,731,187"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="493,162,530,164,525,166,494,168"/>
+<area shape="rect" id="Node000012" href="$classPollinator__Adult.html#a5f999677629a1eb873061ad7bf6ddec7" title=" " alt="" coords="541,232,733,277"/>
+<area shape="poly" id="edge15_Node000003_Node000012" title=" " alt="" coords="456,185,563,226,557,227,456,190"/>
+<area shape="rect" id="Node000013" href="$classPollinator__Adult.html#ab56a71d9d5b604f13e5002ea95d9d04f" title=" " alt="" coords="544,301,731,346"/>
+<area shape="poly" id="edge18_Node000003_Node000013" title=" " alt="" coords="417,185,472,236,506,263,542,287,554,295,548,294,540,291,503,267,469,240,415,190"/>
+<area shape="poly" id="edge6_Node000004_Node000002" title=" " alt="" coords="681,140,732,107,755,83,765,72,780,60,788,58,793,56,783,65,768,76,759,87,735,111,683,145"/>
+<area shape="rect" id="Node000005" href="$classPollinator__Adult.html#ac3f2489aa2be084b75c5c8a3164ae369" title=" " alt="" coords="794,74,977,102"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="696,140,781,110,809,105,804,107,782,116,698,145"/>
+<area shape="rect" id="Node000006" href="$classPollinator__Adult.html#af2f2b8203cb1923c0a050aa1c5425efa" title=" " alt="" coords="800,125,971,170"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="731,156,787,154,782,155,732,161"/>
+<area shape="rect" id="Node000007" href="$classPollinator__Adult.html#a045a5e678f24053da25713af3bd97bc5" title="Volumes that would pass on from the gut in seconds at the turnover rates, never more than it holds (µ..." alt="" coords="781,244,990,272"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="689,185,782,224,822,239,817,239,780,229,688,191"/>
+<area shape="rect" id="Node000008" href="$classPollinator__Adult.html#a3e7913bb72352c549794a03023b0ca04" title=" " alt="" coords="1042,176,1217,221"/>
+<area shape="poly" id="edge13_Node000004_Node000008" title=" " alt="" coords="732,175,782,180,1029,195,1023,196,781,185,732,180"/>
+<area shape="rect" id="Node000010" href="$classPollinator__Adult.html#a3b03f3ef553745450c68b395c4145e68" title="Energy assimilated from nectar_ul of nectar at the species values (J)." alt="" coords="798,296,973,341"/>
+<area shape="poly" id="edge10_Node000004_Node000010" title=" " alt="" coords="687,185,735,218,750,235,759,251,768,267,783,282,790,289,785,287,780,286,763,270,754,254,746,238,732,222,686,191"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="944,241,1024,224,1029,223,945,247"/>
+<area shape="rect" id="Node000009" href="$classPollinator__Adult.html#a7e16e85baa1864099eb5dd7b7090b6f1" title=" " alt="" coords="1043,245,1216,290"/>
+<area shape="poly" id="edge9_Node000007_Node000009" title=" " alt="" coords="990,260,1030,264,1025,264,990,265"/>
+<area shape="rect" id="Node000011" href="$namespacePollinator.html#a5da23ad33eae907910501f5cbd852e3c" title="Energy assimilated from a volume of nectar (J): volume x solution density x sugar fraction x sugar en..." alt="" coords="1038,338,1221,366"/>
+<area shape="poly" id="edge11_Node000010_Node000011" title=" " alt="" coords="974,328,1025,337,1020,337,973,333"/>
+<area shape="poly" id="edge12_Node000011_Node000011" title=" " alt="" coords="1088,336,1081,329,1086,319,1103,313,1129,311,1158,314,1175,323,1170,322,1157,319,1129,316,1104,318,1090,323,1086,329,1092,338"/>
+<area shape="poly" id="edge16_Node000012_Node000007" title=" " alt="" coords="734,253,768,256,763,257,734,259"/>
+<area shape="poly" id="edge17_Node000012_Node000010" title=" " alt="" coords="727,275,785,292,780,292,726,280"/>
+</map>

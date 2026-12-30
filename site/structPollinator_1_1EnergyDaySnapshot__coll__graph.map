@@ -1,0 +1,11 @@
+<map id="Pollinator::EnergyDaySnapshot" name="Pollinator::EnergyDaySnapshot">
+<area shape="rect" id="Node000001" title="The gut, pools, day clock and day record of an adult at one moment: saved before a flight that is kep..." alt="" coords="100,229,323,257"/>
+<area shape="rect" id="Node000002" href="$structPollinator_1_1GutContents.html" title="Volumes in the gut (µL), nectar and pollen separately (Eristalis formal model p. 23: gut filling is t..." alt="" coords="5,5,178,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,49,69,72,62,100,61,128,69,155,88,179,113,199,140,215,169,228,164,228,138,219,110,204,84,183,64,157,55,129,56,99,64,70,78,44"/>
+<area shape="rect" id="Node000004" href="$structPollinator_1_1EnergyDayRecord.html" title="One adult&#39;s energy flows for one day (Pollinator_Adult::EnergyDay())." alt="" coords="108,128,315,156"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="105,44,125,74,149,102,185,127,180,128,146,106,121,78,105,49"/>
+<area shape="rect" id="Node000003" href="$structPollinator_1_1EnergyPools.html" title="Energy in, or capacities of, the two pools (J)." alt="" coords="218,5,389,33"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="332,42,342,56,351,84,351,108,344,132,330,157,311,181,287,202,241,231,239,226,284,197,307,178,325,155,339,129,346,107,345,85,337,58,331,47"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="287,44,223,130,220,126,282,47"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="214,170,214,230,209,227,209,173"/>
+</map>

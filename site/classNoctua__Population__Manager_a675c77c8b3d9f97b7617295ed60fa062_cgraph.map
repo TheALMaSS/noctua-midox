@@ -1,0 +1,7 @@
+<map id="Noctua_Population_Manager::TakeNectarSugar" name="Noctua_Population_Manager::TakeNectarSugar">
+<area shape="rect" id="Node000001" title="Remove up to sugarMg of nectar sugar from the patch at (x, y)." alt="" coords="5,5,213,50"/>
+<area shape="rect" id="Node000002" href="$classPollinator_1_1FlowerPatchSupply.html#acf55d83fb9f51a93c1bfd1076fcd14ad" title="Remove up to nutrient_mg of nectar sugar or pollen nutrient from the stocked cells of an element,..." alt="" coords="261,5,475,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,25,248,27,243,28,213,30"/>
+<area shape="rect" id="Node000003" href="$classPollinator_1_1FlowerPatchSupply.html#a6e2ee499685c75070fac90843b1d387d" title=" " alt="" coords="523,5,737,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="475,25,510,28,505,28,476,30"/>
+</map>

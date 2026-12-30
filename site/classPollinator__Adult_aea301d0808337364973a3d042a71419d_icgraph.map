@@ -1,0 +1,5 @@
+<map id="Pollinator_Adult::CloseEnergyDay" name="Pollinator_Adult::CloseEnergyDay">
+<area shape="rect" id="Node000001" title="Close today&#39;s account: pay the rest of the day at resting power (in steps, fat mobilised before each)..." alt="" coords="272,5,511,33"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Female.html#abff957164687d81d59f43b96ca859637" title="Lay today&#39;s due egg batch, if any." alt="" coords="5,5,224,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="254,19,224,22,224,17,259,19"/>
+</map>

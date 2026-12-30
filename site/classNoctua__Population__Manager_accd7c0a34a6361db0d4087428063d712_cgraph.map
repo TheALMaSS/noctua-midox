@@ -1,0 +1,11 @@
+<map id="Noctua_Population_Manager::FindHost" name="Noctua_Population_Manager::FindHost">
+<area shape="rect" id="Node000001" title="The live larva with this identity, or nullopt." alt="" coords="5,36,213,81"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a6d163924e2a69f04c334aa7a411eb64e" title="The live larva holding identity id (individual or cohort), or nullptr." alt="" coords="261,5,468,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,43,248,41,243,42,214,48"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Larva.html#a45abd43ee483d45925f452ba4bd81b20" title=" " alt="" coords="287,74,442,102"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="213,68,274,77,269,77,213,73"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Larva.html#a350b39524152d329e618ecbba77acccb" title="True if id is a live member of this larva (its own identity, for an individual)." alt="" coords="516,14,713,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="468,25,503,27,498,28,469,30"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Larva.html#a9210a9323b39469f011d37301a99927e" title="True for a cohort (an object holding a block of member identities)." alt="" coords="761,14,934,42"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="714,25,748,28,743,28,714,30"/>
+</map>

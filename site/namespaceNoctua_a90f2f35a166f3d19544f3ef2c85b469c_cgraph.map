@@ -1,0 +1,7 @@
+<map id="Noctua::EggBatchPlanFromRank" name="Noctua::EggBatchPlanFromRank">
+<area shape="rect" id="Node000001" title="Lexicographic rank in [0, EggBatchPlanCount). Exact conservation and bounds." alt="" coords="5,29,236,57"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="75,28,68,20,74,11,92,5,121,3,151,5,170,14,164,14,150,10,120,8,93,10,77,15,74,20,81,29"/>
+<area shape="rect" id="Node000002" href="$namespaceNoctua.html#a9250acdf1d60f662946c91850d42cfbd" title=" " alt="" coords="284,29,486,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="236,41,271,43,265,43,236,46"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="340,28,333,20,338,11,356,5,385,3,416,5,434,14,429,14,415,10,385,8,357,10,342,15,338,20,345,30"/>
+</map>

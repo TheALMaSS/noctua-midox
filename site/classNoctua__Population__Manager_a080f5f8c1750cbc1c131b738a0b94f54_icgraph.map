@@ -1,0 +1,5 @@
+<map id="Noctua_Population_Manager::LayClutch" name="Noctua_Population_Manager::LayClutch">
+<area shape="rect" id="Node000001" title="Create the female&#39;s clutch at her place and count it." alt="" coords="272,5,479,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Female.html#abff957164687d81d59f43b96ca859637" title="Lay today&#39;s due egg batch, if any." alt="" coords="5,14,224,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="254,28,224,30,224,25,259,28"/>
+</map>

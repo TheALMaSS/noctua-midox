@@ -1,0 +1,33 @@
+<map id="Noctua/Noctua_Population_Manager.h" name="Noctua/Noctua_Population_Manager.h">
+<area shape="rect" id="Node000001" title="The Noctua pronuba population manager (Osmia layout), with the larval&#45;density census (per polygon) an..." alt="" coords="660,5,854,50"/>
+<area shape="rect" id="Node000002" href="$Noctua_8h.html" title="Noctua pronuba (large yellow underwing): the animal classes and their biology, following the Osmia la..." alt="" coords="233,98,313,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="657,43,508,68,329,100,327,95,507,63,662,42"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="336,98,402,126"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="657,47,417,100,416,95,662,46"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="426,98,498,126"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="681,50,514,99,513,94,676,51"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="522,98,573,126"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="704,50,588,98,586,93,699,51"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="597,98,672,126"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="727,49,668,91,666,86,722,51"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="695,98,819,126"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="759,48,759,84,755,81,755,52"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="842,98,957,126"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="795,48,867,90,861,90,794,53"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="981,98,1050,126"/>
+<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="826,48,969,95,963,95,825,53"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="1074,98,1160,126"/>
+<area shape="poly" id="edge13_Node000001_Node000014" title=" " alt="" coords="853,48,1061,97,1056,97,853,53"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="1185,98,1244,126"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="854,39,999,62,1172,98,1167,98,998,67,854,44"/>
+<area shape="rect" id="Node000016" title=" " alt="" coords="1268,98,1331,126"/>
+<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="854,36,1036,58,1256,98,1251,98,1035,63,854,41"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,182,61,210"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="230,124,159,147,74,176,71,178,68,173,72,171,157,141,235,122"/>
+<area shape="rect" id="Node000004" href="$ThermalPerformance_8h.html" title="The Lobry&#45;Rosso&#45;Flandrois temperature&#45;response curve, shared by several ALMaSS insects." alt="" coords="84,174,259,218"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="259,125,212,166,209,161,254,127"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="284,182,468,210"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="290,124,350,172,345,172,289,129"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="491,174,719,218"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="313,120,505,169,500,170,313,126"/>
+</map>

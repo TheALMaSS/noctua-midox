@@ -1,0 +1,7 @@
+<map id="Noctua_Female::RecordLightCapture" name="Noctua_Female::RecordLightCapture">
+<area shape="rect" id="Node000001" title="Record tonight&#39;s capture position (manager phenology output only; NO&#45;36)." alt="" coords="516,5,723,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a9a15db00406762e99b7cf6cc85c718d3" title="Append today&#39;s stage counts and event totals to the phenology file, if open." alt="" coords="261,5,468,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="498,28,468,30,468,25,503,28"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#a3b983f2009cb72108c445aa6cef45cda" title=" " alt="" coords="5,5,213,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="242,28,213,30,213,25,248,27"/>
+</map>

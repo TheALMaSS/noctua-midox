@@ -1,0 +1,11 @@
+<map id="Noctua_Female::Schedule" name="Noctua_Female::Schedule">
+<area shape="rect" id="Node000001" title=" " alt="" coords="527,48,716,76"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a080f5f8c1750cbc1c131b738a0b94f54" title="Create the female&#39;s clutch at her place and count it." alt="" coords="272,5,479,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="509,47,479,45,479,40,514,47"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Population__Manager.html#a9a15db00406762e99b7cf6cc85c718d3" title="Append today&#39;s stage counts and event totals to the phenology file, if open." alt="" coords="272,75,479,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="514,78,480,85,479,80,509,78"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Female.html#abff957164687d81d59f43b96ca859637" title="Lay today&#39;s due egg batch, if any." alt="" coords="5,14,224,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="254,28,225,30,224,25,259,27"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Population__Manager.html#a3b983f2009cb72108c445aa6cef45cda" title=" " alt="" coords="11,75,218,119"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="253,97,219,100,219,94,259,97"/>
+</map>

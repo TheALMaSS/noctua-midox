@@ -1,0 +1,7 @@
+<map id="Noctua_Population_Manager::LayingSitesWithin" name="Noctua_Population_Manager::LayingSitesWithin">
+<area shape="rect" id="Node000001" title="Host&#45;habitat polygons with a cell within range_m of (x, y) (toroidal distance), from the catalogue bu..." alt="" coords="552,5,759,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Female.html#aee3652cb8fbb3e6d6a668b7a9acb11e7" title=" " alt="" coords="272,14,504,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="533,28,504,30,504,25,539,28"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Female.html#abff957164687d81d59f43b96ca859637" title="Lay today&#39;s due egg batch, if any." alt="" coords="5,14,224,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="254,28,224,30,224,25,259,28"/>
+</map>

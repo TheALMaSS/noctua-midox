@@ -1,0 +1,6 @@
+<map id="Pollinator::NectarVolumeUl" name="Pollinator::NectarVolumeUl">
+<area shape="rect" id="Node000001" title="Volume of nectar solution (µL) that holds sugar_mg of sugar: sugar / (solution density x sugar fracti..." alt="" coords="247,29,444,57"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="386,14,373,10,345,8,320,10,306,15,302,20,309,30,304,28,297,20,302,11,319,5,345,3,374,5,391,14"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Female.html#ae96e770202fec42c8710f74599ded55a" title="Nectar feeding on a flying night (formal model p. 11; M5, X253: the shared pattern of all four specie..." alt="" coords="5,29,199,57"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="228,43,199,46,199,41,234,43"/>
+</map>

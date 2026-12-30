@@ -1,0 +1,8 @@
+<map id="ActivityEligibility::AssessNocturnal" name="ActivityEligibility::AssessNocturnal">
+<area shape="rect" id="Node000001" title="Assess a night&#45;active insect&#39;s window, sunset to sunrise across midnight." alt="" coords="516,29,653,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="619,14,607,10,585,8,564,10,551,15,546,21,547,30,543,27,541,19,548,10,563,5,585,3,609,5,624,15"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#abf117989f0171a89f333662d79002b1c" title="Fraction of tonight&#39;s hours open to flight (temperature, rain, wind; X133)." alt="" coords="261,29,468,74"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="498,52,469,54,468,49,503,52"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#aa34b3dce174b538ccec23a87866544b9" title="Start of the day, before any animal&#39;s BeginStep." alt="" coords="5,29,213,74"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="242,52,213,54,213,49,248,51"/>
+</map>

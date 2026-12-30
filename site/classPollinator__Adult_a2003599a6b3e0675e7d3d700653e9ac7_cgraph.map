@@ -1,0 +1,5 @@
+<map id="Pollinator_Adult::DieOfPesticide" name="Pollinator_Adult::DieOfPesticide">
+<area shape="rect" id="Node000001" title="She dies of pesticide today: toPAS_Die and one RecordPesticideDeath()." alt="" coords="5,14,234,42"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html#a8fe36164696271b5acd3e46519ea0e18" title="Count a pesticide death in the species&#39; own output (default: the species counts no adult causes of de..." alt="" coords="282,5,459,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="234,25,269,28,263,28,234,30"/>
+</map>

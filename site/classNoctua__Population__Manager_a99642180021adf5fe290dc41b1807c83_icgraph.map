@@ -1,0 +1,5 @@
+<map id="Noctua_Population_Manager::DayLengthFallHours" name="Noctua_Population_Manager::DayLengthFallHours">
+<area shape="rect" id="Node000001" title="How far today&#39;s day length lies below the year&#39;s longest day (h), cached in DoFirst(); 0 until the lo..." alt="" coords="257,5,464,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Female.html#a3479866516ad91679c5797612f6fbdc8" title="Advance the adult schedule by one calendar day." alt="" coords="5,14,209,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="239,28,209,30,209,25,244,27"/>
+</map>

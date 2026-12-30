@@ -1,0 +1,8 @@
+<map id="Noctua_EggBatch::Noctua_EggBatch" name="Noctua_EggBatch::Noctua_EggBatch">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,40,195,84"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Base.html#a897c3feb3f727a1abf7219b61849675c" title="Create an immature at (x, y) (m); throws without a manager." alt="" coords="251,5,450,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,43,253,35,248,37,196,48"/>
+<area shape="rect" id="Node000003" href="$namespaceNoctua.html#ad6ccb90f6b219828fab49aeff489c5dc" title="Reject non&#45;finite/negative state and rates rather than silently repair them." alt="" coords="243,81,459,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="195,75,230,83,224,83,195,80"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="304,79,302,71,310,62,326,56,351,54,378,57,396,66,390,65,377,62,351,59,327,61,313,66,307,72,308,82"/>
+</map>

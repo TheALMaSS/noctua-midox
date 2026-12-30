@@ -1,0 +1,40 @@
+<map id="Pollinator_Adult::EnergySecondsRemaining" name="Pollinator_Adult::EnergySecondsRemaining">
+<area shape="rect" id="Node000001" title="Seconds of today not yet paid for (86,400 &#45; used)." alt="" coords="1324,218,1501,263"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html#a489c1fc75e396a3f56c47aae9845f31e" title=" " alt="" coords="1088,107,1276,152"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1352,210,1275,173,1236,155,1236,150,1277,168,1358,211"/>
+<area shape="rect" id="Node000003" href="$classPollinator__Adult.html#a3a4740814e65520f1d8471d3f3a5ad95" title=" " alt="" coords="839,107,1040,152"/>
+<area shape="poly" id="edge20_Node000001_Node000003" title=" " alt="" coords="1306,216,1087,167,1038,155,1038,150,1088,162,1311,216"/>
+<area shape="rect" id="Node000004" href="$classPollinator__Adult.html#aea301d0808337364973a3d042a71419d" title="Close today&#39;s account: pay the rest of the day at resting power (in steps, fat mobilised before each)..." alt="" coords="552,56,791,83"/>
+<area shape="poly" id="edge13_Node000001_Node000004" title=" " alt="" coords="1394,202,1376,167,1350,126,1316,88,1275,59,1201,30,1123,14,1044,8,965,11,891,19,823,31,718,58,716,53,822,26,890,14,965,6,1044,3,1124,9,1203,25,1277,54,1319,84,1354,123,1380,165,1399,204"/>
+<area shape="rect" id="Node000006" href="$classPollinator__Adult.html#a1d64ea899577130ee3675edc6f117034" title="Feed in one patch for seconds, topping up the gut as it empties, and pay the resting cost meanwhile (..." alt="" coords="584,107,759,152"/>
+<area shape="poly" id="edge17_Node000001_Node000006" title=" " alt="" coords="1388,204,1368,178,1342,147,1311,119,1275,97,1213,74,1159,62,1111,58,1064,61,964,78,840,97,760,110,759,105,839,92,964,73,1063,56,1111,53,1160,57,1215,69,1277,92,1314,114,1346,143,1373,174,1393,206"/>
+<area shape="rect" id="Node000007" href="$classNoctua__Female.html#ae96e770202fec42c8710f74599ded55a" title="Nectar feeding on a flying night (formal model p. 11; M5, X253: the shared pattern of all four specie..." alt="" coords="18,312,211,339"/>
+<area shape="poly" id="edge21_Node000001_Node000007" title=" " alt="" coords="1342,268,1259,298,1160,324,1051,345,996,351,941,354,670,354,422,347,212,335,211,330,422,342,670,348,941,348,995,346,1051,340,1159,319,1258,292,1336,269"/>
+<area shape="rect" id="Node000008" href="$classPollinator__Adult.html#a06922a8ee0a02c9f2e3bbe9131305937" title="Try a flight of seconds at today&#39;s flight power, keeping the survival reserve." alt="" coords="572,222,772,250"/>
+<area shape="poly" id="edge18_Node000001_Node000008" title=" " alt="" coords="1306,241,772,239,772,234,1311,239"/>
+<area shape="rect" id="Node000012" href="$classPollinator__Adult.html#a2c4a8a04bdc64893a9c31028a5613953" title="Energy she needs to pay for the rest of the day at today&#39;s resting power and refill both pools (J; X1..." alt="" coords="1093,389,1270,433"/>
+<area shape="poly" id="edge14_Node000001_Node000012" title=" " alt="" coords="1384,273,1336,324,1277,372,1244,391,1242,385,1275,367,1333,320,1380,275"/>
+<area shape="rect" id="Node000014" href="$classPollinator__Adult.html#acad68524b2b29275d8929d2adcfa8718" title="Energy gate of a laying trip (LAY&#45;1; user decision 13 November 2026): after a flight of flight_second..." alt="" coords="1094,458,1270,503"/>
+<area shape="poly" id="edge19_Node000001_Node000014" title=" " alt="" coords="1398,275,1379,317,1352,362,1318,408,1278,448,1259,460,1257,455,1274,443,1314,404,1348,359,1374,314,1394,278"/>
+<area shape="rect" id="Node000015" href="$classPollinator__Adult.html#a6c1c8c826e95d9537ec62462a0f1a94c" title="Energy the rest of her 24 h day costs at resting power (J): the survival reserve a flight must leave ..." alt="" coords="847,269,1032,313"/>
+<area shape="poly" id="edge22_Node000001_Node000015" title=" " alt="" coords="1306,255,1276,261,1033,286,1032,280,1276,256,1311,254"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1069,130,1041,132,1040,127,1074,129"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="825,103,791,97,742,87,742,81,792,92,830,103"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="821,130,761,132,759,127,826,129"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="870,157,710,224,708,219,865,159"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Female.html#abff957164687d81d59f43b96ca859637" title="Lay today&#39;s due egg batch, if any." alt="" coords="5,113,224,141"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="535,86,225,118,223,113,538,81"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="566,117,500,115,424,119,346,132,309,143,273,157,247,172,222,191,180,235,147,279,126,313,121,310,143,276,175,232,219,187,244,168,270,152,307,138,345,126,423,113,500,110,571,115"/>
+<area shape="rect" id="Node000009" href="$classNoctua__Female.html#adc4a868f9ea5109d50ee5b5988fc6b55" title="Fly straight (toroidally) towards (x, y), at most tonight&#39;s distance left; kept only if paid in full ..." alt="" coords="306,286,470,314"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="591,255,505,277,456,288,455,283,503,272,596,253"/>
+<area shape="rect" id="Node000010" href="$classNoctua__Female.html#aee3652cb8fbb3e6d6a668b7a9acb11e7" title=" " alt="" coords="272,166,504,194"/>
+<area shape="poly" id="edge10_Node000008_Node000010" title=" " alt="" coords="580,220,462,197,461,192,586,218"/>
+<area shape="rect" id="Node000011" href="$classPollinator__Adult.html#a188f7b7ffe4cfc3a466f23ce752cd841" title="A flight of seconds on the day&#39;s clock: made only if it fits in the foraging time left and FundFlight..." alt="" coords="286,218,490,263"/>
+<area shape="poly" id="edge12_Node000008_Node000011" title=" " alt="" coords="554,239,491,241,490,236,559,237"/>
+<area shape="poly" id="edge9_Node000009_Node000007" title=" " alt="" coords="288,311,213,319,211,314,292,308"/>
+<area shape="poly" id="edge11_Node000010_Node000005" title=" " alt="" coords="296,164,190,144,189,139,301,161"/>
+<area shape="rect" id="Node000013" href="$classPollinator__Adult.html#abb65386ac138bf79ad6822a32f914c1a" title="Nectar she seeks in a residence bout of seconds (µL): what refills both pools after paying for the re..." alt="" coords="852,389,1027,433"/>
+<area shape="poly" id="edge15_Node000012_Node000013" title=" " alt="" coords="1075,411,1028,414,1027,408,1080,411"/>
+<area shape="poly" id="edge16_Node000013_Node000007" title=" " alt="" coords="833,411,720,412,579,405,425,393,271,372,211,359,158,343,157,337,212,353,272,367,425,387,579,400,720,406,839,411"/>
+<area shape="poly" id="edge23_Node000015_Node000008" title=" " alt="" coords="829,269,743,253,743,248,834,269"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="Pollinator_Adult::st_Forage" name="Pollinator_Adult::st_Forage">
+<area shape="rect" id="Node000001" title="Feeding and food&#45;directed movement on an active day." alt="" coords="5,5,150,50"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html#af8a39951d9cfe70f01a8ae78eca70347" title="One laying trip during the day (LAY&#45;1, user decision L&#45;105)." alt="" coords="198,14,372,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,25,185,27,179,28,150,30"/>
+</map>

@@ -1,0 +1,10 @@
+<map id="Noctua_Female::PesticideActiveHoursToday" name="Noctua_Female::PesticideActiveHoursToday">
+<area shape="rect" id="Node000001" title="TKTD only: the hours in which she can be exposed, from her own night activity (package X3; handoff X2..." alt="" coords="5,64,195,109"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a20c6d44defc1d2eeea4c25198e034778" title="Tonight&#39;s hours open to flight, as 24 hourly flags (package X3)." alt="" coords="243,64,450,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,84,230,86,225,87,195,89"/>
+<area shape="rect" id="Node000003" href="$namespaceActivityEligibility.html#aef46e2056af999e9fafd0ebc190f0427" title="Assess the clock hours start_hour to end_hour &#45; 1 of a day." alt="" coords="536,29,668,74"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="450,70,523,62,517,63,451,75"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Population__Manager.html#ab896c6fee3b990ffd7a531968559079c" title=" " alt="" coords="498,99,705,143"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="451,98,485,105,480,105,450,103"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="554,27,552,19,560,10,577,5,602,3,629,5,647,14,642,14,628,10,602,8,578,10,563,15,557,21,558,30"/>
+</map>

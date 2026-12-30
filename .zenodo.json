@@ -1,0 +1,20 @@
+{
+  "title": "Implementation documentation (MIDox) of the ALMaSS Noctua pronuba model",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Topping, Christopher John",
+      "affiliation": "Social-Ecological Systems Simulation Centre, Department of Agroecology, Aarhus University, Aarhus, Denmark",
+      "orcid": "0000-0003-0874-7603"
+    }
+  ],
+  "description": "<p>Implementation documentation of the ALMaSS individual-based model of the large yellow underwing moth <em>Noctua pronuba</em> after calibration. The record holds the commented C++ source of the model and of the general components it uses, the technical documentation generated from it with Doxygen, tables of all 163 parameters with the provenance of their values, the register of departures from the Formal Model, and the records and tools of the documentation work.</p><p>The model code is identical to release calib-release-1; only comments differ. The complete ALMaSS source, the build environment and the run data are in the calibration archive, https://doi.org/10.5281/zenodo.25591410.</p><p>The default values of the pesticide parameters are placeholders. Species-specific values are needed before the model is used in pesticide risk assessment.</p>",
+  "license": "BSD-3-Clause",
+  "keywords": ["ALMaSS", "agent-based model", "Noctua pronuba", "Lepidoptera", "MIDox", "Doxygen"],
+  "notes": "PollinERA receives funding from the European Union's Horizon Europe Research and Innovation Programme under grant agreement No. 101135005.",
+  "related_identifiers": [
+    {"identifier": "10.3897/fmj.6.165232", "relation": "isDerivedFrom", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.25591410", "relation": "isDerivedFrom", "scheme": "doi"}
+  ]
+}

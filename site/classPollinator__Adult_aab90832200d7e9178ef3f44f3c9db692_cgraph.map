@@ -1,0 +1,7 @@
+<map id="Pollinator_Adult::GutRoom" name="Pollinator_Adult::GutRoom">
+<area shape="rect" id="Node000001" title="Most food the gut can take while she stays seconds in a patch: the room in each partition now plus wh..." alt="" coords="5,48,199,76"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html#a3e7913bb72352c549794a03023b0ca04" title=" " alt="" coords="247,5,422,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="198,45,234,42,229,44,199,51"/>
+<area shape="rect" id="Node000003" href="$classPollinator__Adult.html#a7e16e85baa1864099eb5dd7b7090b6f1" title=" " alt="" coords="248,75,420,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="199,74,236,82,230,82,199,79"/>
+</map>

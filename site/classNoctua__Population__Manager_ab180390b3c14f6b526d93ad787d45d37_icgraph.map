@@ -1,0 +1,15 @@
+<map id="Noctua_Population_Manager::CreateIndividualFromCohort" name="Noctua_Population_Manager::CreateIndividualFromCohort">
+<area shape="rect" id="Node000001" title="Create an individual larva for member id of a cohort, with the cohort&#39;s place, development,..." alt="" coords="847,84,1060,129"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a484d9c44f7c5c34082cf446c9e670754" title="The individual larva with identity id: a cohort member is first taken out of its cohort as an individ..." alt="" coords="574,54,781,98"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="829,93,782,90,782,85,834,93"/>
+<area shape="rect" id="Node000007" href="$classNoctua__Larva.html#a55083bcbe5815cd894b8d664321880e0" title="Called by the manager&#39;s DoFirst() the day after a split request: one new individual larva per live me..." alt="" coords="556,122,799,150"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="835,120,800,126,799,121,829,120"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#a288db47b418a735bbedfe502ea582c08" title="Arrest a larva&#39;s pupation from outside (it will not pupate)." alt="" coords="277,18,484,62"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="556,62,485,55,485,50,561,62"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Population__Manager.html#aab1d890a0e15e33103292b3fa28e3938" title="Multiply this larva&#39;s development on day effective_day (this manager&#39;s day count)." alt="" coords="254,91,508,136"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="561,91,509,100,508,95,556,91"/>
+<area shape="rect" id="Node000004" href="$classPopulationCouplings_1_1NoctuaHostAdapter.html#a0d63b3eeccf6aea856dc61cb56102c75" title=" " alt="" coords="17,5,194,67"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="260,39,195,40,194,35,264,37"/>
+<area shape="rect" id="Node000006" href="$classPopulationCouplings_1_1NoctuaHostAdapter.html#a42c1cb0623a3784935582e83ec981b10" title=" " alt="" coords="5,91,206,152"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="235,118,206,121,206,116,241,117"/>
+</map>

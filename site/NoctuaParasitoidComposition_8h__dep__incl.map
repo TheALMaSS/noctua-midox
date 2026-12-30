@@ -1,0 +1,5 @@
+<map id="PopulationCouplings/NoctuaParasitoidComposition.h" name="PopulationCouplings/NoctuaParasitoidComposition.h">
+<area shape="rect" id="Node000001" title="Noctua pronuba with its optional parasitoid (formal model p. 16; X171)." alt="" coords="13,5,242,50"/>
+<area shape="rect" id="Node000002" href="$NoctuaParasitoidComposition_8cpp.html" title="The optional Noctua parasitoid (formal model p. 16; X171): its PARASITOID_NOCTUA_* and NOCTUA_PARASIT..." alt="" coords="5,98,250,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="129,64,130,99,125,97,126,68"/>
+</map>

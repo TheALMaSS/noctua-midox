@@ -1,0 +1,12 @@
+<map id="Noctua/Noctua.h" name="Noctua/Noctua.h">
+<area shape="rect" id="Node000001" title="Noctua pronuba (large yellow underwing): the animal classes and their biology, following the Osmia la..." alt="" coords="109,5,238,33"/>
+<area shape="rect" id="Node000002" href="$Noctua_8cpp.html" title="Biology of Noctua pronuba: the equations and rules of each life stage and the stage classes declared ..." alt="" coords="5,182,150,210"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="162,48,87,183,82,180,156,46"/>
+<area shape="rect" id="Node000003" href="$Noctua__Population__Manager_8h.html" title="The Noctua pronuba population manager (Osmia layout), with the larval&#45;density census (per polygon) an..." alt="" coords="160,81,353,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="198,42,237,80,232,81,197,47"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="202,134,105,184,102,179,198,132"/>
+<area shape="rect" id="Node000004" href="$Noctua__Population__Manager_8cpp.html" title="The Noctua pronuba population manager: lists and creation, the daily environment cache and larval cen..." alt="" coords="174,174,368,218"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="264,139,270,175,265,172,260,143"/>
+<area shape="rect" id="Node000005" href="$NoctuaParasitoidComposition_8cpp.html" title="The optional Noctua parasitoid (formal model p. 16; X171): its PARASITOID_NOCTUA_* and NOCTUA_PARASIT..." alt="" coords="391,174,636,218"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="332,129,455,173,449,173,332,134"/>
+</map>

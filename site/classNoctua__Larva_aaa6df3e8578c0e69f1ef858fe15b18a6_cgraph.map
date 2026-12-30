@@ -1,0 +1,6 @@
+<map id="Noctua_Larva::MoistureResponse" name="Noctua_Larva::MoistureResponse">
+<area shape="rect" id="Node000001" title="The soil&#45;moisture response of a larva at this stage." alt="" coords="5,38,244,66"/>
+<area shape="rect" id="Node000002" href="$namespaceNoctua.html#a527bc82bab515127b8636db92ec41d94" title="The full prepupal record: the developing&#45;larva edges with the prepupal strengths (X26)." alt="" coords="292,29,481,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="244,49,278,52,273,52,244,54"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="337,27,335,19,344,10,361,5,386,3,415,5,433,14,428,14,413,10,386,8,362,10,346,15,340,21,341,30"/>
+</map>

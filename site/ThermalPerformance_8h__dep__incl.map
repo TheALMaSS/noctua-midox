@@ -1,0 +1,17 @@
+<map id="core/code/common/ThermalPerformance.h" name="core/code/common/ThermalPerformance.h">
+<area shape="rect" id="Node000001" title="The Lobry&#45;Rosso&#45;Flandrois temperature&#45;response curve, shared by several ALMaSS insects." alt="" coords="78,5,282,50"/>
+<area shape="rect" id="Node000002" href="$Noctua_8cpp.html" title="Biology of Noctua pronuba: the equations and rules of each life stage and the stage classes declared ..." alt="" coords="5,292,150,320"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="134,62,120,79,107,99,87,152,79,207,77,256,79,292,74,291,72,256,74,206,82,151,102,97,116,76,137,58"/>
+<area shape="rect" id="Node000003" href="$Noctua_8h.html" title="Noctua pronuba (large yellow underwing): the animal classes and their biology, following the Osmia la..." alt="" coords="116,106,245,134"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="181,63,183,107,178,105,179,68"/>
+<area shape="rect" id="Node000007" href="$ThermalPerformance_8cpp.html" title="The Lobry&#45;Rosso&#45;Flandrois curve (see ThermalPerformance.h)." alt="" coords="269,98,472,143"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="239,54,328,97,323,99,239,60"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="168,148,87,293,83,290,163,147"/>
+<area shape="rect" id="Node000004" href="$Noctua__Population__Manager_8h.html" title="The Noctua pronuba population manager (Osmia layout), with the larval&#45;density census (per polygon) an..." alt="" coords="172,191,365,235"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="204,143,250,190,244,190,203,148"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="211,244,106,294,104,289,207,241"/>
+<area shape="rect" id="Node000005" href="$Noctua__Population__Manager_8cpp.html" title="The Noctua pronuba population manager: lists and creation, the daily environment cache and larval cen..." alt="" coords="174,283,368,328"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="271,249,272,285,268,282,267,253"/>
+<area shape="rect" id="Node000006" href="$NoctuaParasitoidComposition_8cpp.html" title="The optional Noctua parasitoid (formal model p. 16; X171): its PARASITOID_NOCTUA_* and NOCTUA_PARASIT..." alt="" coords="391,283,636,328"/>
+<area shape="poly" id="edge7_Node000004_Node000006" title=" " alt="" coords="341,238,457,283,452,283,341,244"/>
+</map>

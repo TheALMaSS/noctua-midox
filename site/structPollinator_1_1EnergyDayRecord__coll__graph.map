@@ -1,0 +1,7 @@
+<map id="Pollinator::EnergyDayRecord" name="Pollinator::EnergyDayRecord">
+<area shape="rect" id="Node000001" title="One adult&#39;s energy flows for one day (Pollinator_Adult::EnergyDay())." alt="" coords="85,128,292,156"/>
+<area shape="rect" id="Node000002" href="$structPollinator_1_1EnergyPools.html" title="Energy in, or capacities of, the two pools (J)." alt="" coords="5,5,177,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,43,180,127,175,128,110,47"/>
+<area shape="rect" id="Node000003" href="$structPollinator_1_1GutContents.html" title="Volumes in the gut (µL), nectar and pollen separately (Eristalis formal model p. 23: gut filling is t..." alt="" coords="201,5,373,33"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="271,44,224,106,202,130,199,126,220,103,266,46"/>
+</map>

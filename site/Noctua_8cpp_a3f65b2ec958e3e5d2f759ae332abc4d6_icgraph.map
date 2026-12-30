@@ -1,0 +1,10 @@
+<map id="cfg_NoctuaEggPesticideThreshold" name="cfg_NoctuaEggPesticideThreshold">
+<area shape="rect" id="Node000001" title=" " alt="" coords="803,29,1045,57"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="972,14,957,10,924,8,894,10,877,15,873,20,881,30,876,28,868,20,874,11,893,5,924,3,958,5,977,15"/>
+<area shape="rect" id="Node000002" href="$classNoctua__EggBatch.html#af3f009314a8eba550120093959017e69" title="Copy the egg&#39;s Cfg parameters into its static members (called by the manager)." alt="" coords="524,21,755,66"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="785,43,756,46,756,41,790,43"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#ad6ab34b3faa6766340adf6ae578b77be" title="Set the static parameters of every animal class from Cfg; throws if a required value has not been sup..." alt="" coords="269,21,476,66"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="506,43,476,46,476,41,511,43"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Population__Manager.html#a4b5f58a204016ce8f70925681cf714dd" title=" " alt="" coords="5,21,221,66"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="250,43,221,46,221,41,256,43"/>
+</map>

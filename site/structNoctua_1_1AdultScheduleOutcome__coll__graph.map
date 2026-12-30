@@ -1,0 +1,5 @@
+<map id="Noctua::AdultScheduleOutcome" name="Noctua::AdultScheduleOutcome">
+<area shape="rect" id="Node000001" title="Result of one schedule day: the clock&#39;s outcome and any batch due." alt="" coords="5,106,233,134"/>
+<area shape="rect" id="Node000002" href="$structNoctua_1_1AdultTimingOutcome.html" title="What happened to the adult clock today; returned by AdultTiming::AdvanceDay()." alt="" coords="12,5,226,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="121,47,122,106,116,104,117,50"/>
+</map>

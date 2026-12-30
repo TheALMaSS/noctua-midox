@@ -1,0 +1,7 @@
+<map id="Noctua::LarvalThermalSurvivalFactor" name="Noctua::LarvalThermalSurvivalFactor">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,228,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="65,28,64,19,73,10,90,5,117,3,145,5,164,14,159,14,144,10,116,8,91,10,75,15,69,21,71,30"/>
+<area shape="rect" id="Node000002" href="$namespaceNoctua.html#abec593313c77962a4e0ec7880de438ac" title=" " alt="" coords="276,38,497,66"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="228,49,263,52,257,52,228,54"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="340,36,333,29,339,19,357,13,386,11,418,14,436,23,431,22,417,19,386,16,358,18,342,23,338,29,345,38"/>
+</map>

@@ -1,0 +1,40 @@
+<map id="Noctua_Larva::Stage" name="Noctua_Larva::Stage">
+<area shape="rect" id="Node000001" title=" " alt="" coords="820,207,976,234"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Larva.html#a0555638459b97f203961d1dd954bfe4b" title="Larval daily mortality: Eq. 3 background and density (start&#45;of&#45;day census) with the thermal factor,..." alt="" coords="566,125,769,153"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="846,201,771,174,718,156,718,151,773,169,852,200"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Larva.html#a58919ba9d70230f35aa7af1074447269" title=" " alt="" coords="35,121,183,149"/>
+<area shape="poly" id="edge15_Node000001_Node000004" title=" " alt="" coords="803,215,559,196,260,163,184,151,182,146,261,158,559,191,808,213"/>
+<area shape="rect" id="Node000006" href="$classNoctua__Larva.html#a5774cfd243c0216955590edf93fbdd42" title="Today&#39;s development&#45;rate multiplier of this larva (NOC&#45;36): 1 for a feeding larva before instar 7 and..." alt="" coords="564,57,771,102"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="871,195,827,156,771,116,748,105,748,99,774,112,830,152,876,196"/>
+<area shape="rect" id="Node000007" href="$classNoctua__Population__Manager.html#accd7c0a34a6361db0d4087428063d712" title="The live larva with this identity, or nullopt." alt="" coords="564,228,771,272"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="802,233,772,239,771,234,808,232"/>
+<area shape="rect" id="Node000011" href="$classNoctua__Larva.html#a07000b8152fe3a4c2b5548e64f76202e" title="A cohort that has reached m_CohortSplitInstar asks the manager to split it into individual larvae at ..." alt="" coords="563,5,772,33"/>
+<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="882,192,865,160,840,120,809,80,771,47,751,36,751,31,774,42,813,76,845,116,870,157,887,194"/>
+<area shape="rect" id="Node000012" href="$classNoctua__Population__Manager.html#ab8bc80bda0935b08c9c7f23c66890731" title=" " alt="" coords="564,297,771,342"/>
+<area shape="poly" id="edge16_Node000001_Node000012" title=" " alt="" coords="861,241,773,287,743,299,741,294,771,282,856,243"/>
+<area shape="rect" id="Node000015" href="$classNoctua__Larva.html#a60ce7663e980787340f8113bbee465fd" title="This animal&#39;s stage for the winter&#45;onset rule (WinterOnsetMortalityOccurs)." alt="" coords="568,365,767,393"/>
+<area shape="poly" id="edge19_Node000001_Node000015" title=" " alt="" coords="881,246,837,304,807,332,774,356,750,367,748,362,771,352,804,328,833,300,877,249"/>
+<area shape="rect" id="Node000016" href="$classNoctua__Population__Manager.html#a9a15db00406762e99b7cf6cc85c718d3" title="Append today&#39;s stage counts and event totals to the phenology file, if open." alt="" coords="564,426,771,471"/>
+<area shape="poly" id="edge20_Node000001_Node000016" title=" " alt="" coords="886,247,843,326,812,369,774,407,739,428,737,423,771,402,808,365,839,323,882,250"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Larva.html#a36efa819067aa4551c00d43f309a77e4" title=" " alt="" coords="292,67,484,94"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="581,122,458,98,457,92,586,121"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Larva.html#aa4f501f3c58b05e09a7832e57a7482e2" title=" " alt="" coords="291,121,485,149"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="548,138,486,139,485,134,553,137"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="297,100,184,123,182,118,300,96"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="273,137,184,138,182,133,277,134"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="547,81,485,83,483,77,551,79"/>
+<area shape="poly" id="edge8_Node000006_Node000005" title=" " alt="" coords="547,104,462,123,460,118,551,102"/>
+<area shape="rect" id="Node000008" href="$classPopulationCouplings_1_1NoctuaHostAdapter.html#adadc85f6a7f07efa7d1a4a89aa3289fa" title="The live larva (or cohort member) with this identity, as a host larva; none if dead." alt="" coords="292,297,484,342"/>
+<area shape="poly" id="edge10_Node000007_Node000008" title=" " alt="" coords="557,277,482,299,480,294,562,276"/>
+<area shape="rect" id="Node000009" href="$classNoctua__Population__Manager.html#aab1d890a0e15e33103292b3fa28e3938" title="Multiply this larva&#39;s development on day effective_day (this manager&#39;s day count)." alt="" coords="261,228,515,272"/>
+<area shape="poly" id="edge11_Node000007_Node000009" title=" " alt="" coords="546,250,516,252,515,247,551,249"/>
+<area shape="rect" id="Node000010" href="$classPopulationCouplings_1_1NoctuaHostAdapter.html#a42c1cb0623a3784935582e83ec981b10" title=" " alt="" coords="9,219,209,281"/>
+<area shape="poly" id="edge12_Node000009_Node000010" title=" " alt="" coords="243,251,211,252,209,247,247,249"/>
+<area shape="poly" id="edge14_Node000011_Node000003" title=" " alt="" coords="584,38,456,68,453,64,588,36"/>
+<area shape="rect" id="Node000013" href="$classNoctua__Population__Manager.html#aaa16644a97cc12e90f138f470f0c8a99" title=" " alt="" coords="284,366,492,411"/>
+<area shape="poly" id="edge17_Node000012_Node000013" title=" " alt="" coords="562,345,481,368,480,363,557,346"/>
+<area shape="rect" id="Node000014" href="$classNoctua__Population__Manager.html#aa34b3dce174b538ccec23a87866544b9" title="Start of the day, before any animal&#39;s BeginStep." alt="" coords="5,366,213,411"/>
+<area shape="poly" id="edge18_Node000013_Node000014" title=" " alt="" coords="266,389,214,391,213,386,271,388"/>
+<area shape="rect" id="Node000017" href="$classNoctua__Population__Manager.html#a3b983f2009cb72108c445aa6cef45cda" title=" " alt="" coords="284,436,492,480"/>
+<area shape="poly" id="edge21_Node000016_Node000017" title=" " alt="" coords="546,453,492,457,492,452,551,452"/>
+</map>

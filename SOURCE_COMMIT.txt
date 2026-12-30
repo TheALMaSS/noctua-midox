@@ -1,0 +1,3 @@
+d1f934abc22439e530f6903c36d82ff3cd7b4743
+ALMaSS source commit of the documented files (TheALMaSS/ALMaSS_all, private development repository).
+Model code identical to release calib-release-1, commit 0bd0801befc83041cb35a9ee8952f6fd2c708042; comments only differ.

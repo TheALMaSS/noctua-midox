@@ -1,0 +1,18 @@
+<map id="Noctua_Larva::MoistureResponse" name="Noctua_Larva::MoistureResponse">
+<area shape="rect" id="Node000001" title="The soil&#45;moisture response of a larva at this stage." alt="" coords="778,88,1017,116"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Larva.html#a0555638459b97f203961d1dd954bfe4b" title="Larval daily mortality: Eq. 3 background and density (start&#45;of&#45;day census) with the thermal factor,..." alt="" coords="526,57,728,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="760,87,729,85,729,80,766,87"/>
+<area shape="rect" id="Node000006" href="$classNoctua__Larva.html#aee467cfc2b10fa54c630f18296a9f27e" title="Copy the larva&#39;s Cfg parameters into its static members (called by the manager)." alt="" coords="524,109,730,154"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="766,116,731,123,731,117,760,117"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Larva.html#a36efa819067aa4551c00d43f309a77e4" title=" " alt="" coords="277,5,468,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="538,54,444,36,444,31,544,53"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Larva.html#aa4f501f3c58b05e09a7832e57a7482e2" title=" " alt="" coords="275,57,470,85"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="508,71,470,74,470,69,513,71"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Larva.html#a58919ba9d70230f35aa7af1074447269" title=" " alt="" coords="39,32,187,60"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="259,32,188,41,186,36,264,29"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="257,61,187,56,187,50,262,59"/>
+<area shape="rect" id="Node000007" href="$classNoctua__Population__Manager.html#ad6ab34b3faa6766340adf6ae578b77be" title="Set the static parameters of every animal class from Cfg; throws if a required value has not been sup..." alt="" coords="269,109,476,154"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="506,131,476,134,476,129,511,131"/>
+<area shape="rect" id="Node000008" href="$classNoctua__Population__Manager.html#a4b5f58a204016ce8f70925681cf714dd" title=" " alt="" coords="5,109,221,154"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="250,131,221,134,221,129,256,131"/>
+</map>

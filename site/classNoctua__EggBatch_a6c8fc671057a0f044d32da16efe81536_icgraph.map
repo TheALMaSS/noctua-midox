@@ -1,0 +1,7 @@
+<map id="Noctua_EggBatch::st_Hatch" name="Noctua_EggBatch::st_Hatch">
+<area shape="rect" id="Node000001" title=" " alt="" coords="429,5,584,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__EggBatch.html#a5730600c25b21ce291976818654a003a" title="Pesticide first, then daily mortality; the surviving eggs develop and may hatch. Eggs are not in diap..." alt="" coords="226,5,381,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="411,28,382,30,381,25,416,28"/>
+<area shape="rect" id="Node000003" href="$classNoctua__EggBatch.html#aa6ecd53d6dd5e25fa500a9857be5b301" title="The batch&#39;s day: a switch over NoctuaState (Initial, then Develop)." alt="" coords="5,14,178,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="208,28,178,30,178,25,213,27"/>
+</map>

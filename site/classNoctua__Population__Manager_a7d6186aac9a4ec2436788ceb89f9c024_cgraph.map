@@ -1,0 +1,5 @@
+<map id="Noctua_Population_Manager::SurfaceLarvalDensityAtLeastAsDevelopedPer100SquareMetresAt" name="Noctua_Population_Manager::SurfaceLarvalDensityAtLeastAsDevelopedPer100SquareMetresAt">
+<area shape="rect" id="Node000001" title="Eq. 3 d under size&#45;asymmetric crowding (NOCTUA_LARVAL_CROWDING_SIZE_ASYMMETRIC, NO&#45;83,..." alt="" coords="5,5,246,67"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#aea39b497d5e80baa2bb182b81151879f" title="Throws if (x, y) lies outside the landscape." alt="" coords="294,14,501,58"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="246,34,281,36,276,36,246,39"/>
+</map>

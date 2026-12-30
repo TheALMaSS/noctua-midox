@@ -1,0 +1,7 @@
+<map id="Noctua_Female::KillThis" name="Noctua_Female::KillThis">
+<area shape="rect" id="Node000001" title="Death or external removal closes reproduction, keeping unlaid eggs for diagnostics." alt="" coords="5,14,184,42"/>
+<area shape="rect" id="Node000002" href="$classNoctua_1_1AdultSchedule.html#a5816ebc1a31ade3d52b863324fbbf195" title=" " alt="" coords="232,5,400,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="184,25,218,27,213,28,184,30"/>
+<area shape="rect" id="Node000003" href="$classNoctua_1_1AdultEggBudget.html#a0f4c6f698e15a5c2d291eedd83462cf0" title="End reproduction, e.g. on death. Idempotent, retains unlaid eggs for audit." alt="" coords="448,5,627,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="401,25,435,28,430,28,401,30"/>
+</map>

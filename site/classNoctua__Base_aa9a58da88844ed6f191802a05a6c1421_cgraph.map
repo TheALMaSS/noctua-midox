@@ -1,0 +1,5 @@
+<map id="Noctua_Base::PassPesticideTo" name="Noctua_Base::PassPesticideTo">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,14,222,42"/>
+<area shape="rect" id="Node000002" href="$classPollinator_1_1ImmaturePesticideResponse.html#ad4bbf1de5452ad11e21323769a7acb5d" title="The animal becomes its next stage (user decision X240, f): its body burden passes to the successor (T..." alt="" coords="270,5,484,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="222,25,257,28,251,28,222,30"/>
+</map>

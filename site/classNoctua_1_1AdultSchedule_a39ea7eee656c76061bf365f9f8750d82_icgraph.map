@@ -1,0 +1,7 @@
+<map id="Noctua::AdultSchedule::FirstLayingDay" name="Noctua::AdultSchedule::FirstLayingDay">
+<area shape="rect" id="Node000001" title=" " alt="" coords="527,5,695,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a080f5f8c1750cbc1c131b738a0b94f54" title="Create the female&#39;s clutch at her place and count it." alt="" coords="272,5,479,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="509,28,480,30,480,25,514,28"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Female.html#abff957164687d81d59f43b96ca859637" title="Lay today&#39;s due egg batch, if any." alt="" coords="5,14,224,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="254,28,224,30,224,25,259,28"/>
+</map>

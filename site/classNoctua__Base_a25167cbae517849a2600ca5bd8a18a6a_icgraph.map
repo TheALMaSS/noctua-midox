@@ -1,0 +1,19 @@
+<map id="Noctua_Base::SetCarriedDayFraction" name="Noctua_Base::SetCarriedDayFraction">
+<area shape="rect" id="Node000001" title="Hand this successor the share of its day of creation that it spent in its new stage (stage&#45;day rule,..." alt="" coords="954,40,1162,85"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#af9f26927008ab0283d05a7a74c41b704" title="An egg batch hatched: create count first&#45;instar larvae at its place as one cohort (N&#45;18),..." alt="" coords="698,5,906,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="935,46,906,44,906,39,941,46"/>
+<area shape="rect" id="Node000006" href="$classNoctua__Population__Manager.html#a16f855f3925552526d577bef85994464" title="A prepupa completed development: create a pupa at its place, already stepped (stage&#45;day rule,..." alt="" coords="698,75,906,119"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="941,78,906,86,906,80,935,79"/>
+<area shape="rect" id="Node000003" href="$classNoctua__EggBatch.html#a6c8fc671057a0f044d32da16efe81536" title=" " alt="" coords="482,5,637,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="680,28,638,30,637,25,685,27"/>
+<area shape="rect" id="Node000004" href="$classNoctua__EggBatch.html#a5730600c25b21ce291976818654a003a" title="Pesticide first, then daily mortality; the surviving eggs develop and may hatch. Eggs are not in diap..." alt="" coords="245,5,400,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="464,28,401,30,401,25,469,27"/>
+<area shape="rect" id="Node000005" href="$classNoctua__EggBatch.html#aa6ecd53d6dd5e25fa500a9857be5b301" title="The batch&#39;s day: a switch over NoctuaState (Initial, then Develop)." alt="" coords="5,14,178,42"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="227,29,178,30,178,25,232,27"/>
+<area shape="rect" id="Node000007" href="$classNoctua__Larva.html#a68a69d89e76b2394a654986eeba6e2a6" title="Pupation: the prepupa dies of parasitism with the year&#39;s parasitism probability (stand&#45;in for the unm..." alt="" coords="468,83,650,111"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="680,97,651,100,651,94,685,97"/>
+<area shape="rect" id="Node000008" href="$classNoctua__Larva.html#aa4f501f3c58b05e09a7832e57a7482e2" title=" " alt="" coords="226,83,420,111"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="449,97,421,100,420,94,455,97"/>
+<area shape="rect" id="Node000009" href="$classNoctua__Larva.html#a58919ba9d70230f35aa7af1074447269" title=" " alt="" coords="18,83,165,111"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="208,97,166,100,166,94,213,97"/>
+</map>

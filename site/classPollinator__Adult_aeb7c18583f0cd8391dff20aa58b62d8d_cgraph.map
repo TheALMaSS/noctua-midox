@@ -1,0 +1,5 @@
+<map id="Pollinator_Adult::UseActiveSeconds" name="Pollinator_Adult::UseActiveSeconds">
+<area shape="rect" id="Node000001" title="Take seconds of the day&#39;s foraging time (a feeding step or a laying handling time)." alt="" coords="5,5,204,50"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html#a710559ad47e3ed7264af4e958358b4eb" title="Foraging time left today (s): feeding steps and flights draw on it." alt="" coords="252,5,425,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="204,25,239,27,233,28,204,30"/>
+</map>

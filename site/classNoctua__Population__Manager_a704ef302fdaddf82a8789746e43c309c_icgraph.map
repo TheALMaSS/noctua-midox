@@ -1,0 +1,7 @@
+<map id="Noctua_Population_Manager::RecordSeventhInstarEntries" name="Noctua_Population_Manager::RecordSeventhInstarEntries">
+<area shape="rect" id="Node000001" title="Pattern N8 (output only, NO&#45;42): count members larvae entering the 7th (last feeding) instar today." alt="" coords="440,5,649,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Larva.html#a36efa819067aa4551c00d43f309a77e4" title=" " alt="" coords="201,14,392,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="422,28,393,30,392,25,427,28"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Larva.html#a58919ba9d70230f35aa7af1074447269" title=" " alt="" coords="5,14,153,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="182,28,153,30,153,25,188,27"/>
+</map>

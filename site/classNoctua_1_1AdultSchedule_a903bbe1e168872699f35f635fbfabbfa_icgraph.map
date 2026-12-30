@@ -1,0 +1,9 @@
+<map id="Noctua::AdultSchedule::TimingState" name="Noctua::AdultSchedule::TimingState">
+<area shape="rect" id="Node000001" title=" " alt="" coords="516,28,684,72"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Female.html#a3479866516ad91679c5797612f6fbdc8" title="Advance the adult schedule by one calendar day." alt="" coords="263,5,466,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="498,37,467,35,467,30,503,37"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#a9a15db00406762e99b7cf6cc85c718d3" title="Append today&#39;s stage counts and event totals to the phenology file, if open." alt="" coords="261,57,468,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="504,62,469,69,468,64,498,62"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Population__Manager.html#a3b983f2009cb72108c445aa6cef45cda" title=" " alt="" coords="5,57,213,102"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="242,79,213,82,213,77,248,79"/>
+</map>

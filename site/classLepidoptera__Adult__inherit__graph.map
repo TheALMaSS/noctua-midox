@@ -1,0 +1,9 @@
+<map id="Lepidoptera_Adult" name="Lepidoptera_Adult">
+<area shape="rect" id="Node000001" title="Intermediate base for lepidoptera adults (Pieris, Noctua)." alt="" coords="5,157,145,184"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Female.html" title="Adult female Noctua pronuba (female&#45;only representation)." alt="" coords="14,232,136,260"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="77,198,78,233,72,231,73,202"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html" title="Abstract base class for all pollinator adults (Eristalis, Scripta, Pieris, Noctua)." alt="" coords="13,81,137,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,122,78,157,72,156,74,127"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="13,5,137,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="76,46,78,81,72,80,74,51"/>
+</map>

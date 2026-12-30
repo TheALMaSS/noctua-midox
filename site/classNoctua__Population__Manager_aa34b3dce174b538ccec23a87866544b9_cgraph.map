@@ -1,0 +1,33 @@
+<map id="Noctua_Population_Manager::DoFirst" name="Noctua_Population_Manager::DoFirst">
+<area shape="rect" id="Node000001" title="Start of the day, before any animal&#39;s BeginStep." alt="" coords="5,239,213,283"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a20c6d44defc1d2eeea4c25198e034778" title="Tonight&#39;s hours open to flight, as 24 hourly flags (package X3)." alt="" coords="264,99,472,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,236,313,149,311,153,154,240"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Population__Manager.html#abf117989f0171a89f333662d79002b1c" title="Fraction of tonight&#39;s hours open to flight (temperature, rain, wind; X133)." alt="" coords="264,192,472,237"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="212,240,251,234,247,237,214,245"/>
+<area shape="rect" id="Node000007" href="$classPollinator_1_1FlowerPatchSupply.html#a14c9b4e39d19e609e2a299c3c3798989" title="Rebuild today&#39;s pollen and nectar patch catalogues from the elements&#39; standing food (attractiveness =..." alt="" coords="261,285,475,330"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="212,277,248,285,243,287,214,282"/>
+<area shape="rect" id="Node000011" href="$classNoctua__Population__Manager.html#aaa16644a97cc12e90f138f470f0c8a99" title=" " alt="" coords="264,424,472,469"/>
+<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="143,281,325,413,320,416,141,286"/>
+<area shape="rect" id="Node000003" href="$namespaceActivityEligibility.html#aef46e2056af999e9fafd0ebc190f0427" title="Assess the clock hours start_hour to end_hour &#45; 1 of a day." alt="" coords="588,29,721,74"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="462,96,576,70,571,73,465,100"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Population__Manager.html#ab896c6fee3b990ffd7a531968559079c" title=" " alt="" coords="551,99,758,143"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="471,118,538,120,533,122,473,124"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="601,28,599,19,608,10,627,5,655,3,685,5,705,13,700,14,684,10,655,8,628,10,611,15,604,21,606,30"/>
+<area shape="poly" id="edge8_Node000005_Node000004" title=" " alt="" coords="424,189,522,153,550,147,546,149,524,158,426,194"/>
+<area shape="rect" id="Node000006" href="$namespaceActivityEligibility.html#af2396ff5e78b45889119d530bb0c2598" title="Assess a night&#45;active insect&#39;s window, sunset to sunrise across midnight." alt="" coords="586,192,723,237"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="472,212,573,213,568,215,473,217"/>
+<area shape="poly" id="edge7_Node000006_Node000006" title=" " alt="" coords="601,190,599,182,608,173,627,167,655,165,685,168,705,176,700,177,684,173,655,171,628,173,611,177,604,183,606,193"/>
+<area shape="rect" id="Node000008" href="$namespacePollinator.html#a2c567ba4cf2cdb91868332fe4e084be0" title="A cell inside a landscape element where a female can reach it: its centroid if that lies inside,..." alt="" coords="546,285,763,330"/>
+<area shape="poly" id="edge10_Node000007_Node000008" title=" " alt="" coords="475,305,533,307,528,308,476,310"/>
+<area shape="rect" id="Node000009" href="$classPollinator_1_1FoodPatchCatalogue.html#a89c15ce568a18517d3a99009d65c2fc6" title="Replace the patches with today&#39;s, on a landscape of this size (m)." alt="" coords="543,355,766,399"/>
+<area shape="poly" id="edge12_Node000007_Node000009" title=" " alt="" coords="463,328,547,350,542,351,463,333"/>
+<area shape="poly" id="edge11_Node000008_Node000008" title=" " alt="" coords="601,284,599,275,608,266,627,261,655,259,685,261,705,270,700,270,684,266,655,264,628,266,611,271,604,277,605,286"/>
+<area shape="rect" id="Node000010" href="$classPollinator_1_1FoodPatchCatalogue.html#a6e8a11c77df834ea7f25f180ebe60003" title="Grid cell (along one axis) of a position." alt="" coords="834,355,1058,399"/>
+<area shape="poly" id="edge13_Node000009_Node000010" title=" " alt="" coords="767,374,821,377,816,377,767,380"/>
+<area shape="rect" id="Node000012" href="$classNoctua__Population__Manager.html#ac2d93ea0bcbc73cc0b9fde4076a12716" title=" " alt="" coords="523,424,786,469"/>
+<area shape="poly" id="edge15_Node000011_Node000012" title=" " alt="" coords="472,444,510,446,505,447,472,449"/>
+<area shape="rect" id="Node000013" href="$classNoctua__Population__Manager.html#ab8bc80bda0935b08c9c7f23c66890731" title=" " alt="" coords="551,493,758,538"/>
+<area shape="poly" id="edge16_Node000011_Node000013" title=" " alt="" coords="464,467,547,489,542,489,463,472"/>
+<area shape="rect" id="Node000014" href="$classNoctua__Larva.html#a45abd43ee483d45925f452ba4bd81b20" title=" " alt="" coords="868,502,1024,530"/>
+<area shape="poly" id="edge17_Node000013_Node000014" title=" " alt="" coords="759,513,855,516,850,516,759,518"/>
+</map>

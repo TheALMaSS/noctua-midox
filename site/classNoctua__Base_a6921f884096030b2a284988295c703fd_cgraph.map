@@ -1,0 +1,45 @@
+<map id="Noctua_Base::SetParameterValues" name="Noctua_Base::SetParameterValues">
+<area shape="rect" id="Node000001" title="Copy the parameters shared by the immature stages from Cfg (called by the manager)." alt="" coords="5,440,208,484"/>
+<area shape="rect" id="Node000002" href="$Noctua_8cpp.html#af7c7f253a25d6270bed45d93f4919fd1" title=" " alt="" coords="262,29,486,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,439,115,367,139,266,157,212,182,159,214,110,254,68,263,63,260,67,257,72,218,114,187,162,162,214,144,268,121,368,112,440"/>
+<area shape="rect" id="Node000003" href="$Noctua_8cpp.html#a92f604851a85e3dae975bdc5c6359fa2" title=" " alt="" coords="256,105,492,133"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="109,438,122,379,149,299,168,256,192,215,220,177,254,144,264,138,261,143,257,148,224,180,196,218,173,259,154,301,127,380,114,439"/>
+<area shape="rect" id="Node000004" href="$Noctua_8cpp.html#a8eb23bea70c2726b170a314fb4a99641" title=" " alt="" coords="260,181,488,209"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="112,438,130,392,160,332,201,271,226,243,254,220,266,214,263,218,257,224,230,247,205,274,164,335,135,394,118,440"/>
+<area shape="rect" id="Node000005" href="$Noctua_8cpp.html#ab7e877c09af7b7a4f9a975943ca26acb" title=" " alt="" coords="266,257,482,285"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="119,438,172,367,210,328,254,296,271,289,267,293,257,300,214,332,176,370,124,441"/>
+<area shape="rect" id="Node000006" href="$Noctua_8cpp.html#a601d82abcdbd7814fc7abc7f63972793" title=" " alt="" coords="276,333,472,361"/>
+<area shape="poly" id="edge9_Node000001_Node000006" title=" " alt="" coords="137,437,191,403,255,371,281,364,277,368,257,376,194,408,141,441"/>
+<area shape="rect" id="Node000007" href="$Noctua_8cpp.html#a3af49ba8499f0dad494de0de6838894f" title=" " alt="" coords="269,409,479,437"/>
+<area shape="poly" id="edge11_Node000001_Node000007" title=" " alt="" coords="207,445,260,438,256,442,210,449"/>
+<area shape="rect" id="Node000008" href="$Noctua_8cpp.html#af0b244f7eb679d0c8111c15dccfa4476" title=" " alt="" coords="268,485,480,513"/>
+<area shape="poly" id="edge13_Node000001_Node000008" title=" " alt="" coords="207,474,257,481,253,484,209,478"/>
+<area shape="rect" id="Node000009" href="$Noctua_8cpp.html#aeca5cab7aa6b9a091eec228c811e5355" title=" " alt="" coords="278,561,470,589"/>
+<area shape="poly" id="edge15_Node000001_Node000009" title=" " alt="" coords="161,482,327,553,322,556,162,487"/>
+<area shape="rect" id="Node000010" href="$Noctua_8cpp.html#a57d1f53efca3cd5a4d68bd8348472cf9" title=" " alt="" coords="273,637,474,665"/>
+<area shape="poly" id="edge17_Node000001_Node000010" title=" " alt="" coords="127,482,184,539,219,570,257,598,319,630,314,632,254,603,216,574,180,543,128,487"/>
+<area shape="rect" id="Node000011" href="$Noctua_8cpp.html#a630c77245ef6faf3e0648fdb428b1e1a" title=" " alt="" coords="273,713,474,758"/>
+<area shape="poly" id="edge19_Node000001_Node000011" title=" " alt="" coords="118,482,142,523,173,574,212,627,257,674,302,705,297,706,254,679,208,630,168,577,137,526,119,487"/>
+<area shape="rect" id="Node000012" href="$Noctua_8cpp.html#ab5b8bfc44aec3e7129b762ab22ee2ce1" title=" " alt="" coords="273,805,474,833"/>
+<area shape="poly" id="edge21_Node000001_Node000012" title=" " alt="" coords="113,482,131,540,159,616,201,697,227,734,257,768,279,784,305,799,300,800,276,789,254,772,223,738,196,699,154,618,126,542,113,487"/>
+<area shape="rect" id="Node000013" href="$namespaceNoctua.html#a4d1333b06ac58c257b495939d9fd9e39" title="Validate every stage&#39;s record, including stages absent from the population." alt="" coords="278,881,470,926"/>
+<area shape="poly" id="edge23_Node000001_Node000013" title=" " alt="" coords="111,482,126,552,152,647,171,698,195,750,223,799,258,843,275,858,296,873,290,873,271,862,254,846,219,802,190,752,166,700,147,648,121,553,111,487"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="328,29,321,20,327,11,345,5,374,3,405,5,423,13,418,15,404,10,374,8,346,10,330,15,326,20,333,28"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="328,105,321,96,327,87,345,81,374,79,405,81,423,89,418,91,404,86,374,84,346,86,330,91,326,96,333,104"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="328,181,321,172,327,163,345,157,374,155,405,157,423,165,418,167,404,162,374,160,346,162,330,167,326,172,333,180"/>
+<area shape="poly" id="edge8_Node000005_Node000005" title=" " alt="" coords="328,257,321,248,327,239,345,233,374,231,405,233,423,241,418,243,404,238,374,236,346,238,330,243,326,248,333,256"/>
+<area shape="poly" id="edge10_Node000006_Node000006" title=" " alt="" coords="328,333,321,324,327,315,345,309,374,307,405,309,423,317,418,319,404,314,374,312,346,314,330,319,326,324,333,332"/>
+<area shape="poly" id="edge12_Node000007_Node000007" title=" " alt="" coords="328,409,321,400,327,391,345,385,374,383,405,385,423,393,418,395,404,390,374,388,346,390,330,395,326,400,333,409"/>
+<area shape="poly" id="edge14_Node000008_Node000008" title=" " alt="" coords="328,485,321,476,327,467,345,461,374,459,405,461,423,469,418,471,404,466,374,464,346,466,330,471,326,476,333,485"/>
+<area shape="poly" id="edge16_Node000009_Node000009" title=" " alt="" coords="328,561,321,552,327,543,345,537,374,535,405,537,423,545,418,547,404,542,374,540,346,542,330,547,326,552,333,561"/>
+<area shape="poly" id="edge18_Node000010_Node000010" title=" " alt="" coords="328,637,321,628,327,619,345,613,374,611,405,613,423,621,418,623,404,618,374,616,346,618,330,623,326,628,333,637"/>
+<area shape="poly" id="edge20_Node000011_Node000011" title=" " alt="" coords="323,711,322,703,330,694,348,688,374,686,403,689,421,697,416,698,401,694,374,691,349,693,333,698,327,704,328,713"/>
+<area shape="poly" id="edge22_Node000012_Node000012" title=" " alt="" coords="328,804,321,796,327,787,345,781,374,779,405,781,424,790,418,790,404,786,374,784,346,786,330,791,326,796,333,805"/>
+<area shape="poly" id="edge28_Node000013_Node000013" title=" " alt="" coords="323,879,322,871,330,862,348,856,374,854,403,857,421,866,416,866,401,862,374,859,349,861,333,866,327,872,328,882"/>
+<area shape="rect" id="Node000014" href="$namespaceNoctua.html#a6b69a8a312b3303f38ad55bff5c60e34" title=" " alt="" coords="540,834,759,879"/>
+<area shape="poly" id="edge24_Node000013_Node000014" title=" " alt="" coords="470,884,528,877,522,878,471,890"/>
+<area shape="rect" id="Node000015" href="$namespaceNoctua.html#a527bc82bab515127b8636db92ec41d94" title="The full prepupal record: the developing&#45;larva edges with the prepupal strengths (X26)." alt="" coords="555,928,744,972"/>
+<area shape="poly" id="edge26_Node000013_Node000015" title=" " alt="" coords="470,917,542,931,537,931,470,922"/>
+<area shape="poly" id="edge25_Node000014_Node000014" title=" " alt="" coords="598,832,596,824,605,815,623,809,650,808,679,810,698,819,693,819,678,815,650,813,624,815,608,820,601,826,602,835"/>
+<area shape="poly" id="edge27_Node000015_Node000015" title=" " alt="" coords="598,925,596,917,605,908,623,903,650,901,679,903,698,912,693,912,678,908,650,906,624,908,608,913,601,919,602,929"/>
+</map>

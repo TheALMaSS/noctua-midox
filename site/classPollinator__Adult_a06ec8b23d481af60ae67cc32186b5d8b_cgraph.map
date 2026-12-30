@@ -1,0 +1,49 @@
+<map id="Pollinator_Adult::~Pollinator_Adult" name="Pollinator_Adult::~Pollinator_Adult">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,196,141,240"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html#a759b3c8b2360294a82bc316e732c480f" title="Start of the day, before any adult steps: pesticide overspray and the daily pesticide death test (Osm..." alt="" coords="189,144,387,172"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="140,195,188,181,216,174,213,178,189,186,143,199"/>
+<area shape="rect" id="Node000012" href="$classPollinator__Adult.html#a6a8a6952950f0638c9e10f86b6bf8914" title="React to one farm operation at her cell today (called by CheckManagement() from BeginStep(),..." alt="" coords="197,196,379,240"/>
+<area shape="poly" id="edge15_Node000001_Node000012" title=" " alt="" coords="139,216,183,216,179,220,142,220"/>
+<area shape="rect" id="Node000013" href="$classPollinator__Adult.html#a20378cfd8fb460dbae7d1a92a8a0bc92" title="Run one simulated day as a sequence of st_ states." alt="" coords="207,432,368,460"/>
+<area shape="poly" id="edge17_Node000001_Node000013" title=" " alt="" coords="96,238,266,420,261,422,95,243"/>
+<area shape="rect" id="Node000003" href="$classPollinator__Adult.html#a2003599a6b3e0675e7d3d700653e9ac7" title="She dies of pesticide today: toPAS_Die and one RecordPesticideDeath()." alt="" coords="682,5,911,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="334,141,488,95,682,42,715,36,710,38,683,47,490,100,337,146"/>
+<area shape="rect" id="Node000005" href="$classPollinator__Adult.html#a2ee96a51a829508af6e746f05c11e273" title="The species&#39; pesticide values (a static of the species adult, set by its SetParameterValues() from it..." alt="" coords="444,165,626,210"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="386,167,430,173,426,176,388,172"/>
+<area shape="rect" id="Node000004" href="$classPollinator__Adult.html#a8fe36164696271b5acd3e46519ea0e18" title="Count a pesticide death in the species&#39; own output (default: the species counts no adult causes of de..." alt="" coords="980,13,1158,58"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="910,23,967,28,962,30,912,28"/>
+<area shape="rect" id="Node000006" href="$classPollinator__Adult.html#ab65a1062f6b40e00f5a28e071c2e56c8" title="Pesticide exposure at a place where she feeds: contact with the plant surfaces, (TKTD) topical oversp..." alt="" coords="701,228,892,272"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="626,206,689,223,683,224,627,212"/>
+<area shape="rect" id="Node000011" href="$classPollinator__Adult.html#a3243931c363a5c02a9d57a7eda9f7b20" title="The day&#39;s second pesticide death draw, after the species&#39; background mortality (Osmia_Female::st_Deve..." alt="" coords="701,57,892,102"/>
+<area shape="poly" id="edge13_Node000005_Node000011" title=" " alt="" coords="582,162,681,118,718,106,713,109,683,123,585,167"/>
+<area shape="rect" id="Node000007" href="$classPollinator__Adult.html#a6cbe726755e3bcf8b1792b215b2fbfde" title="TKTD only: the hours (0&#45;23) of today in which she can be exposed, written to a_hours (24 flags)." alt="" coords="973,237,1164,282"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="892,250,960,255,955,256,893,256"/>
+<area shape="rect" id="Node000008" href="$classPollinator__Adult.html#a7027818d012b7ff940a7877b793981f4" title="Pesticide from contact with the plant surfaces at (x, y) (engine on)." alt="" coords="959,306,1179,351"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="876,270,977,301,972,302,877,275"/>
+<area shape="rect" id="Node000009" href="$classPollinator__Adult.html#a45489a1a0b098a4a29a28c79d3ecb08f" title=" " alt="" coords="959,98,1179,143"/>
+<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="830,225,888,189,958,153,977,148,972,150,960,158,891,193,833,229"/>
+<area shape="rect" id="Node000010" href="$classPollinator__Adult.html#aed9a194620669326f6c8888e0449bf3d" title="TKTD topical overspray in an element sprayed today (Osmia DoTopicalOverspray())." alt="" coords="966,168,1172,212"/>
+<area shape="poly" id="edge11_Node000006_Node000010" title=" " alt="" coords="892,226,953,215,948,217,893,231"/>
+<area shape="poly" id="edge8_Node000008_Node000005" title=" " alt="" coords="956,339,893,340,821,333,749,316,714,303,681,287,664,272,655,256,647,239,633,224,628,220,628,215,636,220,652,236,660,253,668,269,684,282,716,298,750,311,822,327,893,335,961,337"/>
+<area shape="poly" id="edge10_Node000009_Node000005" title=" " alt="" coords="956,136,642,177,640,171,960,133"/>
+<area shape="poly" id="edge12_Node000010_Node000005" title=" " alt="" coords="963,191,642,190,641,185,967,188"/>
+<area shape="poly" id="edge14_Node000011_Node000004" title=" " alt="" coords="892,61,967,51,962,53,894,66"/>
+<area shape="poly" id="edge16_Node000012_Node000005" title=" " alt="" coords="378,204,431,199,426,202,381,209"/>
+<area shape="rect" id="Node000014" href="$classPollinator__Adult.html#aa5e01a8f2616f35489411f5d2a3bf998" title="Mark today&#39;s step complete for the scheduler." alt="" coords="435,631,634,658"/>
+<area shape="poly" id="edge18_Node000013_Node000014" title=" " alt="" coords="298,457,319,492,350,535,390,579,436,617,446,624,441,624,434,621,386,583,346,538,315,495,296,463"/>
+<area shape="rect" id="Node000015" href="$classPollinator__Adult.html#aaa05dce58633f95006c50453542f6bcd" title="Start of an active&#45;season day: survival, today&#39;s activity and internal state (e.g...." alt="" coords="462,682,607,727"/>
+<area shape="poly" id="edge19_Node000013_Node000015" title=" " alt="" coords="295,458,315,500,345,556,385,616,410,643,437,668,451,680,446,679,433,672,406,647,381,619,340,559,310,502,294,463"/>
+<area shape="rect" id="Node000016" href="$classPollinator__Adult.html#a8b9f78165b0fe82262244be0b1517692" title="Death: remove the adult (the population manager deletes it)." alt="" coords="462,234,607,279"/>
+<area shape="poly" id="edge20_Node000013_Node000016" title=" " alt="" coords="298,430,352,367,391,329,433,296,457,284,453,288,437,300,394,333,356,370,302,433"/>
+<area shape="rect" id="Node000017" href="$classPollinator__Adult.html#a451cb97c2569ea82b41ee39dbfe74b82" title="Feeding and food&#45;directed movement on an active day." alt="" coords="462,354,607,399"/>
+<area shape="poly" id="edge21_Node000013_Node000017" title=" " alt="" coords="339,429,450,399,445,402,341,434"/>
+<area shape="rect" id="Node000018" href="$classPollinator__Adult.html#af8a39951d9cfe70f01a8ae78eca70347" title="One laying trip during the day (LAY&#45;1, user decision L&#45;105)." alt="" coords="709,353,884,381"/>
+<area shape="poly" id="edge24_Node000013_Node000018" title=" " alt="" coords="301,430,355,382,393,358,434,339,473,330,513,324,594,324,670,333,735,348,730,349,669,338,594,329,514,329,474,335,436,344,396,362,359,386,305,433"/>
+<area shape="rect" id="Node000019" href="$classPollinator__Adult.html#a5b25e8b609534c8c01ded8602f43db4a" title="First pass after creation. The default goes to toPAS_Develop." alt="" coords="462,424,607,468"/>
+<area shape="poly" id="edge23_Node000013_Node000019" title=" " alt="" coords="368,443,449,445,444,447,370,448"/>
+<area shape="rect" id="Node000020" href="$classPollinator__Adult.html#adc699049393b98844592a33dfb5d2712" title="One dormant day: apply the species&#39; release rule." alt="" coords="462,493,607,538"/>
+<area shape="poly" id="edge25_Node000013_Node000020" title=" " alt="" coords="340,458,450,490,445,492,340,463"/>
+<area shape="rect" id="Node000021" href="$classPollinator__Adult.html#a8303143b022302b721ca4d99f2ee7b76" title="Egg laying, other movement and end&#45;of&#45;day accounting." alt="" coords="462,562,607,607"/>
+<area shape="poly" id="edge26_Node000013_Node000021" title=" " alt="" coords="306,457,363,501,436,548,451,556,446,556,434,552,360,505,305,463"/>
+<area shape="poly" id="edge22_Node000017_Node000018" title=" " alt="" coords="607,371,697,370,691,372,608,377"/>
+</map>

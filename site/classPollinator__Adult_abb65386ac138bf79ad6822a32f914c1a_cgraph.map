@@ -1,0 +1,18 @@
+<map id="Pollinator_Adult::NectarDemandUl" name="Pollinator_Adult::NectarDemandUl">
+<area shape="rect" id="Node000001" title="Nectar she seeks in a residence bout of seconds (µL): what refills both pools after paying for the re..." alt="" coords="5,124,181,169"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html#a2c4a8a04bdc64893a9c31028a5613953" title="Energy she needs to pay for the rest of the day at today&#39;s resting power and refill both pools (J; X1..." alt="" coords="237,25,414,70"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="146,121,259,75,255,79,149,126"/>
+<area shape="rect" id="Node000004" href="$classPollinator__Adult.html#aab90832200d7e9178ef3f44f3c9db692" title="Most food the gut can take while she stays seconds in a patch: the room in each partition now plus wh..." alt="" coords="229,132,422,160"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="181,144,216,145,211,147,182,149"/>
+<area shape="rect" id="Node000007" href="$classPollinator__Adult.html#a3b03f3ef553745450c68b395c4145e68" title="Energy assimilated from nectar_ul of nectar at the species values (J)." alt="" coords="238,196,413,241"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="168,167,239,190,234,192,167,172"/>
+<area shape="rect" id="Node000003" href="$classPollinator__Adult.html#a1666dd7e91b803c09ea4f41511e9fc01" title="Seconds of today not yet paid for (86,400 &#45; used)." alt="" coords="473,5,650,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="414,38,460,36,455,37,415,43"/>
+<area shape="rect" id="Node000005" href="$classPollinator__Adult.html#a3e7913bb72352c549794a03023b0ca04" title=" " alt="" coords="474,75,649,119"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="394,129,461,118,456,119,396,135"/>
+<area shape="rect" id="Node000006" href="$classPollinator__Adult.html#a7e16e85baa1864099eb5dd7b7090b6f1" title=" " alt="" coords="476,144,648,189"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="422,152,463,157,457,158,423,157"/>
+<area shape="rect" id="Node000008" href="$namespacePollinator.html#a5da23ad33eae907910501f5cbd852e3c" title="Energy assimilated from a volume of nectar (J): volume x solution density x sugar fraction x sugar en..." alt="" coords="470,236,653,264"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="413,227,457,236,452,236,413,233"/>
+<area shape="poly" id="edge8_Node000008_Node000008" title=" " alt="" coords="521,235,515,228,520,218,536,212,562,210,589,212,606,222,601,221,588,218,562,215,537,217,523,222,520,227,526,237"/>
+</map>

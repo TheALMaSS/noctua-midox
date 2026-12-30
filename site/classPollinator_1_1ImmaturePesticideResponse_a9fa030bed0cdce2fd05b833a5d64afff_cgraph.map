@@ -1,0 +1,5 @@
+<map id="Pollinator::ImmaturePesticideResponse::TakeLeafIntake" name="Pollinator::ImmaturePesticideResponse::TakeLeafIntake">
+<area shape="rect" id="Node000001" title="Oral intake with the leaves a larva eats today (user decision X240, item g; the formal models of Pier..." alt="" coords="5,5,220,50"/>
+<area shape="rect" id="Node000002" href="$classPollinator_1_1ImmaturePesticideResponse.html#a8ff48bce4f2f806ef5920509f0e607f3" title="Add the leaf intake for given leaf residues (g per m2 of ground, one value per pesticide): residue x ..." alt="" coords="268,5,482,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="220,25,255,28,250,28,220,30"/>
+</map>

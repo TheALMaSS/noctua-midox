@@ -1,0 +1,8 @@
+<map id="Noctua_Larva::WinterStage" name="Noctua_Larva::WinterStage">
+<area shape="rect" id="Node000001" title="This animal&#39;s stage for the winter&#45;onset rule (WinterOnsetMortalityOccurs)." alt="" coords="5,44,204,72"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Larva.html#a45abd43ee483d45925f452ba4bd81b20" title=" " alt="" coords="280,5,435,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="199,41,267,33,262,34,200,46"/>
+<area shape="rect" id="Node000003" href="$namespaceNoctua.html#a75aa584004fcbc6719d5113bd070abc0" title=" " alt="" coords="252,81,463,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="203,70,247,78,242,79,203,75"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="314,80,307,72,313,63,330,57,357,55,387,57,404,66,399,66,386,62,357,60,331,62,316,67,313,72,319,82"/>
+</map>

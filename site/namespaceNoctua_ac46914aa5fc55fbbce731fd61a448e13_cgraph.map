@@ -1,0 +1,7 @@
+<map id="Noctua::EggThermalSurvivalFactor" name="Noctua::EggThermalSurvivalFactor">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,212,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="59,28,57,19,66,10,83,5,109,3,137,5,155,14,150,14,135,10,108,8,84,10,69,15,62,21,64,29"/>
+<area shape="rect" id="Node000002" href="$namespaceNoctua.html#abec593313c77962a4e0ec7880de438ac" title=" " alt="" coords="260,38,481,66"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="212,49,247,51,242,52,212,54"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="326,36,319,29,324,19,342,13,370,11,401,14,419,23,414,22,400,19,370,16,343,18,328,23,324,29,331,38"/>
+</map>

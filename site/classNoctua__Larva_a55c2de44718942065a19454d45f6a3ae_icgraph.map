@@ -1,0 +1,10 @@
+<map id="Noctua_Larva::PesticideDeaths" name="Noctua_Larva::PesticideDeaths">
+<area shape="rect" id="Node000001" title="Pesticide, the first cause of the larva&#39;s day (packages X3, X3b). At the start of the day the body bu..." alt="" coords="443,32,666,60"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Larva.html#a36efa819067aa4551c00d43f309a77e4" title=" " alt="" coords="202,5,394,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="425,33,394,32,394,26,430,33"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Larva.html#aa4f501f3c58b05e09a7832e57a7482e2" title=" " alt="" coords="201,57,395,85"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="430,58,396,64,395,59,425,59"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Larva.html#a58919ba9d70230f35aa7af1074447269" title=" " alt="" coords="5,32,153,60"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="184,33,153,39,152,34,189,32"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="183,58,153,57,153,52,188,58"/>
+</map>

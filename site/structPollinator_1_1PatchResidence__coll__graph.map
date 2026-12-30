@@ -1,0 +1,5 @@
+<map id="Pollinator::PatchResidence" name="Pollinator::PatchResidence">
+<area shape="rect" id="Node000001" title="What an adult took during one patch&#45;residence bout (Pollinator_Adult::FeedInPatch())." alt="" coords="5,128,199,156"/>
+<area shape="rect" id="Node000002" href="$structPollinator_1_1GutContents.html" title="Volumes in the gut (µL), nectar and pollen separately (Eristalis formal model p. 23: gut filling is t..." alt="" coords="16,5,188,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="104,47,105,128,99,127,100,50"/>
+</map>

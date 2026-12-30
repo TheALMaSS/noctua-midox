@@ -1,0 +1,5 @@
+<map id="Noctua_Population_Manager::NocturnalActivityFraction" name="Noctua_Population_Manager::NocturnalActivityFraction">
+<area shape="rect" id="Node000001" title="Fraction of tonight&#39;s hours open to flight (temperature, rain, wind; X133)." alt="" coords="261,5,468,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#aa34b3dce174b538ccec23a87866544b9" title="Start of the day, before any animal&#39;s BeginStep." alt="" coords="5,5,213,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="242,28,213,30,213,25,248,27"/>
+</map>

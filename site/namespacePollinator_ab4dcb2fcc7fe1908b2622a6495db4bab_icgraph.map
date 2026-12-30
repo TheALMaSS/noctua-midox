@@ -1,0 +1,8 @@
+<map id="Pollinator::SelectFoodPatchTarget" name="Pollinator::SelectFoodPatchTarget">
+<area shape="rect" id="Node000001" title="Choose a patch with probability proportional to its weight (one uniform draw)." alt="" coords="500,29,697,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="638,14,624,10,599,8,575,10,561,15,555,21,556,30,552,27,550,19,558,10,574,5,599,3,626,5,643,15"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Female.html#ad199eaf305aa5e01e6e838c623144a1f" title="Choose the next flower patch within her perception radius: weight = the patch&#39;s nectar sugar / (dista..." alt="" coords="247,29,452,74"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="482,52,452,54,452,49,487,52"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Female.html#ae96e770202fec42c8710f74599ded55a" title="Nectar feeding on a flying night (formal model p. 11; M5, X253: the shared pattern of all four specie..." alt="" coords="5,38,199,66"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="228,52,199,54,199,49,233,51"/>
+</map>

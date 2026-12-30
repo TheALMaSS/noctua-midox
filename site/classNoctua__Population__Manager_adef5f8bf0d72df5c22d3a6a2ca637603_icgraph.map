@@ -1,0 +1,9 @@
+<map id="Noctua_Population_Manager::CreateLarva" name="Noctua_Population_Manager::CreateLarva">
+<area shape="rect" id="Node000001" title="Create a larva, or a cohort of count larvae (N&#45;18), in the given state (founders, hatching,..." alt="" coords="543,40,750,85"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a05849f17677775b6e589aad2b0911f41" title=" " alt="" coords="269,5,495,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="525,47,495,45,495,40,530,47"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#a70c99e40d2fc453fd5c3503be746ebc6" title="Place the founders: NOCTUA_START_NUMBER arrested prepupae at random host&#45;habitat cells over the whole..." alt="" coords="278,75,486,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="530,78,486,86,486,81,525,78"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Population__Manager.html#a4b5f58a204016ce8f70925681cf714dd" title=" " alt="" coords="5,75,221,119"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="260,97,221,100,221,94,265,97"/>
+</map>

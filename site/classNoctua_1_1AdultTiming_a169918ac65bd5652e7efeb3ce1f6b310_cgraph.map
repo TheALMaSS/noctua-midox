@@ -1,0 +1,14 @@
+<map id="Noctua::AdultTiming::AdvanceDay" name="Noctua::AdultTiming::AdvanceDay">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,52,160,96"/>
+<area shape="rect" id="Node000002" href="$namespaceNoctua.html#a605a5c593c00a58760419b2458a1dd2a" title=" " alt="" coords="208,29,386,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="160,60,195,57,190,59,161,65"/>
+<area shape="rect" id="Node000005" href="$classNoctua_1_1AdultTiming.html#a6864bcc1dbda14a7d18b0bb4d09b82f2" title=" " alt="" coords="218,81,376,126"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="160,82,205,90,200,91,160,87"/>
+<area shape="poly" id="edge6_Node000002_Node000002" title=" " alt="" coords="260,28,254,20,259,11,273,5,297,3,322,5,337,14,332,14,321,10,297,8,275,10,262,15,259,20,265,30"/>
+<area shape="rect" id="Node000003" href="$DailyMortality_8cpp.html#a51a13bc7e60642fca0f78b562498e539" title="True if the animal dies today." alt="" coords="434,29,592,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="386,41,421,43,415,43,387,46"/>
+<area shape="poly" id="edge5_Node000003_Node000003" title=" " alt="" coords="476,28,470,20,475,11,489,5,513,3,539,5,554,14,549,14,537,10,513,8,491,10,478,15,475,20,481,30"/>
+<area shape="rect" id="Node000004" href="$DailyMortality_8cpp.html#a2c60bbb28c0feaed8607b3ee3eaa7d63" title="The configured probability held within 0&#45;1." alt="" coords="640,29,882,57"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="593,41,627,43,622,43,593,46"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="719,28,712,20,717,11,734,5,761,3,790,5,807,14,802,14,789,10,761,8,735,10,721,15,717,20,724,30"/>
+</map>

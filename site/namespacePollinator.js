@@ -1,0 +1,45 @@
+var namespacePollinator =
+[
+    [ "anonymous_namespace{Pollinator_FlowerPatches.cpp}", "namespacePollinator_1_1anonymous__namespace_02Pollinator__FlowerPatches_8cpp_03.html", [
+      [ "ShortestWrappedDelta", "namespacePollinator_1_1anonymous__namespace_02Pollinator__FlowerPatches_8cpp_03.html#ac77c975858b97e4f6457154aa9a938e8", null ],
+      [ "FoodPatchIndexCellSize", "namespacePollinator_1_1anonymous__namespace_02Pollinator__FlowerPatches_8cpp_03.html#a43c7bf324f2c7b2565d594bca5121e8e", null ]
+    ] ],
+    [ "ElementAccessPoint", "structPollinator_1_1ElementAccessPoint.html", "structPollinator_1_1ElementAccessPoint" ],
+    [ "EnergyCharge", "structPollinator_1_1EnergyCharge.html", "structPollinator_1_1EnergyCharge" ],
+    [ "EnergyDayRecord", "structPollinator_1_1EnergyDayRecord.html", "structPollinator_1_1EnergyDayRecord" ],
+    [ "EnergyDaySnapshot", "structPollinator_1_1EnergyDaySnapshot.html", "structPollinator_1_1EnergyDaySnapshot" ],
+    [ "EnergyParameters", "structPollinator_1_1EnergyParameters.html", "structPollinator_1_1EnergyParameters" ],
+    [ "EnergyPools", "structPollinator_1_1EnergyPools.html", "structPollinator_1_1EnergyPools" ],
+    [ "FlowerPatchSupply", "classPollinator_1_1FlowerPatchSupply.html", "classPollinator_1_1FlowerPatchSupply" ],
+    [ "FoodPatch", "structPollinator_1_1FoodPatch.html", "structPollinator_1_1FoodPatch" ],
+    [ "FoodPatchCandidate", "structPollinator_1_1FoodPatchCandidate.html", "structPollinator_1_1FoodPatchCandidate" ],
+    [ "FoodPatchCatalogue", "classPollinator_1_1FoodPatchCatalogue.html", "classPollinator_1_1FoodPatchCatalogue" ],
+    [ "FoodPatchSearchParameters", "structPollinator_1_1FoodPatchSearchParameters.html", "structPollinator_1_1FoodPatchSearchParameters" ],
+    [ "FoodPatchTarget", "structPollinator_1_1FoodPatchTarget.html", "structPollinator_1_1FoodPatchTarget" ],
+    [ "GutContents", "structPollinator_1_1GutContents.html", "structPollinator_1_1GutContents" ],
+    [ "ImmaturePesticideParameters", "structPollinator_1_1ImmaturePesticideParameters.html", "structPollinator_1_1ImmaturePesticideParameters" ],
+    [ "ImmaturePesticideResponse", "classPollinator_1_1ImmaturePesticideResponse.html", "classPollinator_1_1ImmaturePesticideResponse" ],
+    [ "LocalFlowerResource", "structPollinator_1_1LocalFlowerResource.html", "structPollinator_1_1LocalFlowerResource" ],
+    [ "PatchLeavingParameters", "structPollinator_1_1PatchLeavingParameters.html", "structPollinator_1_1PatchLeavingParameters" ],
+    [ "PatchResidence", "structPollinator_1_1PatchResidence.html", "structPollinator_1_1PatchResidence" ],
+    [ "PesticideParameters", "structPollinator_1_1PesticideParameters.html", "structPollinator_1_1PesticideParameters" ],
+    [ "StandingFlowerFood", "structPollinator_1_1StandingFlowerFood.html", "structPollinator_1_1StandingFlowerFood" ],
+    [ "SugarReceipt", "structPollinator_1_1SugarReceipt.html", "structPollinator_1_1SugarReceipt" ],
+    [ "TakenFlowerFood", "structPollinator_1_1TakenFlowerFood.html", "structPollinator_1_1TakenFlowerFood" ],
+    [ "FlowerResourceKind", "namespacePollinator.html#a621ae375a9ebcb2e0d250432d5a768d3", [
+      [ "None", "namespacePollinator.html#a621ae375a9ebcb2e0d250432d5a768d3a6adf97f83acf6453d4a6a4b1070f3754", null ],
+      [ "Nectar", "namespacePollinator.html#a621ae375a9ebcb2e0d250432d5a768d3aac0929d208f06bfdd278f98bcb856c7d", null ],
+      [ "Pollen", "namespacePollinator.html#a621ae375a9ebcb2e0d250432d5a768d3a164f5d18ed056b6981f70c1153a77401", null ]
+    ] ],
+    [ "NectarEnergyJ", "namespacePollinator.html#a5da23ad33eae907910501f5cbd852e3c", null ],
+    [ "NectarVolumeUl", "namespacePollinator.html#a00a22cc29a2cb39879e66266cd04b2e2", null ],
+    [ "NectarSugarMg", "namespacePollinator.html#a215449460ab1b65af583e0a3a324fada", null ],
+    [ "PatchLeavingProbability", "namespacePollinator.html#a21d298f9509c48cb3c5f13080fbf9f1e", null ],
+    [ "AvailableNutrientMass", "namespacePollinator.html#aba3aefc01372da2b19ddb3684aa3bc91", null ],
+    [ "FindElementAccessPoint", "namespacePollinator.html#a2c567ba4cf2cdb91868332fe4e084be0", null ],
+    [ "FoodPatchSelectionWeight", "namespacePollinator.html#acd71e366118a3c019f3727eaeb88bda5", null ],
+    [ "SelectFoodPatchTarget", "namespacePollinator.html#ab4dcb2fcc7fe1908b2622a6495db4bab", null ],
+    [ "SelectWeightedFoodPatchTarget", "namespacePollinator.html#aab6ddc0a7c7768889532eb5ceec7b1f8", null ],
+    [ "HasFoodPatchTarget", "namespacePollinator.html#a8ea587e8737d6d82ef535957c1f77599", null ],
+    [ "EnergyStepSeconds", "namespacePollinator.html#a4fc42635e3cf330827f626c4c922c590", null ]
+];

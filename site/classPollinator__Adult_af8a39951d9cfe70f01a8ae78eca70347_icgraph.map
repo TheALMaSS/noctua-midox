@@ -1,0 +1,10 @@
+<map id="Pollinator_Adult::st_Lay" name="Pollinator_Adult::st_Lay">
+<area shape="rect" id="Node000001" title="One laying trip during the day (LAY&#45;1, user decision L&#45;105)." alt="" coords="590,44,765,72"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html#a451cb97c2569ea82b41ee39dbfe74b82" title="Feeding and food&#45;directed movement on an active day." alt="" coords="398,5,542,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="572,43,543,41,543,36,578,43"/>
+<area shape="rect" id="Node000003" href="$classPollinator__Adult.html#a20378cfd8fb460dbae7d1a92a8a0bc92" title="Run one simulated day as a sequence of st_ states." alt="" coords="189,44,350,72"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="572,62,542,65,398,65,350,64,350,59,398,60,542,60,577,62"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="386,41,351,49,350,43,380,41"/>
+<area shape="rect" id="Node000004" href="$classPollinator__Adult.html#a06ec8b23d481af60ae67cc32186b5d8b" title=" " alt="" coords="5,36,141,81"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="170,59,141,61,141,56,176,58"/>
+</map>

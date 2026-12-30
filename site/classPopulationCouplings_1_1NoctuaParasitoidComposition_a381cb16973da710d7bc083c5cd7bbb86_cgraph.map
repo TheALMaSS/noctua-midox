@@ -1,0 +1,8 @@
+<map id="PopulationCouplings::NoctuaParasitoidComposition::NoctuaParasitoidComposition" name="PopulationCouplings::NoctuaParasitoidComposition::NoctuaParasitoidComposition">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,21,227,82"/>
+<area shape="rect" id="Node000002" href="$classPopulationCouplings_1_1NoctuaParasitoidComposition.html#a3c5735e6920e52372e518a641f980532" title=" " alt="" coords="275,21,496,82"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="227,49,262,51,257,52,227,54"/>
+<area shape="rect" id="Node000003" href="$namespacePopulationCouplings.html#a54d31acab8baf839053f18ffb1217a71" title="The Noctua parasitoid&#39;s parameters, read from the PARASITOID_NOCTUA_* Cfg keys declared in NoctuaPara..." alt="" coords="544,29,757,74"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="496,49,531,52,526,52,497,54"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="601,27,599,19,607,10,625,5,651,3,679,5,698,14,693,14,678,10,651,8,626,10,610,15,604,21,605,30"/>
+</map>

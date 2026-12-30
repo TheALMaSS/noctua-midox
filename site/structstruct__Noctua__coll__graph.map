@@ -1,0 +1,5 @@
+<map id="struct_Noctua" name="struct_Noctua">
+<area shape="rect" id="Node000001" title="The data needed to create a Noctua animal (Osmia pattern: struct_Osmia). Assembled by the creator (th..." alt="" coords="51,123,163,151"/>
+<area shape="rect" id="Node000002" href="$structNoctua_1_1LarvalDevelopmentState.html" title="Instar and development progress of one larva." alt="" coords="5,5,209,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,64,110,123,104,122,105,67"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="Noctua_Female::RecordPesticideDeath" name="Noctua_Female::RecordPesticideDeath">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,240,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a0bd7e9c982a22f6b2ef497d4412d56ba" title="Count deaths in the daily pesticide test of an egg batch (deaths eggs), a larva or larval cohort (dea..." alt="" coords="288,5,495,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="240,25,275,28,269,28,240,30"/>
+</map>

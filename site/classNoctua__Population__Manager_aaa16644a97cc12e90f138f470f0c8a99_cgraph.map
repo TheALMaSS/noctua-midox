@@ -1,0 +1,9 @@
+<map id="Noctua_Population_Manager::RebuildLarvalDensity" name="Noctua_Population_Manager::RebuildLarvalDensity">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,40,213,85"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#ac2d93ea0bcbc73cc0b9fde4076a12716" title=" " alt="" coords="261,5,524,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,47,248,45,243,46,214,52"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#ab8bc80bda0935b08c9c7f23c66890731" title=" " alt="" coords="289,75,496,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="213,72,276,82,270,83,213,78"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Larva.html#a45abd43ee483d45925f452ba4bd81b20" title=" " alt="" coords="572,83,727,111"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="496,94,559,97,553,97,497,100"/>
+</map>

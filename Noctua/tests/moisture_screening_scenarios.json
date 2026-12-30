@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "purpose": "X27 exploratory contrasts only; no biological defaults, parameter estimates or population forecasts",
+  "design": "Three nested hypothetical intervals, three strengths and wet/dry/both contrasts. Prepupal half/tenth comparisons use middle_both_0.01 as the equal-strength reference. The tenth duplicates middle_both_0.001 deliberately as an identity check.",
+  "scenarios": [
+    {
+      "name": "wide_wet_0.001",
+      "wet_edge_mpa": 0.001,
+      "dry_edge_mpa": 0.3,
+      "wet_hazard_per_day": 0.001,
+      "dry_hazard_per_day": 0
+    },
+    {
+      "name": "wide_dry_0.001",
+      "wet_edge_mpa": 0.001,
+      "dry_edge_mpa": 0.3,
+      "wet_hazard_per_day": 0,
+      "dry_hazard_per_day": 0.001
+    },
+    {
+      "name": "wide_both_0.001",
+      "wet_edge_mpa": 0.001,
+      "dry_edge_mpa": 0.3,
+      "wet_hazard_per_day": 0.001,
+      "dry_hazard_per_day": 0.001
+    },
+    {
+      "name": "wide_wet_0.01",
+      "wet_edge_mpa": 0.001,
+      "dry_edge_mpa": 0.3,
+      "wet_hazard_per_day": 0.01,
+      "dry_hazard_per_day": 0
+    },
+    {
+      "name": "wide_dry_0.01",
+      "wet_edge_mpa": 0.001,
+      "dry_edge_mpa": 0.3,
+      "wet_hazard_per_day": 0,
+      "dry_hazard_per_day": 0.01
+    },
+    {
+      "name": "wide_both_0.01",
+      "wet_edge_mpa": 0.001,
+      "dry_edge_mpa": 0.3,
+      "wet_hazard_per_day": 0.01,
+      "dry_hazard_per_day": 0.01
+    },
+    {
+      "name": "wide_wet_0.05",
+      "wet_edge_mpa": 0.001,
+      "dry_edge_mpa": 0.3,
+      "wet_hazard_per_day": 0.05,
+      "dry_hazard_per_day": 0
+    },
+    {
+      "name": "wide_dry_0.05",
+      "wet_edge_mpa": 0.001,
+      "dry_edge_mpa": 0.3,
+      "wet_hazard_per_day": 0,
+      "dry_hazard_per_day": 0.05
+    },
+    {
+      "name": "wide_both_0.05",
+      "wet_edge_mpa": 0.001,
+      "dry_edge_mpa": 0.3,
+      "wet_hazard_per_day": 0.05,
+      "dry_hazard_per_day": 0.05
+    },
+    {
+      "name": "middle_wet_0.001",
+      "wet_edge_mpa": 0.003,
+      "dry_edge_mpa": 0.1,
+      "wet_hazard_per_day": 0.001,
+      "dry_hazard_per_day": 0
+    },
+    {
+      "name": "middle_dry_0.001",
+      "wet_edge_mpa": 0.003,
+      "dry_edge_mpa": 0.1,
+      "wet_hazard_per_day": 0,
+      "dry_hazard_per_day": 0.001
+    },
+    {
+      "name": "middle_both_0.001",
+      "wet_edge_mpa": 0.003,
+      "dry_edge_mpa": 0.1,
+      "wet_hazard_per_day": 0.001,
+      "dry_hazard_per_day": 0.001
+    },
+    {
+      "name": "middle_wet_0.01",
+      "wet_edge_mpa": 0.003,
+      "dry_edge_mpa": 0.1,
+      "wet_hazard_per_day": 0.01,
+      "dry_hazard_per_day": 0
+    },
+    {
+      "name": "middle_dry_0.01",
+      "wet_edge_mpa": 0.003,
+      "dry_edge_mpa": 0.1,
+      "wet_hazard_per_day": 0,
+      "dry_hazard_per_day": 0.01
+    },
+    {
+      "name": "middle_both_0.01",
+      "wet_edge_mpa": 0.003,
+      "dry_edge_mpa": 0.1,
+      "wet_hazard_per_day": 0.01,
+      "dry_hazard_per_day": 0.01
+    },
+    {
+      "name": "middle_wet_0.05",
+      "wet_edge_mpa": 0.003,
+      "dry_edge_mpa": 0.1,
+      "wet_hazard_per_day": 0.05,
+      "dry_hazard_per_day": 0
+    },
+    {
+      "name": "middle_dry_0.05",
+      "wet_edge_mpa": 0.003,
+      "dry_edge_mpa": 0.1,
+      "wet_hazard_per_day": 0,
+      "dry_hazard_per_day": 0.05
+    },
+    {
+      "name": "middle_both_0.05",
+      "wet_edge_mpa": 0.003,
+      "dry_edge_mpa": 0.1,
+      "wet_hazard_per_day": 0.05,
+      "dry_hazard_per_day": 0.05
+    },
+    {
+      "name": "narrow_wet_0.001",
+      "wet_edge_mpa": 0.01,
+      "dry_edge_mpa": 0.03,
+      "wet_hazard_per_day": 0.001,
+      "dry_hazard_per_day": 0
+    },
+    {
+      "name": "narrow_dry_0.001",
+      "wet_edge_mpa": 0.01,
+      "dry_edge_mpa": 0.03,
+      "wet_hazard_per_day": 0,
+      "dry_hazard_per_day": 0.001
+    },
+    {
+      "name": "narrow_both_0.001",
+      "wet_edge_mpa": 0.01,
+      "dry_edge_mpa": 0.03,
+      "wet_hazard_per_day": 0.001,
+      "dry_hazard_per_day": 0.001
+    },
+    {
+      "name": "narrow_wet_0.01",
+      "wet_edge_mpa": 0.01,
+      "dry_edge_mpa": 0.03,
+      "wet_hazard_per_day": 0.01,
+      "dry_hazard_per_day": 0
+    },
+    {
+      "name": "narrow_dry_0.01",
+      "wet_edge_mpa": 0.01,
+      "dry_edge_mpa": 0.03,
+      "wet_hazard_per_day": 0,
+      "dry_hazard_per_day": 0.01
+    },
+    {
+      "name": "narrow_both_0.01",
+      "wet_edge_mpa": 0.01,
+      "dry_edge_mpa": 0.03,
+      "wet_hazard_per_day": 0.01,
+      "dry_hazard_per_day": 0.01
+    },
+    {
+      "name": "narrow_wet_0.05",
+      "wet_edge_mpa": 0.01,
+      "dry_edge_mpa": 0.03,
+      "wet_hazard_per_day": 0.05,
+      "dry_hazard_per_day": 0
+    },
+    {
+      "name": "narrow_dry_0.05",
+      "wet_edge_mpa": 0.01,
+      "dry_edge_mpa": 0.03,
+      "wet_hazard_per_day": 0,
+      "dry_hazard_per_day": 0.05
+    },
+    {
+      "name": "narrow_both_0.05",
+      "wet_edge_mpa": 0.01,
+      "dry_edge_mpa": 0.03,
+      "wet_hazard_per_day": 0.05,
+      "dry_hazard_per_day": 0.05
+    },
+    {
+      "name": "control_zero",
+      "wet_edge_mpa": 0.003,
+      "dry_edge_mpa": 0.1,
+      "wet_hazard_per_day": 0,
+      "dry_hazard_per_day": 0
+    },
+    {
+      "name": "middle_both_0.01_prepupa_half",
+      "wet_edge_mpa": 0.003,
+      "dry_edge_mpa": 0.1,
+      "wet_hazard_per_day": 0.005,
+      "dry_hazard_per_day": 0.005
+    },
+    {
+      "name": "middle_both_0.01_prepupa_tenth",
+      "wet_edge_mpa": 0.003,
+      "dry_edge_mpa": 0.1,
+      "wet_hazard_per_day": 0.001,
+      "dry_hazard_per_day": 0.001
+    }
+  ]
+}

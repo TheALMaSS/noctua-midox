@@ -1,0 +1,13 @@
+<map id="Noctua_Population_Manager::NectarPatchesInRange" name="Noctua_Population_Manager::NectarPatchesInRange">
+<area shape="rect" id="Node000001" title="Flower patches with nectar within maximumDistance (m) of (x, y), from today&#39;s catalogue,..." alt="" coords="5,40,213,85"/>
+<area shape="rect" id="Node000002" href="$classPollinator_1_1FlowerPatchSupply.html#aa71d3204dd661b05e46193d003316d83" title="Flower patches offering kind within maximum_distance (m) of (x, y), nearest first,..." alt="" coords="261,40,475,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,60,248,62,243,63,213,65"/>
+<area shape="rect" id="Node000003" href="$classPollinator_1_1FoodPatchCatalogue.html#ab0541664635de3a72c10abcda3e1d221" title=" " alt="" coords="523,5,746,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="475,46,510,44,505,45,476,51"/>
+<area shape="rect" id="Node000006" href="$classPollinator_1_1FlowerPatchSupply.html#a1f761219b49c6d6237e976ac8d17eaff" title="Whether the element still has a cell with pollen (or nectar) that the live cell map can reach,..." alt="" coords="528,75,742,119"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="476,74,515,81,510,81,475,79"/>
+<area shape="rect" id="Node000004" href="$classPollinator_1_1FoodPatchCatalogue.html#a51c6a20562938409d2d12e7fe7d584ac" title=" " alt="" coords="794,5,1018,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="747,25,782,27,776,28,747,30"/>
+<area shape="rect" id="Node000005" href="$classPollinator_1_1FoodPatchCatalogue.html#a6e8a11c77df834ea7f25f180ebe60003" title="Grid cell (along one axis) of a position." alt="" coords="1066,5,1289,50"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1018,25,1053,28,1048,28,1018,30"/>
+</map>

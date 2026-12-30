@@ -1,0 +1,7 @@
+<map id="Pollinator_Adult::GutPassage" name="Pollinator_Adult::GutPassage">
+<area shape="rect" id="Node000001" title="Volumes that would pass on from the gut in seconds at the turnover rates, never more than it holds (µ..." alt="" coords="5,48,214,76"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html#a3e7913bb72352c549794a03023b0ca04" title=" " alt="" coords="262,5,437,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="209,45,249,42,243,43,210,50"/>
+<area shape="rect" id="Node000003" href="$classPollinator__Adult.html#a7e16e85baa1864099eb5dd7b7090b6f1" title=" " alt="" coords="263,75,436,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="210,74,250,82,245,83,210,79"/>
+</map>

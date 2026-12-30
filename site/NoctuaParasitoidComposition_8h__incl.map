@@ -1,0 +1,9 @@
+<map id="PopulationCouplings/NoctuaParasitoidComposition.h" name="PopulationCouplings/NoctuaParasitoidComposition.h">
+<area shape="rect" id="Node000001" title="Noctua pronuba with its optional parasitoid (formal model p. 16; X171)." alt="" coords="173,5,402,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,178,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="243,50,153,94,151,89,238,51"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="201,98,374,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="289,48,290,84,285,81,286,52"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="397,106,474,134"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="324,48,404,98,399,98,322,53"/>
+</map>

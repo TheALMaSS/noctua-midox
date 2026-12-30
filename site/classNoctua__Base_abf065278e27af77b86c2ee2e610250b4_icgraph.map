@@ -1,0 +1,25 @@
+<map id="Noctua_Base::st_Dying" name="Noctua_Base::st_Dying">
+<area shape="rect" id="Node000001" title="The animal dies today." alt="" coords="685,150,857,178"/>
+<area shape="rect" id="Node000002" href="$classNoctua__EggBatch.html#a5730600c25b21ce291976818654a003a" title="Pesticide first, then daily mortality; the surviving eggs develop and may hatch. Eggs are not in diap..." alt="" coords="462,5,618,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="737,139,691,107,636,71,600,53,600,48,639,67,694,102,743,140"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Larva.html#a36efa819067aa4551c00d43f309a77e4" title=" " alt="" coords="202,74,394,102"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="723,143,682,129,637,116,574,104,511,97,394,90,394,85,511,91,575,99,638,110,684,124,728,143"/>
+<area shape="rect" id="Node000006" href="$classNoctua__Pupa.html#af76d3667368af66330984b40a42592b1" title=" " alt="" coords="446,124,634,152"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="667,153,634,151,634,146,672,152"/>
+<area shape="rect" id="Node000008" href="$classNoctua__Larva.html#aa4f501f3c58b05e09a7832e57a7482e2" title=" " alt="" coords="201,178,395,206"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="667,171,396,189,395,183,672,169"/>
+<area shape="rect" id="Node000009" href="$classNoctua__Larva.html#a68a69d89e76b2394a654986eeba6e2a6" title="Pupation: the prepupa dies of parasitism with the year&#39;s parasitism probability (stand&#45;in for the unm..." alt="" coords="449,226,631,254"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="714,182,585,228,584,223,709,184"/>
+<area shape="rect" id="Node000010" href="$classNoctua__Base.html#afc87a54d680d171adba822f08aea1a35" title="This animal&#39;s stage for the winter&#45;onset rule (WinterOnsetMortalityOccurs)." alt="" coords="443,278,637,306"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="746,187,698,230,639,267,607,280,606,275,636,263,695,225,741,189"/>
+<area shape="rect" id="Node000003" href="$classNoctua__EggBatch.html#aa6ecd53d6dd5e25fa500a9857be5b301" title="The batch&#39;s day: a switch over NoctuaState (Initial, then Develop)." alt="" coords="212,14,384,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="445,29,385,30,384,25,450,27"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Larva.html#a58919ba9d70230f35aa7af1074447269" title=" " alt="" coords="5,126,153,154"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="220,108,142,128,139,123,223,104"/>
+<area shape="rect" id="Node000007" href="$classNoctua__Pupa.html#a12ef52ff3935e3cc4169a1e748a43618" title="The pupa&#39;s day: a switch over NoctuaState (Initial, then Develop)." alt="" coords="226,126,370,154"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="429,140,370,142,370,137,434,138"/>
+<area shape="poly" id="edge8_Node000008_Node000005" title=" " alt="" coords="219,175,141,157,140,152,224,172"/>
+<area shape="poly" id="edge10_Node000009_Node000008" title=" " alt="" coords="449,223,371,209,372,203,455,222"/>
+<area shape="rect" id="Node000011" href="$classNoctua__Base.html#ae122d967ba27be697095589ddc402c0c" title="Start of the day, before any animal steps (scheduler BeginStep pass: eggs, then larvae,..." alt="" coords="208,278,388,306"/>
+<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="425,292,388,294,388,289,430,292"/>
+</map>

@@ -1,0 +1,11 @@
+<map id="Noctua_Female::Noctua_Female" name="Noctua_Female::Noctua_Female">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,75,182,119"/>
+<area shape="rect" id="Node000002" href="$classLepidoptera__Adult.html#ae0d774f27e2509118696b25cc6890018" title=" " alt="" coords="262,5,409,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,72,249,52,244,54,175,77"/>
+<area shape="rect" id="Node000004" href="$classPollinator__Adult.html#a59e5d7758a97afc8927b669d3dbb45f4" title="Set the pool capacities and opening energy (J). Called once, at creation, by the species (capacities ..." alt="" coords="230,75,441,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="182,94,217,96,212,98,183,100"/>
+<area shape="rect" id="Node000005" href="$classPollinator__Adult.html#acb26b261890f2e6c9885b8ab8ca3fcc7" title="Give the adult an empty gut of the given volume and the species&#39; energy values. Called once,..." alt="" coords="241,143,430,171"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="182,117,230,129,262,139,256,139,229,134,182,122"/>
+<area shape="rect" id="Node000003" href="$classPollinator__Adult.html#a703c2b841d81aed7d3675d7922bd2bda" title="Create an adult at (x, y)." alt="" coords="489,5,683,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="409,25,476,27,471,28,410,30"/>
+</map>

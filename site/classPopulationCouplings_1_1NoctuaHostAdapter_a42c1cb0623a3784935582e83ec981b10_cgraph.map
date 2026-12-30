@@ -1,0 +1,49 @@
+<map id="PopulationCouplings::NoctuaHostAdapter::SetDevelopmentMultiplier" name="PopulationCouplings::NoctuaHostAdapter::SetDevelopmentMultiplier">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,186,206,248"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#aab1d890a0e15e33103292b3fa28e3938" title="Multiply this larva&#39;s development on day effective_day (this manager&#39;s day count)." alt="" coords="254,195,508,239"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="205,215,240,216,236,218,207,219"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#accd7c0a34a6361db0d4087428063d712" title="The live larva with this identity, or nullopt." alt="" coords="556,160,763,205"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="508,199,543,196,538,198,509,204"/>
+<area shape="rect" id="Node000008" href="$classNoctua__Population__Manager.html#a484d9c44f7c5c34082cf446c9e670754" title="The individual larva with identity id: a cohort member is first taken out of its cohort as an individ..." alt="" coords="556,229,763,274"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="508,230,543,236,538,237,509,236"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Population__Manager.html#a6d163924e2a69f04c334aa7a411eb64e" title="The live larva holding identity id (individual or cohort), or nullptr." alt="" coords="821,169,1028,214"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="763,183,807,187,802,188,764,189"/>
+<area shape="rect" id="Node000007" href="$classNoctua__Larva.html#a45abd43ee483d45925f452ba4bd81b20" title=" " alt="" coords="847,66,1002,94"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="699,157,751,130,810,104,839,97,834,99,812,109,753,134,701,162"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Larva.html#a350b39524152d329e618ecbba77acccb" title="True if id is a live member of this larva (its own identity, for an individual)." alt="" coords="1091,187,1288,215"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="1028,193,1078,197,1072,197,1029,198"/>
+<area shape="rect" id="Node000006" href="$classNoctua__Larva.html#a9210a9323b39469f011d37301a99927e" title="True for a cohort (an object holding a block of member identities)." alt="" coords="1362,238,1534,266"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="1264,213,1361,234,1356,234,1264,218"/>
+<area shape="poly" id="edge20_Node000008_Node000004" title=" " alt="" coords="761,226,811,217,806,219,762,231"/>
+<area shape="poly" id="edge21_Node000008_Node000006" title=" " alt="" coords="764,269,812,274,957,281,1102,278,1236,270,1349,263,1344,264,1236,276,1103,284,957,286,811,280,764,274"/>
+<area shape="rect" id="Node000009" href="$classNoctua__Population__Manager.html#ab180390b3c14f6b526d93ad787d45d37" title="Create an individual larva for member id of a cohort, with the cohort&#39;s place, development,..." alt="" coords="818,340,1031,385"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="709,272,812,319,847,334,841,334,810,323,708,277"/>
+<area shape="rect" id="Node000016" href="$classNoctua__Larva.html#af41a16850db1450f7ca791ebd057c705" title="A larva leaves the host register when it dies or pupates (X171)." alt="" coords="841,118,1008,146"/>
+<area shape="poly" id="edge22_Node000008_Node000016" title=" " alt="" coords="742,226,762,215,776,200,785,185,793,170,810,155,825,150,830,148,813,159,798,173,789,188,781,204,765,219,744,231"/>
+<area shape="rect" id="Node000019" href="$classNoctua__Larva.html#aed436c0e8def6d70fc8118c4c2aa7afd" title="Take member id out of the cohort (it becomes an individual larva elsewhere, or is killed from outside..." alt="" coords="811,238,1038,266"/>
+<area shape="poly" id="edge26_Node000008_Node000019" title=" " alt="" coords="763,249,799,251,793,252,764,254"/>
+<area shape="poly" id="edge18_Node000009_Node000005" title=" " alt="" coords="962,337,1149,224,1154,222,964,342"/>
+<area shape="poly" id="edge19_Node000009_Node000006" title=" " alt="" coords="1031,357,1157,345,1226,334,1292,318,1354,296,1406,274,1411,272,1356,301,1294,324,1227,339,1158,350,1031,362"/>
+<area shape="rect" id="Node000010" href="$classNoctua__Larva.html#a5c9fca95ccdcb0bf9f830b42a3b1ba10" title=" " alt="" coords="1366,381,1530,426"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="1031,368,1353,396,1348,396,1031,373"/>
+<area shape="rect" id="Node000014" href="$classNoctua__Larva.html#aeaf6f2189a2414a6672d020b39454e0b" title=" " alt="" coords="1090,441,1289,468"/>
+<area shape="poly" id="edge15_Node000009_Node000014" title=" " alt="" coords="985,383,1087,420,1128,436,1123,435,1085,425,984,388"/>
+<area shape="rect" id="Node000011" href="$classNoctua__Base.html#a897c3feb3f727a1abf7219b61849675c" title="Create an immature at (x, y) (m); throws without a manager." alt="" coords="1632,349,1831,376"/>
+<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="1530,389,1614,379,1619,379,1531,394"/>
+<area shape="rect" id="Node000012" href="$namespaceNoctua.html#ab3010a57d76320570a8c99e2afd77a6d" title=" " alt="" coords="1603,424,1860,469"/>
+<area shape="poly" id="edge11_Node000010_Node000012" title=" " alt="" coords="1531,413,1591,425,1585,425,1531,419"/>
+<area shape="poly" id="edge14_Node000012_Node000012" title=" " alt="" coords="1678,422,1676,414,1685,405,1704,399,1732,397,1762,400,1781,409,1776,408,1760,405,1731,403,1705,405,1688,409,1681,415,1683,425"/>
+<area shape="rect" id="Node000013" href="$namespaceNoctua.html#ad6ccb90f6b219828fab49aeff489c5dc" title="Reject non&#45;finite/negative state and rates rather than silently repair them." alt="" coords="1908,424,2124,469"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="1860,444,1895,446,1889,446,1860,449"/>
+<area shape="poly" id="edge13_Node000013_Node000013" title=" " alt="" coords="1963,422,1960,414,1970,405,1988,399,2016,397,2046,400,2066,409,2061,408,2045,405,2016,403,1989,405,1972,409,1966,415,1967,425"/>
+<area shape="poly" id="edge16_Node000014_Node000010" title=" " alt="" coords="1263,437,1348,423,1353,422,1264,443"/>
+<area shape="rect" id="Node000015" href="$classPollinator_1_1ImmaturePesticideResponse.html#a796395366c5f8e99e4aff4aa62a58319" title=" " alt="" coords="1341,451,1555,495"/>
+<area shape="poly" id="edge17_Node000014_Node000015" title=" " alt="" coords="1289,459,1328,464,1323,464,1289,464"/>
+<area shape="poly" id="edge25_Node000016_Node000006" title=" " alt="" coords="1007,117,1036,103,1051,87,1058,69,1066,50,1084,35,1140,11,1189,3,1238,11,1294,35,1322,52,1347,74,1389,126,1419,179,1439,225,1434,223,1415,181,1384,129,1343,78,1319,57,1292,39,1237,16,1189,8,1142,16,1087,39,1071,54,1063,71,1056,89,1039,107,1009,122"/>
+<area shape="rect" id="Node000017" href="$classNoctua__Population__Manager.html#a777bc2b384c349352f405ed2296e603d" title="Remove a cohort (by the first identity of its block) from the host register (N&#45;18)." alt="" coords="1086,49,1293,94"/>
+<area shape="poly" id="edge23_Node000016_Node000017" title=" " alt="" coords="988,115,1076,97,1071,99,989,120"/>
+<area shape="rect" id="Node000018" href="$classNoctua__Population__Manager.html#af022effaceedc67f69eff5b4a2786bff" title="Remove a dead or pupated larva from the host register." alt="" coords="1086,119,1293,163"/>
+<area shape="poly" id="edge24_Node000016_Node000018" title=" " alt="" coords="1008,132,1073,136,1068,137,1008,137"/>
+<area shape="poly" id="edge27_Node000019_Node000005" title=" " alt="" coords="1000,235,1101,218,1096,219,1001,240"/>
+<area shape="poly" id="edge28_Node000019_Node000006" title=" " alt="" coords="1038,249,1349,251,1344,252,1038,254"/>
+</map>

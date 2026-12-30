@@ -1,0 +1,8 @@
+<map id="Noctua::PupalDevelopmentIncrement" name="Noctua::PupalDevelopmentIncrement">
+<area shape="rect" id="Node000001" title=" " alt="" coords="432,29,631,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="570,14,556,10,532,8,509,10,495,15,489,21,490,30,486,27,484,19,492,10,508,5,532,3,558,5,575,15"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Pupa.html#af76d3667368af66330984b40a42592b1" title=" " alt="" coords="197,38,384,66"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="414,52,385,54,385,49,419,52"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Pupa.html#a12ef52ff3935e3cc4169a1e748a43618" title="The pupa&#39;s day: a switch over NoctuaState (Initial, then Develop)." alt="" coords="5,38,149,66"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="179,52,149,54,149,49,184,51"/>
+</map>

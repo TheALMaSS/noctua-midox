@@ -1,0 +1,7 @@
+# Individually justified Doxygen warnings (MIDox Completion Guide, Stage 2:
+# "Warnings are resolved or individually justified"). One per line:
+# <regular expression matched against the warning line><TAB><justification>.
+# Any warning line not matched here fails the check. Only warnings in files
+# outside the documented scope may be listed; none in the scope is justified.
+Landscape/ls\.h:66: warning: More #endif's than #if's found\.	ALMaSS framework header, outside the documented scope (cited, not included). Doxygen's preprocessor opens it through the relative #include of the in-scope headers even with SEARCH_INCLUDES = NO. Its include guard is well formed (#ifndef/#define LS_H, #endif at line 65) and the compiler builds it without warning; the message is Doxygen's reading of the nested framework includes, not a defect of this model. No page of this site is generated from the file.
+Landscape/LandscapeFarmingEnums\.h:1181: warning: More #endif's than #if's found\.	ALMaSS framework header, outside the documented scope; reached the same way as ls.h. Include guard well formed (#ifndef/#define LANDSCAPEANDFARMINGENUMS, #endif at line 1180). No page of this site is generated from the file.

@@ -1,0 +1,22 @@
+<map id="Noctua_Population_Manager::FindLarva" name="Noctua_Population_Manager::FindLarva">
+<area shape="rect" id="Node000001" title="The live larva holding identity id (individual or cohort), or nullptr." alt="" coords="811,144,1019,189"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#accd7c0a34a6361db0d4087428063d712" title="The live larva with this identity, or nullopt." alt="" coords="556,75,763,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="813,139,744,123,745,117,818,139"/>
+<area shape="rect" id="Node000006" href="$classNoctua__Population__Manager.html#a484d9c44f7c5c34082cf446c9e670754" title="The individual larva with identity id: a cohort member is first taken out of its cohort as an individ..." alt="" coords="556,144,763,189"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="793,167,764,169,764,164,798,166"/>
+<area shape="rect" id="Node000009" href="$classNoctua__Population__Manager.html#a279fb68d99f4e66f3e745ca390342d46" title="Kill a larva from outside." alt="" coords="556,217,763,262"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="823,193,741,219,740,214,818,194"/>
+<area shape="rect" id="Node000003" href="$classPopulationCouplings_1_1NoctuaHostAdapter.html#adadc85f6a7f07efa7d1a4a89aa3289fa" title="The live larva (or cohort member) with this identity, as a host larva; none if dead." alt="" coords="285,5,476,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="549,71,474,53,473,48,555,70"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Population__Manager.html#aab1d890a0e15e33103292b3fa28e3938" title="Multiply this larva&#39;s development on day effective_day (this manager&#39;s day count)." alt="" coords="254,75,508,119"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="538,97,509,100,508,94,543,97"/>
+<area shape="rect" id="Node000005" href="$classPopulationCouplings_1_1NoctuaHostAdapter.html#a42c1cb0623a3784935582e83ec981b10" title=" " alt="" coords="5,58,206,120"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="236,94,207,94,205,89,240,92"/>
+<area shape="poly" id="edge8_Node000006_Node000004" title=" " alt="" coords="549,140,473,123,474,117,555,139"/>
+<area shape="rect" id="Node000007" href="$classNoctua__Population__Manager.html#a288db47b418a735bbedfe502ea582c08" title="Arrest a larva&#39;s pupation from outside (it will not pupate)." alt="" coords="277,144,484,189"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="538,167,485,169,485,164,543,166"/>
+<area shape="rect" id="Node000008" href="$classPopulationCouplings_1_1NoctuaHostAdapter.html#a0d63b3eeccf6aea856dc61cb56102c75" title=" " alt="" coords="17,144,194,205"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="260,171,195,174,194,169,264,169"/>
+<area shape="rect" id="Node000010" href="$classPopulationCouplings_1_1NoctuaHostAdapter.html#afd5d102713bfbf573c2d921d70194425" title="The brood emerges and kills its host." alt="" coords="303,213,459,274"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="538,242,460,245,460,240,543,241"/>
+</map>

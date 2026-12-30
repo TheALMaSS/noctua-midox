@@ -1,0 +1,11 @@
+<map id="Noctua_EggBatch::OnFarmEvent" name="Noctua_EggBatch::OnFarmEvent">
+<area shape="rect" id="Node000001" title="A soil cultivation at this cell today (NOC&#45;10) kills each egg with probability m_CultivationMortality..." alt="" coords="5,113,236,141"/>
+<area shape="rect" id="Node000002" href="$namespaceNoctua.html#affc433b24a90eedcd4d422ab213c7eae" title="How many of trials independent animals die today, each with probability probability: one binomial dra..." alt="" coords="314,29,482,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,110,283,66,314,60,309,62,284,71,158,115"/>
+<area shape="rect" id="Node000003" href="$namespaceNoctua.html#a008ed2b0e76e2d09ce7e7f0e4dfdf338" title=" " alt="" coords="299,105,496,150"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="236,125,287,127,281,128,237,130"/>
+<area shape="rect" id="Node000004" href="$classNoctua__EggBatch.html#ab33ed0a92105d6f489a296e707775114" title=" " alt="" coords="284,173,512,201"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="188,139,318,169,313,171,188,144"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="351,28,343,20,349,11,368,5,398,3,430,5,449,14,444,14,429,10,398,8,369,10,353,15,349,20,356,29"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="346,103,344,95,353,86,371,80,398,78,427,81,447,89,441,89,426,86,398,83,372,85,355,90,349,96,350,106"/>
+</map>

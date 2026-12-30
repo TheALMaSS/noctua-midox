@@ -1,0 +1,12 @@
+<map id="Noctua::SurplusDayFraction" name="Noctua::SurplusDayFraction">
+<area shape="rect" id="Node000001" title="The share of the day a stage did not need to complete its development (stage&#45;day rule,..." alt="" coords="468,44,669,72"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="609,29,596,26,569,23,543,25,529,30,525,35,532,45,527,43,520,36,525,26,542,20,569,18,597,20,615,30"/>
+<area shape="rect" id="Node000002" href="$classNoctua__EggBatch.html#a5730600c25b21ce291976818654a003a" title="Pesticide first, then daily mortality; the surviving eggs develop and may hatch. Eggs are not in diap..." alt="" coords="245,5,400,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="450,44,401,40,401,35,455,44"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Larva.html#aa4f501f3c58b05e09a7832e57a7482e2" title=" " alt="" coords="226,74,420,102"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="455,72,421,79,420,73,450,72"/>
+<area shape="rect" id="Node000003" href="$classNoctua__EggBatch.html#aa6ecd53d6dd5e25fa500a9857be5b301" title="The batch&#39;s day: a switch over NoctuaState (Initial, then Develop)." alt="" coords="5,14,178,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="227,28,178,30,178,25,232,27"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Larva.html#a58919ba9d70230f35aa7af1074447269" title=" " alt="" coords="18,74,165,102"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="208,88,166,90,166,85,213,88"/>
+</map>

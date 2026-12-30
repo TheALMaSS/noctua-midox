@@ -1,0 +1,7 @@
+<map id="Pollinator::FlowerPatchSupply::FoodAt" name="Pollinator::FlowerPatchSupply::FoodAt">
+<area shape="rect" id="Node000001" title="Food standing in the element at (x, y) that this supply&#39;s species can reach: (1 &#45; s_sp) of the elemen..." alt="" coords="502,5,716,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a1eba9e051d2e4b52f039a638e18b27bb" title="Nectar sugar standing in the flower patch (landscape element) at (x, y) that the live cell map reache..." alt="" coords="247,5,454,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="484,28,455,30,454,25,489,28"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Female.html#ae96e770202fec42c8710f74599ded55a" title="Nectar feeding on a flying night (formal model p. 11; M5, X253: the shared pattern of all four specie..." alt="" coords="5,14,199,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="228,28,199,30,199,25,234,27"/>
+</map>

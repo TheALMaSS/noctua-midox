@@ -1,0 +1,27 @@
+<map id="Pollinator_Adult::PesticideKillsToday" name="Pollinator_Adult::PesticideKillsToday">
+<area shape="rect" id="Node000001" title="The day&#39;s second pesticide death draw, after the species&#39; background mortality (Osmia_Female::st_Deve..." alt="" coords="1006,192,1197,236"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html#a2ee96a51a829508af6e746f05c11e273" title="The species&#39; pesticide values (a static of the species adult, set by its SetParameterValues() from it..." alt="" coords="765,161,947,206"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="987,200,948,197,948,192,993,200"/>
+<area shape="rect" id="Node000011" href="$classNoctua__Female.html#a3479866516ad91679c5797612f6fbdc8" title="Advance the adult schedule by one calendar day." alt="" coords="754,229,958,257"/>
+<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="988,227,958,234,958,228,993,227"/>
+<area shape="rect" id="Node000003" href="$classPollinator__Adult.html#a759b3c8b2360294a82bc316e732c480f" title="Start of the day, before any adult steps: pesticide overspray and the daily pesticide death test (Osm..." alt="" coords="497,5,695,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="825,149,773,97,741,70,705,47,680,36,680,31,708,42,744,65,777,93,830,150"/>
+<area shape="rect" id="Node000005" href="$classPollinator__Adult.html#a6a8a6952950f0638c9e10f86b6bf8914" title="React to one farm operation at her cell today (called by CheckManagement() from BeginStep(),..." alt="" coords="505,57,687,102"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="794,154,705,116,673,105,674,99,707,111,799,154"/>
+<area shape="rect" id="Node000006" href="$classPollinator__Adult.html#a7027818d012b7ff940a7877b793981f4" title="Pesticide from contact with the plant surfaces at (x, y) (engine on)." alt="" coords="486,126,706,171"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="747,169,707,166,706,161,752,169"/>
+<area shape="rect" id="Node000009" href="$classPollinator__Adult.html#a45489a1a0b098a4a29a28c79d3ecb08f" title=" " alt="" coords="486,196,706,240"/>
+<area shape="poly" id="edge10_Node000002_Node000009" title=" " alt="" coords="747,198,707,206,706,200,752,197"/>
+<area shape="rect" id="Node000010" href="$classPollinator__Adult.html#aed9a194620669326f6c8888e0449bf3d" title="TKTD topical overspray in an element sprayed today (Osmia DoTopicalOverspray())." alt="" coords="493,265,699,310"/>
+<area shape="poly" id="edge12_Node000002_Node000010" title=" " alt="" coords="769,211,756,220,732,237,708,255,680,267,679,262,705,250,729,233,753,216,764,213"/>
+<area shape="rect" id="Node000004" href="$classPollinator__Adult.html#a06ec8b23d481af60ae67cc32186b5d8b" title=" " alt="" coords="275,28,410,72"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="479,34,411,44,410,39,484,32"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="487,68,411,60,410,55,492,66"/>
+<area shape="rect" id="Node000007" href="$classPollinator__Adult.html#ab65a1062f6b40e00f5a28e071c2e56c8" title="Pesticide exposure at a place where she feeds: contact with the plant surfaces, (TKTD) topical oversp..." alt="" coords="247,230,438,275"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="506,175,487,186,388,232,386,227,485,181,501,177"/>
+<area shape="poly" id="edge8_Node000007_Node000002" title=" " alt="" coords="394,280,461,312,500,327,541,339,584,345,626,345,667,337,705,320,717,309,724,298,730,272,734,244,741,230,753,216,768,207,773,205,756,220,745,232,739,245,735,273,729,300,721,313,708,324,669,342,627,351,584,350,540,344,498,332,459,317,393,285"/>
+<area shape="rect" id="Node000008" href="$classNoctua__Female.html#ae96e770202fec42c8710f74599ded55a" title="Nectar feeding on a flying night (formal model p. 11; M5, X253: the shared pattern of all four specie..." alt="" coords="5,239,199,266"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="228,253,200,255,199,250,233,252"/>
+<area shape="poly" id="edge11_Node000009_Node000007" title=" " alt="" coords="468,236,439,242,438,237,473,234"/>
+<area shape="poly" id="edge13_Node000010_Node000007" title=" " alt="" coords="475,271,438,268,438,263,481,271"/>
+</map>

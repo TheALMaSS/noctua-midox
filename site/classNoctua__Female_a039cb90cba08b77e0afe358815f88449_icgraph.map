@@ -1,0 +1,5 @@
+<map id="Noctua_Female::RestingPowerAtTodayW" name="Noctua_Female::RestingPowerAtTodayW">
+<area shape="rect" id="Node000001" title="Today&#39;s resting power (W) at the day&#39;s mean temperature." alt="" coords="257,5,476,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Female.html#a3479866516ad91679c5797612f6fbdc8" title="Advance the adult schedule by one calendar day." alt="" coords="5,14,209,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="238,28,209,30,209,25,244,27"/>
+</map>

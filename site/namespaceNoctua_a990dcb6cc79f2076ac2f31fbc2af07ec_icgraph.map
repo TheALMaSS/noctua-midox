@@ -1,0 +1,10 @@
+<map id="Noctua::AssignAdultSex" name="Noctua::AssignAdultSex">
+<area shape="rect" id="Node000001" title=" " alt="" coords="663,29,840,57"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="789,14,777,10,751,8,728,10,715,15,711,20,717,30,712,28,706,20,711,11,727,5,752,3,778,5,794,14"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Pupa.html#a4f5f998204d73e43e374b72a9c36edb0" title="The adult emerges: one sex draw (m_FemaleFraction); a female becomes an adult, a male leaves the mode..." alt="" coords="432,29,615,57"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="645,43,616,46,616,41,651,43"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Pupa.html#af76d3667368af66330984b40a42592b1" title=" " alt="" coords="197,29,384,57"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="414,43,385,46,385,41,419,43"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Pupa.html#a12ef52ff3935e3cc4169a1e748a43618" title="The pupa&#39;s day: a switch over NoctuaState (Initial, then Develop)." alt="" coords="5,29,149,57"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="179,43,149,46,149,41,184,43"/>
+</map>

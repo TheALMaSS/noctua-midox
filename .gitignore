@@ -1,0 +1,3 @@
+doxygen_output/
+__pycache__/
+*.pyc

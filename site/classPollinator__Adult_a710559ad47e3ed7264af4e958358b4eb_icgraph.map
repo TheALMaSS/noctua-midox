@@ -1,0 +1,7 @@
+<map id="Pollinator_Adult::ActiveSecondsRemaining" name="Pollinator_Adult::ActiveSecondsRemaining">
+<area shape="rect" id="Node000001" title="Foraging time left today (s): feeding steps and flights draw on it." alt="" coords="258,40,431,85"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html#a188f7b7ffe4cfc3a466f23ce752cd841" title="A flight of seconds on the day&#39;s clock: made only if it fits in the foraging time left and FundFlight..." alt="" coords="5,5,210,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="240,48,210,45,210,40,245,47"/>
+<area shape="rect" id="Node000003" href="$classPollinator__Adult.html#aeb7c18583f0cd8391dff20aa58b62d8d" title="Take seconds of the day&#39;s foraging time (a feeding step or a laying handling time)." alt="" coords="8,75,207,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="239,78,207,85,207,80,245,77"/>
+</map>

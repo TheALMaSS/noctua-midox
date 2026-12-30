@@ -1,0 +1,10 @@
+<map id="Pollinator::SelectFoodPatchTarget" name="Pollinator::SelectFoodPatchTarget">
+<area shape="rect" id="Node000001" title="Choose a patch with probability proportional to its weight (one uniform draw)." alt="" coords="5,76,203,121"/>
+<area shape="poly" id="edge3_Node000001_Node000001" title=" " alt="" coords="55,75,54,66,62,57,79,51,104,49,132,52,149,60,144,61,130,57,104,55,80,57,65,61,59,67,61,76"/>
+<area shape="rect" id="Node000002" href="$namespacePollinator.html#acd71e366118a3c019f3727eaeb88bda5" title="Selection weight of a candidate patch: attractiveness / (distance + offset)^exponent; 0 beyond the ma..." alt="" coords="251,29,468,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="202,78,238,73,233,75,204,83"/>
+<area shape="rect" id="Node000003" href="$namespacePollinator.html#aab6ddc0a7c7768889532eb5ceec7b1f8" title="Choose a patch with probability proportional to a weight the caller has already worked out,..." alt="" coords="263,123,456,167"/>
+<area shape="poly" id="edge4_Node000001_Node000003" title=" " alt="" coords="203,114,251,124,245,125,203,119"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="311,28,309,19,318,10,334,5,359,3,387,5,405,14,400,14,386,10,359,8,335,10,320,15,314,21,316,30"/>
+<area shape="poly" id="edge5_Node000003_Node000003" title=" " alt="" coords="311,121,309,112,318,104,334,98,359,96,387,99,405,108,400,107,386,104,359,101,335,103,320,108,314,114,316,124"/>
+</map>

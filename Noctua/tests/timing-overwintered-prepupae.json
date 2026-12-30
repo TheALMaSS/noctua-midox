@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "purpose": "One-year timing test starting with arrested prepupae on 1 January; unfitted zero immature baseline/density/pupal rates, thermal survival retained; moisture disabled",
+  "days": 365,
+  "seed": 42,
+  "population_cap": 100000,
+  "founders": {"run_day": 0, "count": 10, "x": 985, "y": 57, "stage": "arrested_prepupa"},
+  "pupal_mortality": [0.0, 0.0, 0.0, 0.0],
+  "larval_mortality": [0.0, 0.0, 1.0],
+  "egg_background_mortality": 0.0,
+  "moisture": null
+}

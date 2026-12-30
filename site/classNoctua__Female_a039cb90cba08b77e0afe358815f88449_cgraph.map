@@ -1,0 +1,7 @@
+<map id="Noctua_Female::RestingPowerAtTodayW" name="Noctua_Female::RestingPowerAtTodayW">
+<area shape="rect" id="Node000001" title="Today&#39;s resting power (W) at the day&#39;s mean temperature." alt="" coords="5,36,225,81"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a0faea69d33e90ff6dfad557abbafa697" title="Today&#39;s daily mean air temperature (°C), cached in DoFirst(); drives development and thermal mortalit..." alt="" coords="273,5,480,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="225,43,260,41,255,42,226,48"/>
+<area shape="rect" id="Node000003" href="$namespaceNoctua.html#a505b802b84bebfdb41eeceaf381b16d9" title="Resting power (W) at a temperature: restingPowerWAt23C x Q10^((T &#45; restingReferenceC) / 10),..." alt="" coords="288,74,465,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="225,68,275,76,269,76,225,73"/>
+</map>

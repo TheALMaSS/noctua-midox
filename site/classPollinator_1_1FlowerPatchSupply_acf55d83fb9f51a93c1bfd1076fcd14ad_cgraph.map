@@ -1,0 +1,5 @@
+<map id="Pollinator::FlowerPatchSupply::Take" name="Pollinator::FlowerPatchSupply::Take">
+<area shape="rect" id="Node000001" title="Remove up to nutrient_mg of nectar sugar or pollen nutrient from the stocked cells of an element,..." alt="" coords="5,5,220,50"/>
+<area shape="rect" id="Node000002" href="$classPollinator_1_1FlowerPatchSupply.html#a6e2ee499685c75070fac90843b1d387d" title=" " alt="" coords="268,5,482,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="220,25,255,28,250,28,220,30"/>
+</map>

@@ -1,0 +1,8 @@
+species: Noctua
+source: d1f934ab (d1f934abc22439e530f6903c36d82ff3cd7b4743, branch midox/main)
+doxygen: 1.18.0
+graphviz: dot - graphviz version 14.1.2 (20260126.1125)
+python: Python 3.9.25
+os: Linux 5.14.0-741.28.1.el9_9.x86_64 x86_64; "AlmaLinux 9.9 (Chartreuse Bobcat)"
+shell: bash 5.1.8(1)-release
+host: cn-1056; date: 2026-12-24T09:47:44Z

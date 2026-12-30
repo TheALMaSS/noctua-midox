@@ -1,0 +1,9 @@
+<map id="Noctua_EggBatch::RemoveEggs" name="Noctua_EggBatch::RemoveEggs">
+<area shape="rect" id="Node000001" title=" " alt="" coords="504,36,732,64"/>
+<area shape="rect" id="Node000002" href="$classNoctua__EggBatch.html#ac3c43305cb82d9767635e9df6cd64ce6" title="A soil cultivation at this cell today (NOC&#45;10) kills each egg with probability m_CultivationMortality..." alt="" coords="226,5,456,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="486,36,457,35,457,29,491,35"/>
+<area shape="rect" id="Node000003" href="$classNoctua__EggBatch.html#a5730600c25b21ce291976818654a003a" title="Pesticide first, then daily mortality; the surviving eggs develop and may hatch. Eggs are not in diap..." alt="" coords="263,57,418,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="491,63,419,74,419,68,486,64"/>
+<area shape="rect" id="Node000004" href="$classNoctua__EggBatch.html#aa6ecd53d6dd5e25fa500a9857be5b301" title="The batch&#39;s day: a switch over NoctuaState (Initial, then Develop)." alt="" coords="5,65,178,93"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="245,79,178,82,178,77,251,79"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="Noctua_Population_Manager::FindHost" name="Noctua_Population_Manager::FindHost">
+<area shape="rect" id="Node000001" title="The live larva with this identity, or nullopt." alt="" coords="556,40,763,85"/>
+<area shape="rect" id="Node000002" href="$classPopulationCouplings_1_1NoctuaHostAdapter.html#adadc85f6a7f07efa7d1a4a89aa3289fa" title="The live larva (or cohort member) with this identity, as a host larva; none if dead." alt="" coords="285,5,476,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="538,48,477,42,477,37,544,47"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#aab1d890a0e15e33103292b3fa28e3938" title="Multiply this larva&#39;s development on day effective_day (this manager&#39;s day count)." alt="" coords="254,75,508,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="543,77,509,84,508,78,538,77"/>
+<area shape="rect" id="Node000004" href="$classPopulationCouplings_1_1NoctuaHostAdapter.html#a42c1cb0623a3784935582e83ec981b10" title=" " alt="" coords="5,66,206,128"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="235,97,206,100,206,94,241,97"/>
+</map>

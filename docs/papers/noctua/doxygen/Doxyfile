@@ -1,0 +1,189 @@
+# Doxyfile for the ALMaSS Noctua pronuba MIDox (Stage 2; copied from the
+# Eristalis Doxyfile, MX-5, with the Noctua scope Q-MX6-5, 22 December 2026).
+# Run from the repository root through run_doxygen.sh, which sets MIDOX_OUT
+# (the output directory, outside the repository) and MIDOX_SOURCE_ID.
+# Only settings that differ from the Doxygen defaults matter; the full list
+# is kept explicit for the return package. Input scope: user decision
+# Q-MX6-5 (22 December 2026). The ALMaSS framework and the parasitoid
+# library are cited, not included.
+
+DOXYFILE_ENCODING      = UTF-8
+PROJECT_NAME           = "ALMaSS Noctua pronuba MIDox"
+PROJECT_NUMBER         = "$(MIDOX_SOURCE_ID)"
+PROJECT_BRIEF          = "Implementation documentation of the ALMaSS large yellow underwing (Noctua pronuba) model"
+OUTPUT_DIRECTORY       = $(MIDOX_OUT)
+CREATE_SUBDIRS         = NO
+OUTPUT_LANGUAGE        = English
+BRIEF_MEMBER_DESC      = YES
+REPEAT_BRIEF           = YES
+ALWAYS_DETAILED_SEC    = NO
+INLINE_INHERITED_MEMB  = NO
+FULL_PATH_NAMES        = YES
+STRIP_FROM_PATH        = .
+STRIP_FROM_INC_PATH    =
+JAVADOC_AUTOBRIEF      = NO
+QT_AUTOBRIEF           = NO
+MULTILINE_CPP_IS_BRIEF = NO
+INHERIT_DOCS           = YES
+TAB_SIZE               = 4
+MARKDOWN_SUPPORT       = YES
+TOC_INCLUDE_HEADINGS   = 3
+AUTOLINK_SUPPORT       = YES
+BUILTIN_STL_SUPPORT    = YES
+DISTRIBUTE_GROUP_DOC   = NO
+SUBGROUPING            = YES
+
+# Extraction: everything in the input files is shown (as in the Osmia and
+# Collembola MIDox), including private members and file-local functions,
+# because the biology lives in them.
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_PRIV_VIRTUAL   = YES
+EXTRACT_PACKAGE        = YES
+EXTRACT_STATIC         = YES
+EXTRACT_LOCAL_CLASSES  = YES
+EXTRACT_LOCAL_METHODS  = YES
+EXTRACT_ANON_NSPACES   = YES
+HIDE_UNDOC_MEMBERS     = NO
+HIDE_UNDOC_CLASSES     = NO
+HIDE_FRIEND_COMPOUNDS  = NO
+HIDE_IN_BODY_DOCS      = NO
+INTERNAL_DOCS          = YES
+CASE_SENSE_NAMES       = YES
+HIDE_SCOPE_NAMES       = NO
+HIDE_COMPOUND_REFERENCE= NO
+SHOW_HEADERFILE        = YES
+SHOW_INCLUDE_FILES     = YES
+INLINE_INFO            = YES
+SORT_MEMBER_DOCS       = NO
+SORT_BRIEF_DOCS        = NO
+SORT_MEMBERS_CTORS_1ST = YES
+SORT_BY_SCOPE_NAME     = YES
+GENERATE_TODOLIST      = YES
+GENERATE_TESTLIST      = YES
+GENERATE_BUGLIST       = YES
+GENERATE_DEPRECATEDLIST= YES
+MAX_INITIALIZER_LINES  = 30
+SHOW_USED_FILES        = YES
+SHOW_FILES             = YES
+SHOW_NAMESPACES        = YES
+
+# Warnings: all on; the log is part of the return package.
+QUIET                  = NO
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_IF_DOC_ERROR      = YES
+WARN_IF_INCOMPLETE_DOC = YES
+WARN_NO_PARAMDOC       = NO
+WARN_IF_UNDOC_ENUM_VAL = NO
+WARN_AS_ERROR          = NO
+WARN_FORMAT            = "$file:$line: $text"
+WARN_LOGFILE           = $(MIDOX_OUT)/doxygen_warnings.log
+
+# Input: the front page, the two generated data pages and the in-scope source.
+INPUT                  = docs/papers/noctua/doxygen/mainpage.md \
+                         docs/papers/noctua/doxygen/pages/noctua_parameters.md \
+                         docs/papers/noctua/doxygen/pages/noctua_deviations.md \
+                         Noctua/Noctua.h \
+                         Noctua/Noctua.cpp \
+                         Noctua/Noctua_Population_Manager.h \
+                         Noctua/Noctua_Population_Manager.cpp \
+                         PopulationCouplings/NoctuaParasitoidComposition.h \
+                         PopulationCouplings/NoctuaParasitoidComposition.cpp \
+                         Pollinator/Lepidoptera_Adult.h \
+                         Pollinator/Lepidoptera_Adult.cpp \
+                         Pollinator/Pollinator_Adult.h \
+                         Pollinator/Pollinator_Adult.cpp \
+                         Pollinator/Pollinator_FlowerPatches.h \
+                         Pollinator/Pollinator_FlowerPatches.cpp \
+                         Pollinator/Pollinator_ImmaturePesticide.h \
+                         Pollinator/Pollinator_ImmaturePesticide.cpp \
+                         core/code/common/ActivityEligibility.h \
+                         core/code/common/ActivityEligibility.cpp \
+                         core/code/common/ThermalPerformance.h \
+                         core/code/common/ThermalPerformance.cpp \
+                         core/code/common/DailyMortality.h \
+                         core/code/common/DailyMortality.cpp
+INPUT_ENCODING         = UTF-8
+RECURSIVE              = NO
+EXCLUDE_SYMLINKS       = NO
+USE_MDFILE_AS_MAINPAGE = docs/papers/noctua/doxygen/mainpage.md
+IMAGE_PATH             =
+
+# Source browsing: every documented entity links to its source line.
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = NO
+STRIP_CODE_COMMENTS    = NO
+REFERENCED_BY_RELATION = YES
+REFERENCES_RELATION    = YES
+REFERENCES_LINK_SOURCE = YES
+SOURCE_TOOLTIPS        = YES
+VERBATIM_HEADERS       = YES
+ALPHABETICAL_INDEX     = YES
+
+# HTML only.
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+HTML_FILE_EXTENSION    = .html
+HTML_COLORSTYLE_HUE    = 100
+HTML_COLORSTYLE_SAT    = 40
+HTML_COLORSTYLE_GAMMA  = 90
+HTML_DYNAMIC_MENUS     = YES
+HTML_DYNAMIC_SECTIONS  = YES
+HTML_INDEX_NUM_ENTRIES = 100
+GENERATE_TREEVIEW      = YES
+TREEVIEW_WIDTH         = 280
+ENUM_VALUES_PER_LINE   = 1
+EXT_LINKS_IN_WINDOW    = NO
+OBFUSCATE_EMAILS       = YES
+USE_MATHJAX            = NO
+SEARCHENGINE           = YES
+SERVER_BASED_SEARCH    = NO
+GENERATE_LATEX         = NO
+GENERATE_RTF           = NO
+GENERATE_MAN           = NO
+GENERATE_XML           = NO
+GENERATE_DOCBOOK       = NO
+
+# Preprocessor: as compiled (__POLLINERA_TKTD is defined in ALMaSSDefines.h,
+# outside the scope, so it is predefined here).
+ENABLE_PREPROCESSING   = YES
+MACRO_EXPANSION        = YES
+EXPAND_ONLY_PREDEF     = NO
+# Included headers outside the scope (the ALMaSS framework) are not
+# preprocessed: they add nothing to the documented files and their own
+# conditional blocks raise warnings that do not belong to this model.
+SEARCH_INCLUDES        = NO
+INCLUDE_PATH           = .
+PREDEFINED             = __POLLINERA_TKTD
+SKIP_FUNCTION_MACROS   = YES
+
+GENERATE_TAGFILE       = $(MIDOX_OUT)/noctua_midox.tag
+
+# Diagrams (Graphviz dot).
+HAVE_DOT               = YES
+# Explicit: 0 means one thread per CPU of the node (193 on GenomeDK), not
+# of the job's allocation, and stalled the first run.
+DOT_NUM_THREADS        = 8
+DOT_COMMON_ATTR        = "fontname=Helvetica,fontsize=10"
+DOT_EDGE_ATTR          = "labelfontname=Helvetica,labelfontsize=10"
+DOT_NODE_ATTR          = "shape=box,height=0.2,width=0.4"
+CLASS_GRAPH            = YES
+COLLABORATION_GRAPH    = YES
+GROUP_GRAPHS           = YES
+UML_LOOK               = NO
+TEMPLATE_RELATIONS     = YES
+INCLUDE_GRAPH          = YES
+INCLUDED_BY_GRAPH      = YES
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+GRAPHICAL_HIERARCHY    = YES
+DIRECTORY_GRAPH        = YES
+DIR_GRAPH_MAX_DEPTH    = 2
+DOT_IMAGE_FORMAT       = svg
+INTERACTIVE_SVG        = YES
+# 150: as Eristalis (its largest graph, SetParameterValues(), has 103 nodes).
+DOT_GRAPH_MAX_NODES    = 150
+MAX_DOT_GRAPH_DEPTH    = 0
+GENERATE_LEGEND        = YES
+DOT_CLEANUP            = YES

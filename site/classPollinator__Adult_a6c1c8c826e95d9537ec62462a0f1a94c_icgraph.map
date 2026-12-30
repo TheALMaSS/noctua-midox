@@ -1,0 +1,15 @@
+<map id="Pollinator_Adult::SurvivalReserveJ" name="Pollinator_Adult::SurvivalReserveJ">
+<area shape="rect" id="Node000001" title="Energy the rest of her 24 h day costs at resting power (J): the survival reserve a flight must leave ..." alt="" coords="800,49,986,94"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html#a06922a8ee0a02c9f2e3bbe9131305937" title="Try a flight of seconds at today&#39;s flight power, keeping the survival reserve." alt="" coords="552,57,752,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="782,71,753,74,753,69,788,71"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Female.html#adc4a868f9ea5109d50ee5b5988fc6b55" title="Fly straight (toroidally) towards (x, y), at most tonight&#39;s distance left; kept only if paid in full ..." alt="" coords="306,5,470,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="561,54,462,36,462,31,566,54"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Female.html#aee3652cb8fbb3e6d6a668b7a9acb11e7" title=" " alt="" coords="272,57,504,85"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="534,71,505,74,504,69,539,71"/>
+<area shape="rect" id="Node000007" href="$classPollinator__Adult.html#a188f7b7ffe4cfc3a466f23ce752cd841" title="A flight of seconds on the day&#39;s clock: made only if it fits in the foraging time left and FundFlight..." alt="" coords="286,109,490,154"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="576,89,490,111,489,106,571,89"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Female.html#ae96e770202fec42c8710f74599ded55a" title="Nectar feeding on a flying night (formal model p. 11; M5, X253: the shared pattern of all four specie..." alt="" coords="18,5,211,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="288,20,212,22,211,17,293,18"/>
+<area shape="rect" id="Node000006" href="$classNoctua__Female.html#abff957164687d81d59f43b96ca859637" title="Lay today&#39;s due egg batch, if any." alt="" coords="5,57,224,85"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="254,72,224,74,224,69,259,71"/>
+</map>

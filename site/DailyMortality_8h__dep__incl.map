@@ -1,0 +1,7 @@
+<map id="core/code/common/DailyMortality.h" name="core/code/common/DailyMortality.h">
+<area shape="rect" id="Node000001" title="The daily survival test (a Bernoulli trial), shared by several species." alt="" coords="66,5,318,33"/>
+<area shape="rect" id="Node000002" href="$Noctua_8cpp.html" title="Biology of Noctua pronuba: the equations and rules of each life stage and the stage classes declared ..." alt="" coords="5,81,150,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="162,41,99,83,97,78,156,42"/>
+<area shape="rect" id="Node000003" href="$DailyMortality_8cpp.html" title="The daily survival test (see DailyMortality.h)." alt="" coords="173,81,440,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="226,39,289,81,284,81,225,44"/>
+</map>

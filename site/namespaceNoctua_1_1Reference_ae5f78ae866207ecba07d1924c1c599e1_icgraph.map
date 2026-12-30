@@ -1,0 +1,9 @@
+<map id="Noctua::Reference::IsHostElement" name="Noctua::Reference::IsHostElement">
+<area shape="rect" id="Node000001" title="True if a landscape element type is larval host habitat." alt="" coords="524,29,673,74"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="634,14,622,10,599,8,578,10,564,15,559,21,560,30,556,27,554,19,561,10,576,5,599,3,623,5,639,14"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a4b5f58a204016ce8f70925681cf714dd" title=" " alt="" coords="5,29,221,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="506,47,476,49,269,49,221,50,221,45,269,44,476,44,511,47"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#a70c99e40d2fc453fd5c3503be746ebc6" title="Place the founders: NOCTUA_START_NUMBER arrested prepupae at random host&#45;habitat cells over the whole..." alt="" coords="269,59,476,103"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="511,63,477,70,476,65,506,64"/>
+<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="250,68,221,67,221,61,256,67"/>
+</map>

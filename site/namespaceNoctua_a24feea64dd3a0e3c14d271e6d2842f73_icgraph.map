@@ -1,0 +1,7 @@
+<map id="Noctua::AdultDaylengthHoursFromMinutes" name="Noctua::AdultDaylengthHoursFromMinutes">
+<area shape="rect" id="Node000001" title="ALMaSS daylight interval is whole minutes, not hours or a day fraction." alt="" coords="263,29,477,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="411,14,397,10,370,8,345,10,330,15,324,21,325,30,321,27,319,19,327,10,344,5,370,3,398,5,416,14"/>
+<area shape="rect" id="Node000002" href="$namespaceNoctua.html#a9df04da9eaeca84a0ab94cbb31948b25" title=" " alt="" coords="5,29,215,74"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="244,52,215,54,215,49,249,52"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="151,14,137,10,110,8,86,10,70,15,64,21,66,29,61,28,59,19,68,10,85,5,110,3,138,5,156,14"/>
+</map>

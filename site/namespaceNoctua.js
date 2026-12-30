@@ -1,0 +1,148 @@
+var namespaceNoctua =
+[
+    [ "anonymous_namespace{Noctua.cpp}", "namespaceNoctua_1_1anonymous__namespace_02Noctua_8cpp_03.html", [
+      [ "Increment", "namespaceNoctua_1_1anonymous__namespace_02Noctua_8cpp_03.html#af8ee73eeb45eb304a492546576c3175a", null ],
+      [ "AccumulatedProgress", "namespaceNoctua_1_1anonymous__namespace_02Noctua_8cpp_03.html#a052744d9e91dd945ccd8cde640047a97", null ],
+      [ "Probability", "namespaceNoctua_1_1anonymous__namespace_02Noctua_8cpp_03.html#abd9ab890aca63a6579787dd2b091ed28", null ],
+      [ "ValidateTotal", "namespaceNoctua_1_1anonymous__namespace_02Noctua_8cpp_03.html#a85fca4d1c41f79aa1fada591ea54f483", null ],
+      [ "ValidateCount", "namespaceNoctua_1_1anonymous__namespace_02Noctua_8cpp_03.html#a8dfc6cedb677cb204121d17f9130a0c4", null ],
+      [ "Counts", "namespaceNoctua_1_1anonymous__namespace_02Noctua_8cpp_03.html#a9b94195d876220fae372dbf5c2f3f471", null ],
+      [ "ValidateDayLength", "namespaceNoctua_1_1anonymous__namespace_02Noctua_8cpp_03.html#abe30dd3953bab26f0c51d293e02b660b", null ],
+      [ "PlanCounts", "namespaceNoctua_1_1anonymous__namespace_02Noctua_8cpp_03.html#ae24ca86de997bc4cff43813dbc7b5b9e", null ]
+    ] ],
+    [ "anonymous_namespace{Noctua_Population_Manager.cpp}", "namespaceNoctua_1_1anonymous__namespace_02Noctua__Population__Manager_8cpp_03.html", [
+      [ "ReadMoistureExposureFrom", "namespaceNoctua_1_1anonymous__namespace_02Noctua__Population__Manager_8cpp_03.html#a14f7a7799c26a64fd4480bc3cf4e42f9", null ]
+    ] ],
+    [ "Reference", "namespaceNoctua_1_1Reference.html", [
+      [ "IsHostElement", "namespaceNoctua_1_1Reference.html#ae5f78ae866207ecba07d1924c1c599e1", null ]
+    ] ],
+    [ "AdultEggBudget", "classNoctua_1_1AdultEggBudget.html", "classNoctua_1_1AdultEggBudget" ],
+    [ "AdultEnergy", "structNoctua_1_1AdultEnergy.html", "structNoctua_1_1AdultEnergy" ],
+    [ "AdultSchedule", "classNoctua_1_1AdultSchedule.html", "classNoctua_1_1AdultSchedule" ],
+    [ "AdultScheduleDay", "structNoctua_1_1AdultScheduleDay.html", "structNoctua_1_1AdultScheduleDay" ],
+    [ "AdultScheduleOutcome", "structNoctua_1_1AdultScheduleOutcome.html", "structNoctua_1_1AdultScheduleOutcome" ],
+    [ "AdultScheduleParameters", "structNoctua_1_1AdultScheduleParameters.html", "structNoctua_1_1AdultScheduleParameters" ],
+    [ "AdultTiming", "classNoctua_1_1AdultTiming.html", "classNoctua_1_1AdultTiming" ],
+    [ "AdultTimingDay", "structNoctua_1_1AdultTimingDay.html", "structNoctua_1_1AdultTimingDay" ],
+    [ "AdultTimingOutcome", "structNoctua_1_1AdultTimingOutcome.html", "structNoctua_1_1AdultTimingOutcome" ],
+    [ "AdultTimingParameters", "structNoctua_1_1AdultTimingParameters.html", "structNoctua_1_1AdultTimingParameters" ],
+    [ "AdultTimingState", "structNoctua_1_1AdultTimingState.html", "structNoctua_1_1AdultTimingState" ],
+    [ "DensityMortalityParameters", "structNoctua_1_1DensityMortalityParameters.html", "structNoctua_1_1DensityMortalityParameters" ],
+    [ "EggMortalityParameters", "structNoctua_1_1EggMortalityParameters.html", "structNoctua_1_1EggMortalityParameters" ],
+    [ "ImmatureMoistureParameters", "structNoctua_1_1ImmatureMoistureParameters.html", "structNoctua_1_1ImmatureMoistureParameters" ],
+    [ "LarvalColdMortalityParameters", "structNoctua_1_1LarvalColdMortalityParameters.html", "structNoctua_1_1LarvalColdMortalityParameters" ],
+    [ "LarvalDevelopmentState", "structNoctua_1_1LarvalDevelopmentState.html", "structNoctua_1_1LarvalDevelopmentState" ],
+    [ "LifetimeEggDistribution", "structNoctua_1_1LifetimeEggDistribution.html", "structNoctua_1_1LifetimeEggDistribution" ],
+    [ "MoistureExposure", "structNoctua_1_1MoistureExposure.html", "structNoctua_1_1MoistureExposure" ],
+    [ "MoistureObservation", "structNoctua_1_1MoistureObservation.html", "structNoctua_1_1MoistureObservation" ],
+    [ "MoistureSurvivalParameters", "structNoctua_1_1MoistureSurvivalParameters.html", "structNoctua_1_1MoistureSurvivalParameters" ],
+    [ "PatchNectar", "structNoctua_1_1PatchNectar.html", "structNoctua_1_1PatchNectar" ],
+    [ "PrepupalMoistureStrengths", "structNoctua_1_1PrepupalMoistureStrengths.html", "structNoctua_1_1PrepupalMoistureStrengths" ],
+    [ "PupalMortalityParameters", "structNoctua_1_1PupalMortalityParameters.html", "structNoctua_1_1PupalMortalityParameters" ],
+    [ "ScheduledEggBatch", "structNoctua_1_1ScheduledEggBatch.html", "structNoctua_1_1ScheduledEggBatch" ],
+    [ "ThermalSurvivalParameters", "structNoctua_1_1ThermalSurvivalParameters.html", "structNoctua_1_1ThermalSurvivalParameters" ],
+    [ "LarvalStage", "namespaceNoctua.html#a84732239dc11f6974fbd0bf4849391ea", [
+      [ "First", "namespaceNoctua.html#a84732239dc11f6974fbd0bf4849391eaa7fb55ed0b7a30342ba6da306428cae04", null ],
+      [ "Second", "namespaceNoctua.html#a84732239dc11f6974fbd0bf4849391eaac22cf8376b1893dcfcef0649fe1a7d87", null ],
+      [ "Third", "namespaceNoctua.html#a84732239dc11f6974fbd0bf4849391eaa168909c0b6f1dfbd48f679d47059c1d6", null ],
+      [ "Fourth", "namespaceNoctua.html#a84732239dc11f6974fbd0bf4849391eaa6e599f7a2a9186d391be4537f105be98", null ],
+      [ "Fifth", "namespaceNoctua.html#a84732239dc11f6974fbd0bf4849391eaa0abdfd715970bd0ef7d5574daa0e6d0b", null ],
+      [ "Sixth", "namespaceNoctua.html#a84732239dc11f6974fbd0bf4849391eaaccfb5154a8e3d8bc6fab7d8ef946d382", null ],
+      [ "Seventh", "namespaceNoctua.html#a84732239dc11f6974fbd0bf4849391eaa03c57e823ce494d0b269708fe4585adc", null ],
+      [ "Prepupa", "namespaceNoctua.html#a84732239dc11f6974fbd0bf4849391eaa35f1c9dc0d054f4aa84eb7d535ba0652", null ]
+    ] ],
+    [ "LarvalDevelopmentOutcome", "namespaceNoctua.html#a2645786e6dd3a86a8976605565f6d61c", [
+      [ "Develop", "namespaceNoctua.html#a2645786e6dd3a86a8976605565f6d61ca1bedc6fb14c15b2e99872ebdbc317bf2", null ],
+      [ "AdvanceInstar", "namespaceNoctua.html#a2645786e6dd3a86a8976605565f6d61ca58d7f2d9a2ed3ad89d870838aa9ea034", null ],
+      [ "EnterPrepupa", "namespaceNoctua.html#a2645786e6dd3a86a8976605565f6d61cac090d1402adc23468e789aa9336f0729", null ]
+    ] ],
+    [ "DensityMortalityForm", "namespaceNoctua.html#a85a10244f8173264fdcfb21f3adbc770", [
+      [ "CappedProbability", "namespaceNoctua.html#a85a10244f8173264fdcfb21f3adbc770a9e9b9c3d6bc578106d762497fa7bce5a", null ],
+      [ "Exponential", "namespaceNoctua.html#a85a10244f8173264fdcfb21f3adbc770ac1e19c09f700938f0ff7f1fd4722a3ac", null ],
+      [ "WithinDay", "namespaceNoctua.html#a85a10244f8173264fdcfb21f3adbc770ac9634e65f9e2869f9fbe5a2263d61a0d", null ]
+    ] ],
+    [ "WinterImmatureStage", "namespaceNoctua.html#ac3a4fedb0f078cec8a4b014683cb3a92", [
+      [ "Egg", "namespaceNoctua.html#ac3a4fedb0f078cec8a4b014683cb3a92af04ba3c635d301c987d90fc75c71775b", null ],
+      [ "DevelopingLarva", "namespaceNoctua.html#ac3a4fedb0f078cec8a4b014683cb3a92acb9e3ad98bb39dbbd0eaeffb0dcc32a4", null ],
+      [ "ArrestedPrepupa", "namespaceNoctua.html#ac3a4fedb0f078cec8a4b014683cb3a92ad36aab5faff498178a5bf88c0cc59d98", null ],
+      [ "Pupa", "namespaceNoctua.html#ac3a4fedb0f078cec8a4b014683cb3a92aa6c84b2e11a7a8c00cf7f2705914af0a", null ]
+    ] ],
+    [ "CultivationTreatment", "namespaceNoctua.html#a19e8dcb35a974690a335f856906527cf", [
+      [ "QualifyingCultivation", "namespaceNoctua.html#a19e8dcb35a974690a335f856906527cfa15a97fadb20b2ccda7386ae741127f55", null ],
+      [ "NoOperation", "namespaceNoctua.html#a19e8dcb35a974690a335f856906527cfa621666d91ebf4ce8af89ffdfdbdc7f44", null ],
+      [ "Unresolved", "namespaceNoctua.html#a19e8dcb35a974690a335f856906527cfa4a3b76ab214699973b85cc072788ff7d", null ]
+    ] ],
+    [ "AdultSex", "namespaceNoctua.html#a4afca6ddf67c8f9a7cc1274415e9142e", [
+      [ "Male", "namespaceNoctua.html#a4afca6ddf67c8f9a7cc1274415e9142ea63889cfb9d3cbe05d1bd2be5cc9953fd", null ],
+      [ "Female", "namespaceNoctua.html#a4afca6ddf67c8f9a7cc1274415e9142eab719ce180ec7bd9641fece2f920f4817", null ]
+    ] ],
+    [ "AdultTimingDeath", "namespaceNoctua.html#add1025e05ee62102626ee02e816df0bb", [
+      [ "None", "namespaceNoctua.html#add1025e05ee62102626ee02e816df0bba6adf97f83acf6453d4a6a4b1070f3754", null ],
+      [ "Background", "namespaceNoctua.html#add1025e05ee62102626ee02e816df0bbaa9ded1e5ce5d75814730bb4caaf49419", null ],
+      [ "ActiveLifespan", "namespaceNoctua.html#add1025e05ee62102626ee02e816df0bbae86deb204e63a40d676a962d305e8575", null ]
+    ] ],
+    [ "MoistureExposureStatus", "namespaceNoctua.html#a64144662081e3baf0ad113fe4651b294", [
+      [ "Available", "namespaceNoctua.html#a64144662081e3baf0ad113fe4651b294a78945de8de090e90045d299651a68a9b", null ],
+      [ "Disabled", "namespaceNoctua.html#a64144662081e3baf0ad113fe4651b294ab9f5c797ebbf55adccdd8539a65a0241", null ],
+      [ "UnsupportedLandscape", "namespaceNoctua.html#a64144662081e3baf0ad113fe4651b294a506719464fee7648ea0935d4de4f0499", null ],
+      [ "StartupYear", "namespaceNoctua.html#a64144662081e3baf0ad113fe4651b294afcf0721951041c1ed5cefe39eb227dff", null ],
+      [ "MapUnavailable", "namespaceNoctua.html#a64144662081e3baf0ad113fe4651b294acac5dec97a0edc39cb313ce8418ac14f", null ],
+      [ "WeatherUnavailable", "namespaceNoctua.html#a64144662081e3baf0ad113fe4651b294a22ecf49ff6b7118ac6024ca2bcdb8e97", null ],
+      [ "InvalidWeather", "namespaceNoctua.html#a64144662081e3baf0ad113fe4651b294a1c894c0fe748cc597b27287bd258f1a8", null ],
+      [ "RasterUnavailable", "namespaceNoctua.html#a64144662081e3baf0ad113fe4651b294a8f696df907039f12688c31df6139c37d", null ],
+      [ "OutsideRaster", "namespaceNoctua.html#a64144662081e3baf0ad113fe4651b294aede5ac125efcaaf01349a94e2fd6e240", null ],
+      [ "NonSoilLocation", "namespaceNoctua.html#a64144662081e3baf0ad113fe4651b294a9337b2d1451973033a115e90bf06a532", null ],
+      [ "NonSoilRasterCell", "namespaceNoctua.html#a64144662081e3baf0ad113fe4651b294a8a7b6999707e409ae13441a34f64dd91", null ],
+      [ "ZeroSentinel", "namespaceNoctua.html#a64144662081e3baf0ad113fe4651b294a866512dc73fe6b332847eac4fb000ba9", null ],
+      [ "InvalidTheta", "namespaceNoctua.html#a64144662081e3baf0ad113fe4651b294abd73d2d661428a98ee6b62f9a81d118d", null ],
+      [ "InvalidSuction", "namespaceNoctua.html#a64144662081e3baf0ad113fe4651b294a7ab4a36775a467aa8f939f1a3ecdac0f", null ]
+    ] ],
+    [ "MoistureNumericalBoundary", "namespaceNoctua.html#a61793ccb04cfa5c08c34413d076d5ac7", [
+      [ "Interior", "namespaceNoctua.html#a61793ccb04cfa5c08c34413d076d5ac7aebbcc9b3b8fc5c7d79d0126910b82a69", null ],
+      [ "WetLimit", "namespaceNoctua.html#a61793ccb04cfa5c08c34413d076d5ac7a3a910ef1fc8c42e0db58e17e45f0369d", null ],
+      [ "DryLimit", "namespaceNoctua.html#a61793ccb04cfa5c08c34413d076d5ac7a7f22ae1651793d39158be51a8812b094", null ]
+    ] ],
+    [ "EggDevelopmentIncrement", "namespaceNoctua.html#a692bdf5b711956e3c10994ecc78cab9b", null ],
+    [ "LarvalDevelopmentIncrement", "namespaceNoctua.html#ad311e34c4859e9e055d7dda0532bd5d5", null ],
+    [ "PupalDevelopmentIncrement", "namespaceNoctua.html#a46bfcff8cbf289785fd42dabf7d7391f", null ],
+    [ "SurplusDayFraction", "namespaceNoctua.html#a51fafa3157a1ce646db36b4b2f50767c", null ],
+    [ "PrepupalDevelopmentIncrement", "namespaceNoctua.html#a02668f2b1b312d4833f76251e7bc36b3", null ],
+    [ "AdvancePrepupalDevelopment", "namespaceNoctua.html#aaba699b33941015ae903653f5d06724d", null ],
+    [ "ValidateDevelopmentProgress", "namespaceNoctua.html#ad6ccb90f6b219828fab49aeff489c5dc", null ],
+    [ "ValidateLarvalDevelopmentState", "namespaceNoctua.html#ab3010a57d76320570a8c99e2afd77a6d", null ],
+    [ "AdvanceStageDevelopment", "namespaceNoctua.html#aeacad5e9715a6cd83b186fb15868961c", null ],
+    [ "AdvanceLarvalDevelopment", "namespaceNoctua.html#a36ff1ebaa9801aa5948f220851f13c0d", null ],
+    [ "DensityDailyMortalityProbability", "namespaceNoctua.html#a9a1518acfa832e3aca8cb4e6265b0009", null ],
+    [ "ThermalSurvivalFactor", "namespaceNoctua.html#abec593313c77962a4e0ec7880de438ac", null ],
+    [ "EggThermalSurvivalFactor", "namespaceNoctua.html#ac46914aa5fc55fbbce731fd61a448e13", null ],
+    [ "LarvalThermalSurvivalFactor", "namespaceNoctua.html#a66deec8bff5870299499f82f586f4771", null ],
+    [ "EggDailyMortalityProbability", "namespaceNoctua.html#a08e02117cf4e477af78b1622d78f4a07", null ],
+    [ "CombineDailyMortalityWithSurvival", "namespaceNoctua.html#a8031dfd50eec3f1a8be026f89d323ca8", null ],
+    [ "LarvalDailyMortalityProbability", "namespaceNoctua.html#a977b90d089a52eb0a083e542c66e73ea", null ],
+    [ "MortalityOccurs", "namespaceNoctua.html#a605a5c593c00a58760419b2458a1dd2a", null ],
+    [ "BinomialDraw", "namespaceNoctua.html#affc433b24a90eedcd4d422ab213c7eae", null ],
+    [ "LarvalColdPeriodMortalityProbability", "namespaceNoctua.html#afe40e9e4892bea1ce244b548963e69e6", null ],
+    [ "PupalDailyMortalityProbability", "namespaceNoctua.html#abe2fc24b62098320179ce37f01258d0e", null ],
+    [ "WinterStageForLarva", "namespaceNoctua.html#a75aa584004fcbc6719d5113bd070abc0", null ],
+    [ "WinterOnsetMortalityOccurs", "namespaceNoctua.html#a8b656a0cb882a81fbaf382941f4699ac", null ],
+    [ "PrepupalMoistureParameters", "namespaceNoctua.html#a527bc82bab515127b8636db92ec41d94", null ],
+    [ "ValidateImmatureMoistureParameters", "namespaceNoctua.html#a4d1333b06ac58c257b495939d9fd9e39", null ],
+    [ "MoistureDailySurvivalFactor", "namespaceNoctua.html#a6b69a8a312b3303f38ad55bff5c60e34", null ],
+    [ "ClassifyCultivationTreatment", "namespaceNoctua.html#a008ed2b0e76e2d09ce7e7f0e4dfdf338", null ],
+    [ "ValidateFemaleProbability", "namespaceNoctua.html#a4c971b5770f5fb1b567482fb548aecc7", null ],
+    [ "AssignAdultSex", "namespaceNoctua.html#a990dcb6cc79f2076ac2f31fbc2af07ec", null ],
+    [ "AdultDaylengthHoursFromMinutes", "namespaceNoctua.html#a24feea64dd3a0e3c14d271e6d2842f73", null ],
+    [ "ReadAdultDaylengthHours", "namespaceNoctua.html#a9df04da9eaeca84a0ab94cbb31948b25", null ],
+    [ "FormalLifetimeEggDistribution", "namespaceNoctua.html#a11b1d9c0802fe2a4f40d2cc7a68cc449", null ],
+    [ "RebuildEggBatchPlanCounts", "namespaceNoctua.html#a09ccd9f3d5ea13be54fe0e8317d267e8", null ],
+    [ "LifetimeEggsFromBetaFraction", "namespaceNoctua.html#a209c82e84b0964607f0ca8d5edfc7c31", null ],
+    [ "FeasibleEggBatchCounts", "namespaceNoctua.html#a36c92f28368554c8322d41c6df5102f0", null ],
+    [ "EggBatchPlanCount", "namespaceNoctua.html#a9250acdf1d60f662946c91850d42cfbd", null ],
+    [ "EggBatchPlanFromRank", "namespaceNoctua.html#a90f2f35a166f3d19544f3ef2c85b469c", null ],
+    [ "LayingBatchOffsets", "namespaceNoctua.html#ac47cb60f4eec36e02df3c6c78ce89472", null ],
+    [ "RestingPowerW", "namespaceNoctua.html#a505b802b84bebfdb41eeceaf381b16d9", null ],
+    [ "MoistureExposureStatusName", "namespaceNoctua.html#a8ce5de0d158b752678ff943b23c18409", null ],
+    [ "ReadMoistureExposure", "namespaceNoctua.html#a55f5c6026f0ae8ec86d048caffa47162", null ],
+    [ "WaterCellSearchOffsets", "namespaceNoctua.html#a39948b97978955bf0e097ab3933bfebf", null ],
+    [ "NearestBlockWithValue", "namespaceNoctua.html#aaba9a8e33965642b526b8386ed27afef", null ]
+];

@@ -1,0 +1,9 @@
+<map id="Noctua_Population_Manager::RecordSeventhInstarAdult" name="Noctua_Population_Manager::RecordSeventhInstarAdult">
+<area shape="rect" id="Node000001" title=" " alt="" coords="663,5,871,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Pupa.html#a4f5f998204d73e43e374b72a9c36edb0" title="The adult emerges: one sex draw (m_FemaleFraction); a female becomes an adult, a male leaves the mode..." alt="" coords="432,14,615,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="645,28,616,30,616,25,650,28"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Pupa.html#af76d3667368af66330984b40a42592b1" title=" " alt="" coords="197,14,384,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="414,28,385,30,384,25,419,28"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Pupa.html#a12ef52ff3935e3cc4169a1e748a43618" title="The pupa&#39;s day: a switch over NoctuaState (Initial, then Develop)." alt="" coords="5,14,149,42"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="179,28,149,30,149,25,184,27"/>
+</map>

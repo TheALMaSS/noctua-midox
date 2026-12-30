@@ -1,0 +1,7 @@
+<map id="Pollinator/Pollinator_FlowerPatches.h" name="Pollinator/Pollinator_FlowerPatches.h">
+<area shape="rect" id="Node000001" title="The flower&#45;patch food supply of the pollinator adults: today&#39;s patches with nectar or pollen,..." alt="" coords="22,5,171,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,68,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,49,57,87,53,84,79,52"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="92,98,221,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="113,48,141,85,135,85,111,53"/>
+</map>

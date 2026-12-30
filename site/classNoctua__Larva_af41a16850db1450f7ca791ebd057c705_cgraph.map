@@ -1,0 +1,9 @@
+<map id="Noctua_Larva::KillThis" name="Noctua_Larva::KillThis">
+<area shape="rect" id="Node000001" title="A larva leaves the host register when it dies or pupates (X171)." alt="" coords="5,83,172,111"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a777bc2b384c349352f405ed2296e603d" title="Remove a cohort (by the first identity of its block) from the host register (N&#45;18)." alt="" coords="220,5,427,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="137,80,233,53,229,56,139,85"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#af022effaceedc67f69eff5b4a2786bff" title="Remove a dead or pupated larva from the host register." alt="" coords="220,75,427,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="171,94,207,96,202,98,172,100"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Larva.html#a9210a9323b39469f011d37301a99927e" title="True for a cohort (an object holding a block of member identities)." alt="" coords="237,143,410,171"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="143,109,220,129,251,139,245,139,219,134,143,114"/>
+</map>

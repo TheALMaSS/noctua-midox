@@ -1,0 +1,9 @@
+<map id="Pollinator_Adult::LoadSpeciesTKTDParameters" name="Pollinator_Adult::LoadSpeciesTKTDParameters">
+<area shape="rect" id="Node000001" title="Load the species&#39; TKTD table for the damage model (package X3, handoff X237 item 1)." alt="" coords="790,5,1004,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Female.html#ad6dde208e45b6654a11899eae0fdd424" title="Copy the female&#39;s Cfg parameters into her static members (called by the manager)." alt="" coords="524,5,742,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="772,28,743,30,743,25,777,28"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#ad6ab34b3faa6766340adf6ae578b77be" title="Set the static parameters of every animal class from Cfg; throws if a required value has not been sup..." alt="" coords="269,5,476,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="506,28,476,30,476,25,511,28"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Population__Manager.html#a4b5f58a204016ce8f70925681cf714dd" title=" " alt="" coords="5,5,221,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="250,28,221,30,221,25,256,28"/>
+</map>

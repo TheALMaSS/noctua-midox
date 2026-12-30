@@ -1,0 +1,9 @@
+<map id="Noctua::AdultEggBudget" name="Noctua::AdultEggBudget">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,307,185,335"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="26,207,164,234"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,248,98,307,92,306,93,252"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="31,106,159,134"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="96,147,98,207,92,206,94,152"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="76,5,114,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="96,46,98,106,92,105,94,51"/>
+</map>

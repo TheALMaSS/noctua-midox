@@ -1,0 +1,8 @@
+<map id="Pollinator::FlowerPatchSupply::FoodAt" name="Pollinator::FlowerPatchSupply::FoodAt">
+<area shape="rect" id="Node000001" title="Food standing in the element at (x, y) that this supply&#39;s species can reach: (1 &#45; s_sp) of the elemen..." alt="" coords="5,52,220,96"/>
+<area shape="rect" id="Node000002" href="$namespacePollinator.html#aba3aefc01372da2b19ddb3684aa3bc91" title="Nutrient mass (mg) still standing in a flower resource: local quantity x curve quality / curve quanti..." alt="" coords="268,29,506,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="220,59,255,58,249,59,221,64"/>
+<area shape="rect" id="Node000003" href="$classPollinator_1_1FlowerPatchSupply.html#a1f761219b49c6d6237e976ac8d17eaff" title="Whether the element still has a cell with pollen (or nectar) that the live cell map can reach,..." alt="" coords="280,81,494,126"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="220,83,267,90,261,90,220,88"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="340,28,333,20,339,11,357,5,387,3,419,5,438,14,432,14,418,10,387,8,358,10,342,15,338,20,345,30"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="Noctua_Larva::HasMember" name="Noctua_Larva::HasMember">
+<area shape="rect" id="Node000001" title="True if id is a live member of this larva (its own identity, for an individual)." alt="" coords="5,5,203,33"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Larva.html#a9210a9323b39469f011d37301a99927e" title="True for a cohort (an object holding a block of member identities)." alt="" coords="251,5,423,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="203,17,237,19,232,19,203,22"/>
+</map>

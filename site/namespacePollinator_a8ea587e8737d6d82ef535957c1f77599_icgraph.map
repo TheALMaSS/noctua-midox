@@ -1,0 +1,6 @@
+<map id="Pollinator::HasFoodPatchTarget" name="Pollinator::HasFoodPatchTarget">
+<area shape="rect" id="Node000001" title="True if the target names a patch and a position." alt="" coords="247,29,429,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="375,14,362,10,338,8,316,10,302,15,297,21,298,30,293,27,291,19,299,10,315,5,338,3,363,5,380,14"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Female.html#ae96e770202fec42c8710f74599ded55a" title="Nectar feeding on a flying night (formal model p. 11; M5, X253: the shared pattern of all four specie..." alt="" coords="5,38,199,66"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="228,52,199,54,199,49,233,51"/>
+</map>

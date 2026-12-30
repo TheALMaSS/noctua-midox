@@ -1,0 +1,36 @@
+<map id="Noctua::BinomialDraw" name="Noctua::BinomialDraw">
+<area shape="rect" id="Node000001" title="How many of trials independent animals die today, each with probability probability: one binomial dra..." alt="" coords="993,157,1160,185"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="1117,142,1104,138,1076,136,1051,138,1036,143,1033,148,1039,158,1034,156,1027,148,1033,139,1049,133,1076,131,1105,133,1122,142"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Larva.html#a6afff512f4cd88ec84ae39d13c888cba" title=" " alt="" coords="747,75,912,102"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="1029,150,944,118,901,106,901,100,946,113,1034,150"/>
+<area shape="rect" id="Node000008" href="$classNoctua__EggBatch.html#aad83e54c89de67230333a64d440a017d" title="Daily mortality of the batch&#39;s eggs: each egg dies with the egg&#39;s daily probability,..." alt="" coords="716,127,943,154"/>
+<area shape="poly" id="edge11_Node000001_Node000008" title=" " alt="" coords="975,159,944,157,944,152,980,159"/>
+<area shape="rect" id="Node000011" href="$classNoctua__EggBatch.html#ac3c43305cb82d9767635e9df6cd64ce6" title="A soil cultivation at this cell today (NOC&#45;10) kills each egg with probability m_CultivationMortality..." alt="" coords="714,247,945,274"/>
+<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="1040,192,995,217,946,238,908,249,907,243,944,233,992,212,1035,193"/>
+<area shape="rect" id="Node000012" href="$classNoctua__Larva.html#ad734548c67aa25794163759084a0eac1" title="Soil cultivation at this cell today (NOC&#45;10): an individual as Noctua_Base; a cohort loses a binomial..." alt="" coords="727,299,932,326"/>
+<area shape="poly" id="edge15_Node000001_Node000012" title=" " alt="" coords="1055,196,1008,245,978,268,946,288,915,301,913,295,943,283,975,264,1004,241,1050,198"/>
+<area shape="rect" id="Node000013" href="$classNoctua__EggBatch.html#a27fbd85cf981b7e2ddf9216fa3bce32e" title="Pesticide, the first cause of the batch&#39;s day (package X3c)." alt="" coords="728,178,931,223"/>
+<area shape="poly" id="edge16_Node000001_Node000013" title=" " alt="" coords="975,183,932,191,931,186,980,183"/>
+<area shape="rect" id="Node000014" href="$classNoctua__Larva.html#a55c2de44718942065a19454d45f6a3ae" title="Pesticide, the first cause of the larva&#39;s day (packages X3, X3b). At the start of the day the body bu..." alt="" coords="443,5,666,33"/>
+<area shape="poly" id="edge18_Node000001_Node000014" title=" " alt="" coords="1050,145,1005,104,975,83,944,66,875,42,802,28,731,20,667,18,666,12,732,15,803,23,876,37,946,61,978,78,1008,100,1056,146"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Larva.html#a0555638459b97f203961d1dd954bfe4b" title="Larval daily mortality: Eq. 3 background and density (start&#45;of&#45;day census) with the thermal factor,..." alt="" coords="454,57,656,85"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="729,83,656,80,656,75,734,82"/>
+<area shape="rect" id="Node000007" href="$classNoctua__Larva.html#a9c987a4fa485e8b01122b74522a05b4c" title="Instars 1&#45;6 feed at the soil surface at night; when the vegetation of their cell is harvested,..." alt="" coords="460,109,649,154"/>
+<area shape="poly" id="edge8_Node000002_Node000007" title=" " alt="" coords="729,104,650,119,649,114,734,103"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Larva.html#a36efa819067aa4551c00d43f309a77e4" title=" " alt="" coords="202,32,394,60"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="435,60,394,58,393,53,440,59"/>
+<area shape="rect" id="Node000006" href="$classNoctua__Larva.html#aa4f501f3c58b05e09a7832e57a7482e2" title=" " alt="" coords="201,84,395,112"/>
+<area shape="poly" id="edge6_Node000003_Node000006" title=" " alt="" coords="435,84,396,90,395,85,440,82"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Larva.html#a58919ba9d70230f35aa7af1074447269" title=" " alt="" coords="5,59,153,86"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="185,61,154,66,152,61,189,58"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="183,86,154,83,152,78,188,84"/>
+<area shape="poly" id="edge9_Node000007_Node000004" title=" " alt="" coords="458,103,442,99,394,75,358,63,358,58,396,70,444,94,463,103"/>
+<area shape="poly" id="edge10_Node000007_Node000006" title=" " alt="" coords="443,118,396,113,395,108,448,116"/>
+<area shape="rect" id="Node000009" href="$classNoctua__EggBatch.html#a5730600c25b21ce291976818654a003a" title="Pesticide first, then daily mortality; the surviving eggs develop and may hatch. Eggs are not in diap..." alt="" coords="477,178,632,223"/>
+<area shape="poly" id="edge12_Node000008_Node000009" title=" " alt="" coords="745,159,633,186,632,181,751,158"/>
+<area shape="rect" id="Node000010" href="$classNoctua__EggBatch.html#aa6ecd53d6dd5e25fa500a9857be5b301" title="The batch&#39;s day: a switch over NoctuaState (Initial, then Develop)." alt="" coords="212,187,384,214"/>
+<area shape="poly" id="edge13_Node000009_Node000010" title=" " alt="" coords="458,201,385,203,384,198,464,200"/>
+<area shape="poly" id="edge17_Node000013_Node000009" title=" " alt="" coords="710,201,633,203,633,198,715,200"/>
+<area shape="poly" id="edge19_Node000014_Node000004" title=" " alt="" coords="425,33,395,38,393,33,430,31"/>
+<area shape="poly" id="edge20_Node000014_Node000006" title=" " alt="" coords="466,39,444,48,420,61,396,74,360,86,357,81,394,69,418,56,442,43,470,36"/>
+</map>

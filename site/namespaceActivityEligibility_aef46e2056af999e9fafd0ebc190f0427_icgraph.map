@@ -1,0 +1,10 @@
+<map id="ActivityEligibility::AssessWindow" name="ActivityEligibility::AssessWindow">
+<area shape="rect" id="Node000001" title="Assess the clock hours start_hour to end_hour &#45; 1 of a day." alt="" coords="516,40,648,85"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="616,24,604,21,582,19,562,21,549,25,544,31,545,41,541,38,539,30,546,21,561,15,582,13,606,16,621,25"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a20c6d44defc1d2eeea4c25198e034778" title="Tonight&#39;s hours open to flight, as 24 hourly flags (package X3)." alt="" coords="261,40,468,85"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="498,63,468,65,468,60,503,62"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#aa34b3dce174b538ccec23a87866544b9" title="Start of the day, before any animal&#39;s BeginStep." alt="" coords="5,5,213,50"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="243,47,213,44,213,39,248,46"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Female.html#a4bb981e4596204a5e041b2c9ad0dd328" title="TKTD only: the hours in which she can be exposed, from her own night activity (package X3; handoff X2..." alt="" coords="14,75,204,119"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="243,79,204,87,204,82,248,78"/>
+</map>

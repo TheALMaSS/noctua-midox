@@ -1,0 +1,5 @@
+<map id="Pollinator::FoodPatchCatalogue::Rebuild" name="Pollinator::FoodPatchCatalogue::Rebuild">
+<area shape="rect" id="Node000001" title="Replace the patches with today&#39;s, on a landscape of this size (m)." alt="" coords="5,5,229,50"/>
+<area shape="rect" id="Node000002" href="$classPollinator_1_1FoodPatchCatalogue.html#a6e8a11c77df834ea7f25f180ebe60003" title="Grid cell (along one axis) of a position." alt="" coords="277,5,500,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="229,25,264,28,259,28,229,30"/>
+</map>

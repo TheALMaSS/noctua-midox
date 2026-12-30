@@ -1,0 +1,5 @@
+<map id="Noctua_Population_Manager::LarvaeInPolygonAt" name="Noctua_Population_Manager::LarvaeInPolygonAt">
+<area shape="rect" id="Node000001" title="Live larvae and prepupae counted in the polygon containing (x, y) at the start&#45;of&#45;day census (the num..." alt="" coords="5,5,213,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#aea39b497d5e80baa2bb182b81151879f" title="Throws if (x, y) lies outside the landscape." alt="" coords="261,5,468,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,25,248,27,243,28,213,30"/>
+</map>

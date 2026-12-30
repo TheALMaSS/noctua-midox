@@ -1,0 +1,7 @@
+<map id="Noctua_Population_Manager::BuildSurfaceCensusByDevelopment" name="Noctua_Population_Manager::BuildSurfaceCensusByDevelopment">
+<area shape="rect" id="Node000001" title=" " alt="" coords="516,5,779,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#aaa16644a97cc12e90f138f470f0c8a99" title=" " alt="" coords="261,5,468,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="498,28,469,30,469,25,503,28"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#aa34b3dce174b538ccec23a87866544b9" title="Start of the day, before any animal&#39;s BeginStep." alt="" coords="5,5,213,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="242,28,213,30,213,25,248,27"/>
+</map>

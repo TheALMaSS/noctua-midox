@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "purpose": "X46 two-year cold-period sensitivity, not fitted parameters",
+  "days": 730,
+  "seed": 42,
+  "population_cap": 100000,
+  "founders": {
+    "run_day": 0,
+    "count": 10,
+    "x": 12,
+    "y": 34,
+    "stage": "arrested_prepupa"
+  },
+  "pupal_mortality": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "larval_mortality": [
+    0,
+    0,
+    1
+  ],
+  "egg_background_mortality": 0,
+  "moisture": null,
+  "larval_cold_mortality": {
+    "upper_temperature": 10,
+    "daily_probability": 0.005
+  }
+}

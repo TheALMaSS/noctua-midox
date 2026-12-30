@@ -1,0 +1,8 @@
+<map id="Lepidoptera_Adult::RemainingNectarAllowance" name="Lepidoptera_Adult::RemainingNectarAllowance">
+<area shape="rect" id="Node000001" title="Remaining nectar sugar allowance for today (mg)." alt="" coords="457,36,658,81"/>
+<area shape="rect" id="Node000002" href="$classLepidoptera__Adult.html#aca527e6c5a8c74ec3b73e28c17e61817" title=" " alt="" coords="247,5,409,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="439,43,410,41,410,36,444,43"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Female.html#ae96e770202fec42c8710f74599ded55a" title="Nectar feeding on a flying night (formal model p. 11; M5, X253: the shared pattern of all four specie..." alt="" coords="5,44,199,72"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="438,62,409,65,247,65,199,64,199,59,247,60,409,60,444,62"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="229,41,200,48,199,43,234,40"/>
+</map>

@@ -1,0 +1,14 @@
+<map id="Pollinator::FoodPatchCatalogue" name="Pollinator::FoodPatchCatalogue">
+<area shape="rect" id="Node000001" title="Today&#39;s flower patches with one kind of food (nectar or pollen), rebuilt daily, and the range query o..." alt="" coords="160,347,384,374"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="100,207,268,251"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="206,262,246,321,264,347,259,345,241,324,204,267"/>
+<area shape="rect" id="Node000003" href="$structPollinator_1_1FoodPatch.html" title="A flower patch (landscape element) with standing food of one kind, as entered in the day&#39;s food patch..." alt="" coords="5,106,163,134"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="79,147,82,166,88,181,99,194,114,205,109,207,95,198,83,184,77,167,78,152"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="256,106,384,134"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="238,135,205,146,183,159,178,170,176,182,179,207,174,206,170,182,172,168,179,156,203,141,243,132"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="306,215,443,243"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="351,142,362,156,373,187,377,216,372,214,368,188,358,159,349,147"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="301,5,339,33"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="321,46,323,106,317,104,319,51"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="365,255,348,291,323,324,294,349,292,344,319,321,343,288,361,258"/>
+</map>

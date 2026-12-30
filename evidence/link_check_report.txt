@@ -1,0 +1,14 @@
+Noctua MIDox Doxygen link check
+HTML pages: 295
+Local references checked: 33113
+Broken file references: 0
+Broken anchor references: 0
+Expected documentation terms missing: 0
+Non-empty Doxygen warning lines: 1
+  individually justified (outside the documented scope): 1
+  unjustified: 0
+
+Justified warnings:
+- Landscape/LandscapeFarmingEnums.h:1181: warning: More #endif's than #if's found.
+
+RESULT: PASS

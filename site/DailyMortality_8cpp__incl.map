@@ -1,0 +1,7 @@
+<map id="core/code/common/DailyMortality.cpp" name="core/code/common/DailyMortality.cpp">
+<area shape="rect" id="Node000001" title="The daily survival test (see DailyMortality.h)." alt="" coords="5,5,273,33"/>
+<area shape="rect" id="Node000002" href="$DailyMortality_8h.html" title="The daily survival test (a Bernoulli trial), shared by several species." alt="" coords="13,81,137,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,32,98,71,95,67,125,35"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="161,81,245,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="152,31,184,69,179,69,149,36"/>
+</map>

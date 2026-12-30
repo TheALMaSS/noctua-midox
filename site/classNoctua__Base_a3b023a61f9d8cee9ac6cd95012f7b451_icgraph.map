@@ -1,0 +1,15 @@
+<map id="Noctua_Base::TakeCarriedDayFraction" name="Noctua_Base::TakeCarriedDayFraction">
+<area shape="rect" id="Node000001" title="The carried share of a day, taken once: 1 + the share is the weight of this animal&#39;s first developing..." alt="" coords="476,49,666,94"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Larva.html#a36efa819067aa4551c00d43f309a77e4" title=" " alt="" coords="235,5,426,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="458,47,398,36,398,31,464,47"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Pupa.html#af76d3667368af66330984b40a42592b1" title=" " alt="" coords="237,57,424,85"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="458,71,425,74,425,69,463,71"/>
+<area shape="rect" id="Node000006" href="$classNoctua__Base.html#afc87a54d680d171adba822f08aea1a35" title="This animal&#39;s stage for the winter&#45;onset rule (WinterOnsetMortalityOccurs)." alt="" coords="234,109,428,137"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="463,95,399,111,398,106,458,95"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Larva.html#a58919ba9d70230f35aa7af1074447269" title=" " alt="" coords="22,5,169,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="217,20,170,22,169,17,222,18"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Pupa.html#a12ef52ff3935e3cc4169a1e748a43618" title="The pupa&#39;s day: a switch over NoctuaState (Initial, then Develop)." alt="" coords="24,57,167,85"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="219,72,168,74,167,69,224,70"/>
+<area shape="rect" id="Node000007" href="$classNoctua__Base.html#ae122d967ba27be697095589ddc402c0c" title="Start of the day, before any animal steps (scheduler BeginStep pass: eggs, then larvae,..." alt="" coords="5,109,186,137"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="215,123,186,126,186,121,221,123"/>
+</map>

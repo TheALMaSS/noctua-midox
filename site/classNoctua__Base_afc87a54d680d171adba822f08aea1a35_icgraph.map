@@ -1,0 +1,5 @@
+<map id="Noctua_Base::WinterStage" name="Noctua_Base::WinterStage">
+<area shape="rect" id="Node000001" title="This animal&#39;s stage for the winter&#45;onset rule (WinterOnsetMortalityOccurs)." alt="" coords="234,5,428,33"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Base.html#ae122d967ba27be697095589ddc402c0c" title="Start of the day, before any animal steps (scheduler BeginStep pass: eggs, then larvae,..." alt="" coords="5,5,186,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="215,19,186,22,186,17,221,19"/>
+</map>

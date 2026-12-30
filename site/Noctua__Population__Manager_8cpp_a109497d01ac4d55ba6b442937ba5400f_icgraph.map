@@ -1,0 +1,6 @@
+<map id="cfg_NoctuaPhenologyOutput" name="cfg_NoctuaPhenologyOutput">
+<area shape="rect" id="Node000001" title="Write one line of stage counts and event totals per day (output only)." alt="" coords="269,29,475,57"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="415,14,401,10,372,8,345,10,330,15,326,20,333,30,328,28,321,20,326,11,344,5,372,3,402,5,420,14"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a4b5f58a204016ce8f70925681cf714dd" title=" " alt="" coords="5,21,221,66"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="250,43,221,46,221,41,256,43"/>
+</map>

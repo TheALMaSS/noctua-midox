@@ -1,0 +1,5 @@
+<map id="Noctua::AdultSchedule::CloseReproduction" name="Noctua::AdultSchedule::CloseReproduction">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,174,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua_1_1AdultEggBudget.html#a0f4c6f698e15a5c2d291eedd83462cf0" title="End reproduction, e.g. on death. Idempotent, retains unlaid eggs for audit." alt="" coords="222,5,401,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="174,25,209,27,204,28,174,30"/>
+</map>

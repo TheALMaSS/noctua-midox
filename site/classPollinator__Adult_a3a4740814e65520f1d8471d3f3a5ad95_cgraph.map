@@ -1,0 +1,30 @@
+<map id="Pollinator_Adult::PayEnergySeconds" name="Pollinator_Adult::PayEnergySeconds">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,201,206,246"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html#a489c1fc75e396a3f56c47aae9845f31e" title=" " alt="" coords="256,167,444,211"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="205,207,243,203,238,206,207,212"/>
+<area shape="rect" id="Node000005" href="$classPollinator__Adult.html#a1666dd7e91b803c09ea4f41511e9fc01" title="Seconds of today not yet paid for (86,400 &#45; used)." alt="" coords="510,5,687,50"/>
+<area shape="poly" id="edge12_Node000001_Node000005" title=" " alt="" coords="151,199,253,152,372,104,493,60,516,54,511,57,495,65,374,109,255,157,154,203"/>
+<area shape="rect" id="Node000011" href="$classPollinator__Adult.html#a5f999677629a1eb873061ad7bf6ddec7" title=" " alt="" coords="254,236,446,281"/>
+<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="206,235,241,242,236,243,207,241"/>
+<area shape="rect" id="Node000012" href="$classPollinator__Adult.html#ab56a71d9d5b604f13e5002ea95d9d04f" title=" " alt="" coords="256,305,444,350"/>
+<area shape="poly" id="edge16_Node000001_Node000012" title=" " alt="" coords="153,244,255,291,272,299,267,299,253,295,152,249"/>
+<area shape="rect" id="Node000003" href="$classPollinator__Adult.html#ac3f2489aa2be084b75c5c8a3164ae369" title=" " alt="" coords="507,74,689,102"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="387,164,436,136,493,111,516,105,511,107,495,115,439,141,389,168"/>
+<area shape="rect" id="Node000004" href="$classPollinator__Adult.html#af2f2b8203cb1923c0a050aa1c5425efa" title=" " alt="" coords="512,125,684,170"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="444,171,500,164,495,165,445,176"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="373,164,435,106,493,60,506,56,502,58,495,65,439,110,376,168"/>
+<area shape="rect" id="Node000006" href="$classPollinator__Adult.html#a045a5e678f24053da25713af3bd97bc5" title="Volumes that would pass on from the gut in seconds at the turnover rates, never more than it holds (µ..." alt="" coords="494,244,702,272"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="433,209,534,239,528,240,432,215"/>
+<area shape="rect" id="Node000007" href="$classPollinator__Adult.html#a3e7913bb72352c549794a03023b0ca04" title=" " alt="" coords="754,176,930,221"/>
+<area shape="poly" id="edge11_Node000002_Node000007" title=" " alt="" coords="444,188,741,195,736,198,445,193"/>
+<area shape="rect" id="Node000009" href="$classPollinator__Adult.html#a3b03f3ef553745450c68b395c4145e68" title="Energy assimilated from nectar_ul of nectar at the species values (J)." alt="" coords="510,296,686,341"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="427,209,448,222,463,237,472,252,481,267,496,282,504,289,499,288,492,286,476,270,468,255,459,240,444,226,426,215"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="657,241,736,224,741,223,658,247"/>
+<area shape="rect" id="Node000008" href="$classPollinator__Adult.html#a7e16e85baa1864099eb5dd7b7090b6f1" title=" " alt="" coords="756,245,928,290"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="703,260,743,264,738,264,703,265"/>
+<area shape="rect" id="Node000010" href="$namespacePollinator.html#a5da23ad33eae907910501f5cbd852e3c" title="Energy assimilated from a volume of nectar (J): volume x solution density x sugar fraction x sugar en..." alt="" coords="750,338,934,366"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="686,328,738,337,732,337,686,333"/>
+<area shape="poly" id="edge10_Node000010_Node000010" title=" " alt="" coords="800,336,794,329,799,319,815,313,842,311,871,314,888,323,882,322,869,319,842,316,817,318,802,323,799,329,805,338"/>
+<area shape="poly" id="edge14_Node000011_Node000006" title=" " alt="" coords="446,256,481,258,476,259,447,261"/>
+<area shape="poly" id="edge15_Node000011_Node000009" title=" " alt="" coords="445,279,498,294,493,294,445,284"/>
+</map>

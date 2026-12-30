@@ -1,0 +1,15 @@
+{
+  "schema": 4,
+  "purpose": "X132 uncapped two-year host-location mechanism screen; feeding and movement remain absent",
+  "days": 730,
+  "seed": 42,
+  "population_cap": 100000,
+  "adult_female_cap": null,
+  "require_host_habitat": true,
+  "founders": {"run_day": 0, "count": 10, "x": 985, "y": 57, "stage": "arrested_prepupa"},
+  "pupal_mortality": [0,0,0,0],
+  "larval_mortality": [0,0.0001,1],
+  "egg_background_mortality": 0,
+  "moisture": null,
+  "larval_cold_mortality": {"upper_temperature": 10, "daily_probability": 0.005}
+}

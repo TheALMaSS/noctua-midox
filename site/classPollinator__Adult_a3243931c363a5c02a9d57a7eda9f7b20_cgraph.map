@@ -1,0 +1,5 @@
+<map id="Pollinator_Adult::PesticideKillsToday" name="Pollinator_Adult::PesticideKillsToday">
+<area shape="rect" id="Node000001" title="The day&#39;s second pesticide death draw, after the species&#39; background mortality (Osmia_Female::st_Deve..." alt="" coords="5,5,197,50"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html#a8fe36164696271b5acd3e46519ea0e18" title="Count a pesticide death in the species&#39; own output (default: the species counts no adult causes of de..." alt="" coords="245,5,422,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="197,25,231,27,226,28,197,30"/>
+</map>

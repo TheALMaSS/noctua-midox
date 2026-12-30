@@ -1,0 +1,28 @@
+<map id="Noctua::AdultSchedule::AdvanceDay" name="Noctua::AdultSchedule::AdvanceDay">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,224,174,268"/>
+<area shape="rect" id="Node000002" href="$classNoctua_1_1AdultTiming.html#a169918ac65bd5652e7efeb3ce1f6b310" title=" " alt="" coords="234,50,388,95"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,222,153,164,185,133,220,105,231,101,227,104,223,109,188,137,157,168,109,225"/>
+<area shape="rect" id="Node000007" href="$classNoctua_1_1AdultEggBudget.html#af349b71c9250f79bc336a5cb306d6e0a" title=" " alt="" coords="222,120,401,164"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="129,221,221,174,237,169,233,172,223,179,132,225"/>
+<area shape="rect" id="Node000008" href="$classNoctua_1_1AdultSchedule.html#a5816ebc1a31ade3d52b863324fbbf195" title=" " alt="" coords="227,189,396,234"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="173,230,214,225,209,228,175,235"/>
+<area shape="rect" id="Node000010" href="$classNoctua_1_1AdultEggBudget.html#ab6e39acc1ee7bc2f5a1f2b858fdf67ec" title=" " alt="" coords="222,258,401,303"/>
+<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="174,256,209,263,204,265,175,262"/>
+<area shape="rect" id="Node000011" href="$classNoctua_1_1AdultEggBudget.html#a2647883f3415b11e882e8579a209ceef" title=" " alt="" coords="222,328,401,372"/>
+<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="131,266,223,313,238,321,232,321,221,318,131,271"/>
+<area shape="rect" id="Node000012" href="$classNoctua_1_1AdultTiming.html#a308074708893f979b9a92f04cad44da3" title=" " alt="" coords="234,397,388,442"/>
+<area shape="poly" id="edge14_Node000001_Node000012" title=" " alt="" coords="108,266,157,324,188,355,223,382,232,390,226,389,220,387,185,359,153,327,106,271"/>
+<area shape="rect" id="Node000003" href="$namespaceNoctua.html#a605a5c593c00a58760419b2458a1dd2a" title=" " alt="" coords="450,29,628,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="388,60,436,55,431,58,390,65"/>
+<area shape="rect" id="Node000006" href="$classNoctua_1_1AdultTiming.html#a6864bcc1dbda14a7d18b0bb4d09b82f2" title=" " alt="" coords="460,81,617,126"/>
+<area shape="poly" id="edge8_Node000002_Node000006" title=" " alt="" coords="388,80,447,90,442,91,389,85"/>
+<area shape="poly" id="edge7_Node000003_Node000003" title=" " alt="" coords="501,28,495,20,500,11,515,5,539,3,564,5,579,14,574,14,563,10,539,8,516,10,504,15,501,20,506,29"/>
+<area shape="rect" id="Node000004" href="$DailyMortality_8cpp.html#a51a13bc7e60642fca0f78b562498e539" title="True if the animal dies today." alt="" coords="676,29,835,57"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="628,41,663,42,658,44,629,46"/>
+<area shape="poly" id="edge6_Node000004_Node000004" title=" " alt="" coords="718,28,712,20,717,11,732,5,756,3,781,5,796,14,791,14,780,10,755,8,733,10,721,15,718,20,723,29"/>
+<area shape="rect" id="Node000005" href="$DailyMortality_8cpp.html#a2c60bbb28c0feaed8607b3ee3eaa7d63" title="The configured probability held within 0&#45;1." alt="" coords="883,29,1124,57"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="835,41,869,43,864,44,836,46"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="961,28,954,20,960,11,976,5,1003,3,1032,5,1050,14,1044,14,1031,10,1003,8,977,10,963,15,960,20,966,29"/>
+<area shape="rect" id="Node000009" href="$classNoctua_1_1AdultEggBudget.html#a0f4c6f698e15a5c2d291eedd83462cf0" title="End reproduction, e.g. on death. Idempotent, retains unlaid eggs for audit." alt="" coords="449,189,628,234"/>
+<area shape="poly" id="edge11_Node000008_Node000009" title=" " alt="" coords="395,209,436,210,431,212,396,214"/>
+</map>

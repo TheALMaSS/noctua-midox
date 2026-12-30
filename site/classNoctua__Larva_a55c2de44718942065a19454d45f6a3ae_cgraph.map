@@ -1,0 +1,33 @@
+<map id="Noctua_Larva::PesticideDeaths" name="Noctua_Larva::PesticideDeaths">
+<area shape="rect" id="Node000001" title="Pesticide, the first cause of the larva&#39;s day (packages X3, X3b). At the start of the day the body bu..." alt="" coords="5,441,229,469"/>
+<area shape="rect" id="Node000002" href="$namespaceNoctua.html#affc433b24a90eedcd4d422ab213c7eae" title="How many of trials independent animals die today, each with probability probability: one binomial dra..." alt="" coords="300,29,468,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="117,440,127,373,152,272,173,216,199,161,233,110,275,66,288,59,285,64,278,71,237,114,204,164,178,218,157,273,132,374,122,441"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#aff9d72286a90b4b78b0c301d74c48a85" title=" " alt="" coords="280,81,488,126"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="119,440,134,384,163,302,184,257,209,213,240,172,275,136,283,132,280,136,278,140,244,175,214,216,189,260,168,304,139,385,124,441"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Population__Manager.html#a0faea69d33e90ff6dfad557abbafa697" title="Today&#39;s daily mean air temperature (°C), cached in DoFirst(); drives development and thermal mortalit..." alt="" coords="280,150,488,195"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="121,440,140,395,172,332,217,264,244,233,275,205,284,201,281,205,278,209,248,236,221,267,176,334,144,397,126,442"/>
+<area shape="rect" id="Node000005" href="$classPollinator_1_1ImmaturePesticideResponse.html#a796395366c5f8e99e4aff4aa62a58319" title=" " alt="" coords="277,220,491,264"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="125,440,182,362,225,315,275,274,287,270,283,274,278,279,229,319,186,365,129,442"/>
+<area shape="rect" id="Node000006" href="$classNoctua__Larva.html#a9210a9323b39469f011d37301a99927e" title="True for a cohort (an object holding a block of member identities)." alt="" coords="298,288,470,316"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="129,439,189,383,230,352,275,325,292,319,288,323,278,330,233,356,193,387,134,442"/>
+<area shape="rect" id="Node000007" href="$classPollinator_1_1ImmaturePesticideResponse.html#a80cb770a5b49e075808cb485e3b42c50" title="Today&#39;s pesticide death test, before the day&#39;s other mortality." alt="" coords="277,340,491,384"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="154,439,276,394,299,388,295,391,278,399,158,443"/>
+<area shape="rect" id="Node000008" href="$namespaceNoctua.html#ad311e34c4859e9e055d7dda0532bd5d5" title=" " alt="" coords="282,433,486,478"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="228,453,269,454,264,457,230,458"/>
+<area shape="rect" id="Node000009" href="$classNoctua__Larva.html#ac036019cf8ff52007718c61f12a8d818" title="The leaf a larva eats on a night it feeds, for its oral pesticide intake (m2 of its cell&#39;s vegetation..." alt="" coords="291,502,477,547"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="172,467,283,496,278,499,174,472"/>
+<area shape="rect" id="Node000010" href="$classNoctua__Population__Manager.html#a0bd7e9c982a22f6b2ef497d4412d56ba" title="Count deaths in the daily pesticide test of an egg batch (deaths eggs), a larva or larval cohort (dea..." alt="" coords="280,572,488,616"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="136,467,198,510,278,557,293,565,288,566,275,562,195,515,137,472"/>
+<area shape="rect" id="Node000011" href="$classPollinator_1_1ImmaturePesticideResponse.html#ac314bd82387299fb4775d116dc401234" title="Start of the stage&#39;s day, before any exposure (user decision X240, e): the body burden breaks down by..." alt="" coords="277,641,491,686"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="128,467,187,543,229,588,278,626,288,633,282,634,275,631,226,592,183,546,128,472"/>
+<area shape="rect" id="Node000012" href="$classPollinator_1_1ImmaturePesticideResponse.html#a1f7e366800d8abb7ec139048b1bef0d2" title="Contact while feeding: the plant&#45;surface residue of the animal&#39;s cell (g/m2 per pesticide) x contact_..." alt="" coords="277,710,491,755"/>
+<area shape="poly" id="edge13_Node000001_Node000012" title=" " alt="" coords="124,467,145,513,177,574,222,639,249,669,278,696,286,702,280,702,275,700,245,673,218,643,173,577,140,515,124,472"/>
+<area shape="rect" id="Node000013" href="$classPollinator_1_1ImmaturePesticideResponse.html#a9fa030bed0cdce2fd05b833a5d64afff" title="Oral intake with the leaves a larva eats today (user decision X240, item g; the formal models of Pier..." alt="" coords="277,780,491,824"/>
+<area shape="poly" id="edge14_Node000001_Node000013" title=" " alt="" coords="122,467,139,524,168,604,189,647,214,690,244,730,278,765,284,771,279,771,275,769,240,734,210,693,184,650,164,606,134,525,121,472"/>
+<area shape="rect" id="Node000015" href="$classPollinator_1_1ImmaturePesticideResponse.html#a7bfccd3f1e1f1ab828005152c97868bc" title="Overspray: if the animal&#39;s element was sprayed today, the application (g/m2 per pesticide) x overspra..." alt="" coords="277,849,491,894"/>
+<area shape="poly" id="edge16_Node000001_Node000015" title=" " alt="" coords="120,467,134,534,160,633,181,687,207,740,239,791,279,835,283,840,278,839,275,838,235,794,202,743,176,689,155,634,129,536,120,472"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="339,29,332,20,338,11,355,5,384,3,414,5,432,13,428,15,413,10,384,8,356,10,341,15,337,20,344,28"/>
+<area shape="poly" id="edge9_Node000008_Node000008" title=" " alt="" coords="334,432,333,423,341,414,358,408,384,406,412,409,430,417,425,418,411,414,384,411,359,413,344,418,338,424,339,433"/>
+<area shape="rect" id="Node000014" href="$classPollinator_1_1ImmaturePesticideResponse.html#a8ff48bce4f2f806ef5920509f0e607f3" title="Add the leaf intake for given leaf residues (g per m2 of ground, one value per pesticide): residue x ..." alt="" coords="539,780,753,824"/>
+<area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="491,799,526,802,521,802,492,804"/>
+</map>

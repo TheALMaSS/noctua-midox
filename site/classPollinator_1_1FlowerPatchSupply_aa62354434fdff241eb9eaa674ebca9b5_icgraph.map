@@ -1,0 +1,5 @@
+<map id="Pollinator::FlowerPatchSupply::SetCompetitionShare" name="Pollinator::FlowerPatchSupply::SetCompetitionShare">
+<area shape="rect" id="Node000001" title="Set the competition share s_sp of this supply&#39;s species (FC&#45;2; user decision L&#45;85): the share of ever..." alt="" coords="269,5,483,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a4b5f58a204016ce8f70925681cf714dd" title=" " alt="" coords="5,5,221,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="251,28,221,30,221,25,256,28"/>
+</map>

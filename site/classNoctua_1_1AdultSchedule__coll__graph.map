@@ -1,0 +1,20 @@
+<map id="Noctua::AdultSchedule" name="Noctua::AdultSchedule">
+<area shape="rect" id="Node000001" title=" " alt="" coords="1163,133,1331,161"/>
+<area shape="rect" id="Node000002" href="$classNoctua_1_1AdultTiming.html" title=" " alt="" coords="814,47,969,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="984,70,1061,83,1140,102,1217,133,1212,132,1138,107,1059,88,984,75"/>
+<area shape="rect" id="Node000003" href="$structNoctua_1_1AdultTimingParameters.html" title=" " alt="" coords="392,5,620,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="636,30,817,52,812,53,636,36"/>
+<area shape="rect" id="Node000004" href="$structNoctua_1_1AdultTimingState.html" title="The adult clock&#39;s state, changed only by AdultTiming::AdvanceDay()." alt="" coords="412,61,600,89"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="615,74,746,71,816,68,811,69,747,76,616,79"/>
+<area shape="rect" id="Node000005" href="$classNoctua_1_1AdultEggBudget.html" title=" " alt="" coords="802,171,981,198"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="997,177,1138,164,1171,162,1176,161,1139,169,997,182"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="438,137,575,165"/>
+<area shape="poly" id="edge9_Node000001_Node000006" title=" " alt="" coords="590,142,644,139,892,134,1139,139,1165,143,1160,143,1139,144,892,140,644,144,591,147"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="590,159,645,164,804,179,799,179,644,169,590,164"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="161,137,289,165"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="304,149,440,150,434,152,305,154"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="5,137,44,165"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="59,149,162,149,159,153,60,154"/>
+<area shape="rect" id="Node000009" href="$structNoctua_1_1AdultScheduleParameters.html" title=" " alt="" coords="770,223,1013,250"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="1028,227,1083,218,1138,204,1185,183,1223,162,1228,161,1188,188,1140,209,1084,224,1028,232"/>
+</map>

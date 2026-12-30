@@ -1,0 +1,5 @@
+<map id="Noctua_Population_Manager::KillHostExternally" name="Noctua_Population_Manager::KillHostExternally">
+<area shape="rect" id="Node000001" title="Kill a larva from outside." alt="" coords="210,14,417,58"/>
+<area shape="rect" id="Node000002" href="$classPopulationCouplings_1_1NoctuaHostAdapter.html#afd5d102713bfbf573c2d921d70194425" title="The brood emerges and kills its host." alt="" coords="5,5,162,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="191,36,162,39,162,34,197,36"/>
+</map>

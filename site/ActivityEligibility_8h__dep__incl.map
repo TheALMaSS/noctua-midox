@@ -1,0 +1,15 @@
+<map id="core/code/common/ActivityEligibility.h" name="core/code/common/ActivityEligibility.h">
+<area shape="rect" id="Node000001" title="Hourly weather gate on insect activity, shared by several species." alt="" coords="198,5,398,50"/>
+<area shape="rect" id="Node000002" href="$Noctua__Population__Manager_8cpp.html" title="The Noctua pronuba population manager: lists and creation, the daily environment cache and larval cen..." alt="" coords="5,98,199,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="235,59,150,100,147,95,239,55"/>
+<area shape="rect" id="Node000003" href="$Pollinator__Adult_8h.html" title="The shared adult base class of the ALMaSS pollinator adults (Eristalis tenax, Sphaerophoria scripta,..." alt="" coords="223,98,373,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="299,63,300,99,296,97,297,68"/>
+<area shape="rect" id="Node000007" href="$ActivityEligibility_8cpp.html" title="Hourly weather gate on insect activity (see ActivityEligibility.h)." alt="" coords="397,98,596,143"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="359,54,452,97,447,98,359,59"/>
+<area shape="rect" id="Node000004" href="$Lepidoptera__Adult_8h.html" title="Lepidoptera_Adult, the shared base of the Pieris napi and Noctua pronuba adults (between Pollinator_A..." alt="" coords="125,191,290,235"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="268,152,230,193,227,188,264,155"/>
+<area shape="rect" id="Node000006" href="$Pollinator__Adult_8cpp.html" title="The shared pollinator adult: daily state machine (Step()), pesticide exposure and response (Osmia for..." alt="" coords="314,191,463,235"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="331,151,370,191,365,190,330,156"/>
+<area shape="rect" id="Node000005" href="$Lepidoptera__Adult_8cpp.html" title="The nightly nectar sugar cap of the lepidoptera adults (see Lepidoptera_Adult.h). Deterministic: no r..." alt="" coords="125,283,290,328"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="209,249,210,285,205,282,206,253"/>
+</map>

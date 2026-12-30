@@ -1,0 +1,10 @@
+<map id="Noctua::ValidateImmatureMoistureParameters" name="Noctua::ValidateImmatureMoistureParameters">
+<area shape="rect" id="Node000001" title="Validate every stage&#39;s record, including stages absent from the population." alt="" coords="5,76,198,121"/>
+<area shape="poly" id="edge5_Node000001_Node000001" title=" " alt="" coords="53,75,52,66,60,57,77,51,102,49,129,52,147,60,142,61,128,57,101,55,78,57,63,61,57,67,59,76"/>
+<area shape="rect" id="Node000002" href="$namespaceNoctua.html#a6b69a8a312b3303f38ad55bff5c60e34" title=" " alt="" coords="246,29,465,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="197,78,233,74,228,75,199,83"/>
+<area shape="rect" id="Node000003" href="$namespaceNoctua.html#a527bc82bab515127b8636db92ec41d94" title="The full prepupal record: the developing&#45;larva edges with the prepupal strengths (X26)." alt="" coords="261,123,450,167"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="198,113,248,125,243,125,198,119"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="307,28,306,19,314,10,330,5,355,3,383,5,401,14,395,14,381,10,355,8,332,10,317,15,311,21,312,30"/>
+<area shape="poly" id="edge4_Node000003_Node000003" title=" " alt="" coords="307,121,306,112,314,104,330,98,355,96,383,99,401,108,395,107,381,104,355,101,332,103,317,108,311,114,312,124"/>
+</map>

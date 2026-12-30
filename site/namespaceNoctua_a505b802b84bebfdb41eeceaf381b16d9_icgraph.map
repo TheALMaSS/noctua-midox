@@ -1,0 +1,8 @@
+<map id="Noctua::RestingPowerW" name="Noctua::RestingPowerW">
+<area shape="rect" id="Node000001" title="Resting power (W) at a temperature: restingPowerWAt23C x Q10^((T &#45; restingReferenceC) / 10),..." alt="" coords="524,44,701,72"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Female.html#a039cb90cba08b77e0afe358815f88449" title="Today&#39;s resting power (W) at the day&#39;s mean temperature." alt="" coords="257,5,476,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="506,45,476,44,476,39,511,45"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Female.html#a3479866516ad91679c5797612f6fbdc8" title="Advance the adult schedule by one calendar day." alt="" coords="5,44,209,72"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="506,62,476,65,257,65,209,64,209,59,257,60,476,60,511,62"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="238,43,210,49,209,44,244,42"/>
+</map>

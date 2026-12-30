@@ -1,0 +1,5 @@
+<map id="Noctua_Female::SelectPatchTarget" name="Noctua_Female::SelectPatchTarget">
+<area shape="rect" id="Node000001" title="Choose the next flower patch within her perception radius: weight = the patch&#39;s nectar sugar / (dista..." alt="" coords="247,5,452,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Female.html#ae96e770202fec42c8710f74599ded55a" title="Nectar feeding on a flying night (formal model p. 11; M5, X253: the shared pattern of all four specie..." alt="" coords="5,14,199,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="228,28,199,30,199,25,233,27"/>
+</map>

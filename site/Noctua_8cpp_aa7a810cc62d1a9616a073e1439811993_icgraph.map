@@ -1,0 +1,10 @@
+<map id="cfg_NoctuaLarvaPesticideContactBodySurface" name="cfg_NoctuaLarvaPesticideContactBodySurface">
+<area shape="rect" id="Node000001" title=" " alt="" coords="778,29,968,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="912,14,898,10,873,8,850,10,836,15,830,21,831,30,827,27,825,19,833,10,849,5,873,3,900,5,917,15"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Larva.html#aee467cfc2b10fa54c630f18296a9f27e" title="Copy the larva&#39;s Cfg parameters into its static members (called by the manager)." alt="" coords="524,29,730,74"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="760,52,731,54,731,49,766,52"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#ad6ab34b3faa6766340adf6ae578b77be" title="Set the static parameters of every animal class from Cfg; throws if a required value has not been sup..." alt="" coords="269,29,476,74"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="506,52,476,54,476,49,511,52"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Population__Manager.html#a4b5f58a204016ce8f70925681cf714dd" title=" " alt="" coords="5,29,221,74"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="250,52,221,54,221,49,256,52"/>
+</map>

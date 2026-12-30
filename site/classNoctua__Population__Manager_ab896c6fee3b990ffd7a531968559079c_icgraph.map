@@ -1,0 +1,12 @@
+<map id="Noctua_Population_Manager::NightFlightInputs" name="Noctua_Population_Manager::NightFlightInputs">
+<area shape="rect" id="Node000001" title=" " alt="" coords="516,40,723,85"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a20c6d44defc1d2eeea4c25198e034778" title="Tonight&#39;s hours open to flight, as 24 hourly flags (package X3)." alt="" coords="261,75,468,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="503,78,469,86,468,80,498,79"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Population__Manager.html#abf117989f0171a89f333662d79002b1c" title="Fraction of tonight&#39;s hours open to flight (temperature, rain, wind; X133)." alt="" coords="261,5,468,50"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="498,46,468,44,468,39,503,46"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#aa34b3dce174b538ccec23a87866544b9" title="Start of the day, before any animal&#39;s BeginStep." alt="" coords="5,5,213,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="262,71,194,53,194,48,267,70"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Female.html#a4bb981e4596204a5e041b2c9ad0dd328" title="TKTD only: the hours in which she can be exposed, from her own night activity (package X3; handoff X2..." alt="" coords="14,75,204,119"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="243,97,204,100,204,94,248,97"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="243,28,213,30,213,25,248,27"/>
+</map>

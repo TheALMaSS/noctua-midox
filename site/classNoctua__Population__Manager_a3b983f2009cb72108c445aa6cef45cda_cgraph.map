@@ -1,0 +1,19 @@
+<map id="Noctua_Population_Manager::DoLast" name="Noctua_Population_Manager::DoLast">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,175,213,219"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a9a15db00406762e99b7cf6cc85c718d3" title="Append today&#39;s stage counts and event totals to the phenology file, if open." alt="" coords="261,175,468,219"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="212,194,248,196,243,198,214,200"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#af9b0e62a06877d8e47cbdf5668e82f29" title=" " alt="" coords="516,5,723,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="384,172,439,117,475,87,515,60,528,56,524,58,517,65,479,91,443,121,387,176"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Population__Manager.html#a4845a199b30a7e94974c43e2f4ac63dd" title=" " alt="" coords="516,75,723,119"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="415,172,515,129,536,124,531,126,517,134,417,176"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Female.html#a596985443e592ea3e0ce13161f5fa481" title="Record tonight&#39;s capture position (manager phenology output only; NO&#45;36)." alt="" coords="516,144,723,189"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="468,182,503,180,498,181,469,187"/>
+<area shape="rect" id="Node000006" href="$classNoctua__Female.html#a34f9852e40e63467747fa70075111344" title=" " alt="" coords="525,212,714,240"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="468,206,512,213,507,214,469,212"/>
+<area shape="rect" id="Node000007" href="$classNoctua__Larva.html#a45abd43ee483d45925f452ba4bd81b20" title=" " alt="" coords="542,264,697,292"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="425,217,517,249,547,260,542,260,515,254,425,223"/>
+<area shape="rect" id="Node000008" href="$classNoctua_1_1AdultSchedule.html#a903bbe1e168872699f35f635fbfabbfa" title=" " alt="" coords="536,316,704,361"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="393,217,449,259,517,301,531,310,526,309,515,306,446,264,392,222"/>
+<area shape="rect" id="Node000009" href="$classNoctua_1_1AdultTiming.html#a308074708893f979b9a92f04cad44da3" title=" " alt="" coords="771,316,926,361"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="704,336,759,338,753,338,704,341"/>
+</map>

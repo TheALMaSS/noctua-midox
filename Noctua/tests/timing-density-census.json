@@ -1,0 +1,17 @@
+{
+  "schema": 5,
+  "purpose": "NO-1 density census: ordinary founders and X168 mortality values, no parasitoid, weekly census of larvae and eggs per 10 x 10 m cell (docs/species/noctua_log.md)",
+  "days": 1095,
+  "seed": 42,
+  "population_cap": 1000000,
+  "adult_female_cap": null,
+  "require_host_habitat": true,
+  "founders": {"run_day": 0, "count": 100, "x": 0, "y": 0, "stage": "random_host_prepupae"},
+  "pupal_mortality": [0.005, 0.01, 0.02, 0.05],
+  "larval_mortality": [0.005, 0.0001, 1],
+  "egg_background_mortality": 0.005,
+  "moisture": null,
+  "larval_cold_mortality": {"upper_temperature": 10, "daily_probability": 0.005},
+  "larval_vegetation_removal_mortality": 0.5,
+  "density_census_every_days": 7
+}

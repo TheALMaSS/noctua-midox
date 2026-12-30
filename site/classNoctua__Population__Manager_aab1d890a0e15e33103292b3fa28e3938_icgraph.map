@@ -1,0 +1,5 @@
+<map id="Noctua_Population_Manager::SetExternalDevelopmentMultiplier" name="Noctua_Population_Manager::SetExternalDevelopmentMultiplier">
+<area shape="rect" id="Node000001" title="Multiply this larva&#39;s development on day effective_day (this manager&#39;s day count)." alt="" coords="254,14,508,58"/>
+<area shape="rect" id="Node000002" href="$classPopulationCouplings_1_1NoctuaHostAdapter.html#a42c1cb0623a3784935582e83ec981b10" title=" " alt="" coords="5,5,206,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="235,36,206,39,206,34,241,36"/>
+</map>

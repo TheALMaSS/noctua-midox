@@ -1,0 +1,10 @@
+<map id="cfg_NoctuaPatchChoiceDistanceExponent" name="cfg_NoctuaPatchChoiceDistanceExponent">
+<area shape="rect" id="Node000001" title="Distance exponent of the patch choice: 1. [Unsupported by literature]." alt="" coords="790,29,1021,74"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="948,14,933,10,905,8,880,10,864,15,857,21,859,30,854,27,852,19,861,10,879,5,906,3,934,5,954,14"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Female.html#ad6dde208e45b6654a11899eae0fdd424" title="Copy the female&#39;s Cfg parameters into her static members (called by the manager)." alt="" coords="524,29,742,74"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="772,52,743,54,743,49,777,52"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#ad6ab34b3faa6766340adf6ae578b77be" title="Set the static parameters of every animal class from Cfg; throws if a required value has not been sup..." alt="" coords="269,29,476,74"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="506,52,476,54,476,49,511,52"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Population__Manager.html#a4b5f58a204016ce8f70925681cf714dd" title=" " alt="" coords="5,29,221,74"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="250,52,221,54,221,49,256,52"/>
+</map>

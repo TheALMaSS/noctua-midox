@@ -1,0 +1,10 @@
+<map id="Pollinator::AvailableNutrientMass" name="Pollinator::AvailableNutrientMass">
+<area shape="rect" id="Node000001" title="Nutrient mass (mg) still standing in a flower resource: local quantity x curve quality / curve quanti..." alt="" coords="764,29,1003,57"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="929,14,914,10,883,8,855,10,839,15,835,20,842,30,837,28,829,20,835,11,854,5,884,3,915,5,934,14"/>
+<area shape="rect" id="Node000002" href="$classPollinator_1_1FlowerPatchSupply.html#a78824609435122a49ce53e40ac542eb7" title="Food standing in the element at (x, y) that this supply&#39;s species can reach: (1 &#45; s_sp) of the elemen..." alt="" coords="502,21,716,66"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="746,43,717,46,717,41,751,43"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#a1eba9e051d2e4b52f039a638e18b27bb" title="Nectar sugar standing in the flower patch (landscape element) at (x, y) that the live cell map reache..." alt="" coords="247,21,454,66"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="484,43,455,46,454,41,489,43"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Female.html#ae96e770202fec42c8710f74599ded55a" title="Nectar feeding on a flying night (formal model p. 11; M5, X253: the shared pattern of all four specie..." alt="" coords="5,29,199,57"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="228,43,199,46,199,41,234,43"/>
+</map>

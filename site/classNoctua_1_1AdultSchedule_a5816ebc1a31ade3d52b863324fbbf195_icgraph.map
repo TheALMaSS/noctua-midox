@@ -1,0 +1,11 @@
+<map id="Noctua::AdultSchedule::CloseReproduction" name="Noctua::AdultSchedule::CloseReproduction">
+<area shape="rect" id="Node000001" title=" " alt="" coords="498,36,666,81"/>
+<area shape="rect" id="Node000002" href="$classNoctua_1_1AdultSchedule.html#a555c98bb39fb65e45e202336c12d30da" title=" " alt="" coords="277,5,445,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="480,45,446,42,446,37,485,45"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Female.html#a4e6e62d12e5271775f6c031eb8ba5d64" title="Death or external removal closes reproduction, keeping unlaid eggs for diagnostics." alt="" coords="272,74,450,102"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="485,71,451,78,450,73,480,72"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Female.html#a3479866516ad91679c5797612f6fbdc8" title="Advance the adult schedule by one calendar day." alt="" coords="13,14,216,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="259,28,217,30,216,25,264,27"/>
+<area shape="rect" id="Node000005" href="$classNoctua__Female.html#abff957164687d81d59f43b96ca859637" title="Lay today&#39;s due egg batch, if any." alt="" coords="5,74,224,102"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="253,88,224,90,224,85,259,88"/>
+</map>

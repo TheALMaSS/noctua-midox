@@ -1,0 +1,23 @@
+<map id="Pollinator_Adult::TakePesticideContact" name="Pollinator_Adult::TakePesticideContact">
+<area shape="rect" id="Node000001" title="Pesticide from contact with the plant surfaces at (x, y) (engine on)." alt="" coords="938,106,1158,151"/>
+<area shape="rect" id="Node000002" href="$classPollinator__Adult.html#ab65a1062f6b40e00f5a28e071c2e56c8" title="Pesticide exposure at a place where she feeds: contact with the plant surfaces, (TKTD) topical oversp..." alt="" coords="698,136,890,180"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="919,143,891,149,890,144,925,143"/>
+<area shape="rect" id="Node000003" href="$classPollinator__Adult.html#a2ee96a51a829508af6e746f05c11e273" title="The species&#39; pesticide values (a static of the species adult, set by its SetParameterValues() from it..." alt="" coords="462,76,645,120"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="685,131,645,123,646,118,690,131"/>
+<area shape="rect" id="Node000009" href="$classNoctua__Female.html#ae96e770202fec42c8710f74599ded55a" title="Nectar feeding on a flying night (formal model p. 11; M5, X253: the shared pattern of all four specie..." alt="" coords="457,245,650,273"/>
+<area shape="poly" id="edge12_Node000002_Node000009" title=" " alt="" coords="739,187,651,230,603,247,601,242,649,225,734,188"/>
+<area shape="poly" id="edge7_Node000003_Node000001" title=" " alt="" coords="660,102,940,121,935,122,660,107"/>
+<area shape="rect" id="Node000004" href="$classPollinator__Adult.html#a759b3c8b2360294a82bc316e732c480f" title="Start of the day, before any adult steps: pesticide overspray and the daily pesticide death test (Osm..." alt="" coords="200,5,398,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="479,70,408,47,369,36,368,31,410,42,484,69"/>
+<area shape="rect" id="Node000006" href="$classPollinator__Adult.html#a6a8a6952950f0638c9e10f86b6bf8914" title="React to one farm operation at her cell today (called by CheckManagement() from BeginStep(),..." alt="" coords="208,57,390,102"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="444,91,391,88,390,83,450,89"/>
+<area shape="rect" id="Node000007" href="$classPollinator__Adult.html#a45489a1a0b098a4a29a28c79d3ecb08f" title=" " alt="" coords="189,126,409,171"/>
+<area shape="poly" id="edge8_Node000003_Node000007" title=" " alt="" coords="444,120,410,129,409,124,450,118"/>
+<area shape="rect" id="Node000008" href="$classPollinator__Adult.html#aed9a194620669326f6c8888e0449bf3d" title="TKTD topical overspray in an element sprayed today (Osmia DoTopicalOverspray())." alt="" coords="196,196,402,240"/>
+<area shape="poly" id="edge10_Node000003_Node000008" title=" " alt="" coords="509,128,461,159,410,186,380,197,379,192,408,181,459,155,504,130"/>
+<area shape="rect" id="Node000005" href="$classPollinator__Adult.html#a06ec8b23d481af60ae67cc32186b5d8b" title=" " alt="" coords="5,28,141,72"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="183,36,142,43,139,38,187,33"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="190,67,142,61,140,56,194,64"/>
+<area shape="poly" id="edge9_Node000007_Node000002" title=" " alt="" coords="424,148,700,155,695,157,425,154"/>
+<area shape="poly" id="edge11_Node000008_Node000002" title=" " alt="" coords="417,201,700,169,695,170,418,206"/>
+</map>

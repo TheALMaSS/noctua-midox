@@ -1,0 +1,16 @@
+<map id="Pollinator::FlowerPatchSupply::Stocked" name="Pollinator::FlowerPatchSupply::Stocked">
+<area shape="rect" id="Node000001" title="Whether the element still has a cell with pollen (or nectar) that the live cell map can reach,..." alt="" coords="1020,40,1234,85"/>
+<area shape="rect" id="Node000002" href="$classPollinator_1_1FlowerPatchSupply.html#a78824609435122a49ce53e40ac542eb7" title="Food standing in the element at (x, y) that this supply&#39;s species can reach: (1 &#45; s_sp) of the elemen..." alt="" coords="757,5,972,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1001,46,972,45,972,39,1007,46"/>
+<area shape="rect" id="Node000005" href="$classPollinator_1_1FlowerPatchSupply.html#aa71d3204dd661b05e46193d003316d83" title="Flower patches offering kind within maximum_distance (m) of (x, y), nearest first,..." alt="" coords="757,75,972,119"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="1007,78,972,85,972,80,1001,79"/>
+<area shape="rect" id="Node000003" href="$classNoctua__Population__Manager.html#a1eba9e051d2e4b52f039a638e18b27bb" title="Nectar sugar standing in the flower patch (landscape element) at (x, y) that the live cell map reache..." alt="" coords="247,5,454,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="740,28,455,30,454,25,745,27"/>
+<area shape="rect" id="Node000004" href="$classNoctua__Female.html#ae96e770202fec42c8710f74599ded55a" title="Nectar feeding on a flying night (formal model p. 11; M5, X253: the shared pattern of all four specie..." alt="" coords="5,48,199,76"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="229,45,200,51,198,46,234,44"/>
+<area shape="rect" id="Node000006" href="$classNoctua__Population__Manager.html#a080ba00ffd9f17d48cecd14da536b261" title="Flower patches with nectar within maximumDistance (m) of (x, y), from today&#39;s catalogue,..." alt="" coords="502,75,709,119"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="739,97,710,100,710,94,744,97"/>
+<area shape="rect" id="Node000007" href="$classNoctua__Female.html#ad199eaf305aa5e01e6e838c623144a1f" title="Choose the next flower patch within her perception radius: weight = the patch&#39;s nectar sugar / (dista..." alt="" coords="248,75,453,119"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="484,97,454,100,453,94,489,97"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="230,81,199,79,199,73,235,80"/>
+</map>

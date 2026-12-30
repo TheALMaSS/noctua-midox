@@ -1,0 +1,7 @@
+<map id="Noctua_Larva::ArrestPupation" name="Noctua_Larva::ArrestPupation">
+<area shape="rect" id="Node000001" title="Arrest this larva&#39;s pupation from outside (X171): it lives and develops on but never pupates...." alt="" coords="485,22,699,50"/>
+<area shape="rect" id="Node000002" href="$classNoctua__Population__Manager.html#a288db47b418a735bbedfe502ea582c08" title="Arrest a larva&#39;s pupation from outside (it will not pupate)." alt="" coords="230,14,437,58"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="467,36,438,39,437,34,472,36"/>
+<area shape="rect" id="Node000003" href="$classPopulationCouplings_1_1NoctuaHostAdapter.html#a0d63b3eeccf6aea856dc61cb56102c75" title=" " alt="" coords="5,5,182,67"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="211,36,182,39,182,34,217,36"/>
+</map>

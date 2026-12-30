@@ -1,0 +1,15 @@
+<map id="Noctua_Base::OnFarmEvent" name="Noctua_Base::OnFarmEvent">
+<area shape="rect" id="Node000001" title="React to one farm operation at this cell today. A soil cultivation (ClassifyCultivationTreatment) kil..." alt="" coords="5,80,207,108"/>
+<area shape="rect" id="Node000002" href="$namespaceNoctua.html#a008ed2b0e76e2d09ce7e7f0e4dfdf338" title=" " alt="" coords="255,29,452,74"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="190,77,242,71,236,72,191,82"/>
+<area shape="rect" id="Node000003" href="$namespaceNoctua.html#a605a5c593c00a58760419b2458a1dd2a" title=" " alt="" coords="264,122,442,150"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="193,106,254,118,249,119,193,111"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="310,28,309,19,316,10,331,5,353,3,378,5,394,14,389,14,376,10,353,8,332,10,319,15,314,21,315,30"/>
+<area shape="poly" id="edge8_Node000003_Node000003" title=" " alt="" coords="314,120,308,113,313,103,329,97,353,95,380,98,396,107,390,106,379,103,353,100,330,102,317,107,314,113,319,122"/>
+<area shape="rect" id="Node000004" href="$DailyMortality_8cpp.html#a51a13bc7e60642fca0f78b562498e539" title="True if the animal dies today." alt="" coords="500,122,658,150"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="443,133,487,136,482,136,443,138"/>
+<area shape="poly" id="edge7_Node000004_Node000004" title=" " alt="" coords="540,120,534,113,539,103,554,97,579,95,606,98,622,107,616,106,604,103,579,100,556,102,543,107,540,113,545,122"/>
+<area shape="rect" id="Node000005" href="$DailyMortality_8cpp.html#a2c60bbb28c0feaed8607b3ee3eaa7d63" title="The configured probability held within 0&#45;1." alt="" coords="706,122,948,150"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="659,133,693,136,688,136,659,138"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="785,120,778,113,783,103,800,97,827,95,856,98,873,107,868,106,855,103,827,100,801,102,787,107,783,113,789,122"/>
+</map>

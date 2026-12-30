@@ -1,0 +1,5 @@
+<map id="Noctua_Population_Manager::HostSnapshot" name="Noctua_Population_Manager::HostSnapshot">
+<area shape="rect" id="Node000001" title="All live larvae." alt="" coords="210,14,417,58"/>
+<area shape="rect" id="Node000002" href="$classPopulationCouplings_1_1NoctuaHostAdapter.html#ae709d98c67f67d8a54098f80e71cc4b7" title="Every live larva, each cohort member as its own host, in identity order." alt="" coords="5,5,162,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="191,36,162,39,162,34,197,36"/>
+</map>

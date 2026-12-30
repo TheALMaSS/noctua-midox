@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this implementation documentation, cite the archived release."
+title: "Implementation documentation (MIDox) of the ALMaSS Noctua pronuba model"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Topping
+    given-names: Christopher John
+    affiliation: "Social-Ecological Systems Simulation Centre, Department of Agroecology, Aarhus University, Aarhus, Denmark"
+    orcid: "https://orcid.org/0000-0003-0874-7603"
+repository-code: "https://github.com/TheALMaSS/noctua-midox"
+url: "https://thealmass.github.io/noctua-midox/"
+abstract: >-
+  Implementation documentation of the ALMaSS individual-based model of the large yellow underwing moth Noctua pronuba
+  after calibration: commented C++ source, Doxygen site, tables of all 163 parameters, register of departures from the
+  Formal Model, and the records and tools of the documentation work.
+keywords:
+  - ALMaSS
+  - agent-based model
+  - Noctua pronuba
+  - Lepidoptera
+  - MIDox
+  - Doxygen
+license: BSD-3-Clause
