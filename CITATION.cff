@@ -3,6 +3,8 @@ message: "If you use this implementation documentation, cite the archived releas
 title: "Implementation documentation (MIDox) of the ALMaSS Noctua pronuba model"
 type: software
 version: "1.0.0"
+doi: 10.5281/zenodo.25823909
+date-released: "2026-12-31"
 authors:
   - family-names: Topping
     given-names: Christopher John

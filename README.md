@@ -7,6 +7,7 @@ the records and tools of the documentation work. It is an implementation record,
 the complete source and the run data are in the calibration archive named below.
 
 - **Online documentation:** https://thealmass.github.io/noctua-midox/
+- **Archived release:** v1.0.0, https://doi.org/10.5281/zenodo.25823909
 - **Documented source:** ALMaSS commit `d1f934ab` (`SOURCE_COMMIT.txt`). The model code is identical to release
   `calib-release-1` (commit `0bd0801b`), used in the calibration; only comments differ.
 - **Complete source, build environment and run data:** Topping CJ, Duan X (2026) ALMaSS calibration of four insect
@@ -84,7 +85,8 @@ Three tools need the complete ALMaSS source tree or its git history and do not r
 
 ## Citation
 
-See `CITATION.cff`.
+Topping CJ (2026) Implementation documentation (MIDox) of the ALMaSS Noctua pronuba model, version 1.0.0. Zenodo.
+https://doi.org/10.5281/zenodo.25823909 (see also `CITATION.cff`).
 
 ## Funding
 
